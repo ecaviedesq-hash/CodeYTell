@@ -36,6 +36,22 @@ Abre http://localhost:3000.
 
 Copia `.env.example` a `.env` si todavía no existe. El token de fútbol y la clave de Supabase solo los lee el backend.
 
+## Publicar un enlace para otras personas
+
+GitHub Pages (`*.github.io`) no sirve: solo muestra el README. Pelototal necesita frontend + API.
+
+1. **Backend en Render**  
+   - New → Blueprint → repo `CodeYTell` (usa `render.yaml`).  
+   - Env vars: `FOOTBALL_API_TOKEN`, `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY`, y `ALLOWED_ORIGINS` con la URL de Vercel.  
+   - Anota la URL del servicio, por ejemplo `https://pelototal-api.onrender.com`.
+
+2. **Frontend en Vercel**  
+   - Importa el mismo repo. Root Directory: `frontend`.  
+   - Env var: `BACKEND_URL=https://pelototal-api.onrender.com` (sin slash final).  
+   - Despliega y comparte la URL `https://….vercel.app`.
+
+El plan gratuito de Render puede dormir tras inactividad; la primera visita puede tardar ~30–60 s.
+
 ## Supabase
 
 La clave del proyecto es publicable: puede leer y escribir tablas, pero no crearlas. En el editor SQL de Supabase ejecuta `supabase/schema.sql`. Hasta ese momento los favoritos y el historial se guardan en `backend/data/user_store.json`.
