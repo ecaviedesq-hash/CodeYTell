@@ -251,6 +251,56 @@ def _fmt(value: float | None) -> str:
     return f"{value:.2f}"
 
 
+POSITION_IMPACT = {
+    "Goalkeeper": {"attack": 0.0, "defense": 0.055},
+    "Defence": {"attack": 0.015, "defense": 0.04},
+    "Defender": {"attack": 0.015, "defense": 0.04},
+    "Midfield": {"attack": 0.03, "defense": 0.025},
+    "Midfielder": {"attack": 0.03, "defense": 0.025},
+    "Offence": {"attack": 0.05, "defense": 0.01},
+    "Attacker": {"attack": 0.05, "defense": 0.01},
+    "Forward": {"attack": 0.05, "defense": 0.01},
+}
+
+
+def lineup_factors(squad: list[dict], unavailable_ids: set[int] | None) -> dict:
+    """Escenario de alineación: jugadores fuera bajan ataque/defensa del equipo."""
+    unavailable = unavailable_ids or set()
+    attack_penalty = 0.0
+    defense_penalty = 0.0
+    removed = []
+    for player in squad:
+        player_id = player.get("id")
+        if player_id not in unavailable:
+            continue
+        impact = POSITION_IMPACT.get(player.get("position") or "", {"attack": 0.025, "defense": 0.02})
+        attack_penalty += impact["attack"]
+        defense_penalty += impact["defense"]
+        removed.append(
+            {
+                "id": player_id,
+                "name": player.get("name"),
+                "position": player.get("position"),
+                "positionLabel": player.get("positionLabel"),
+                "attackImpact": impact["attack"],
+                "defenseImpact": impact["defense"],
+            }
+        )
+    attack_penalty = min(attack_penalty, 0.28)
+    defense_penalty = min(defense_penalty, 0.28)
+    return {
+        "attack": max(0.72, 1.0 - attack_penalty),
+        "defense": max(0.72, 1.0 - defense_penalty),
+        "removed": removed,
+        "note": (
+            "Ajuste de escenario: al marcar un jugador como no disponible se reduce la tasa "
+            "ofensiva o defensiva según su posición. No es un parte médico confirmado."
+            if removed
+            else None
+        ),
+    }
+
+
 def build_prediction(
     home_name: str,
     away_name: str,
@@ -261,35 +311,56 @@ def build_prediction(
     season_matches: list[dict],
     h2h: dict | None,
     kickoff: datetime | None,
+    window: int = 10,
+    home_lineup: dict | None = None,
+    away_lineup: dict | None = None,
 ) -> dict:
-    home_overall = summarize(home_rows[:10])
-    away_overall = summarize(away_rows[:10])
+    window = 5 if window <= 5 else 10 if window <= 10 else 20
+    home_window_rows = home_rows[:window]
+    away_window_rows = away_rows[:window]
+    home_form = summarize(home_window_rows)
+    away_form = summarize(away_window_rows)
     home_last5 = summarize(home_rows[:5])
     away_last5 = summarize(away_rows[:5])
-    home_venue = summarize([row for row in home_rows if row.get("venue") == "home"][:8])
-    away_venue = summarize([row for row in away_rows if row.get("venue") == "away"][:8])
-    recent = recent_lambdas(home_rows[:10], away_rows[:10])
+    home_overall = summarize(home_rows[:10])
+    away_overall = summarize(away_rows[:10])
+    home_venue = summarize([row for row in home_window_rows if row.get("venue") == "home"])
+    away_venue = summarize([row for row in away_window_rows if row.get("venue") == "away"])
+    recent = recent_lambdas(home_window_rows, away_window_rows)
     fitted = fit_attack_defense(season_matches)
     season = season_lambdas(fitted, home_id, away_id)
+    home_lineup = home_lineup or {"attack": 1.0, "defense": 1.0, "removed": [], "note": None}
+    away_lineup = away_lineup or {"attack": 1.0, "defense": 1.0, "removed": [], "note": None}
 
     base = {
         "model": "Poisson–Dixon-Coles",
-        "methodology": METHODOLOGY,
+        "methodology": METHODOLOGY
+        + [
+            "En Match Explorer la forma reciente usa la ventana elegida (5, 10 o 20 partidos).",
+            "Los cambios de alineación son un escenario: cada jugador no disponible reduce ataque o defensa según su posición, con tope del 28%.",
+        ],
+        "window": window,
         "features": {
             "home": {
                 "last5": home_last5,
                 "last10": home_overall,
+                "window": home_form,
                 "atHome": home_venue,
                 "restDays": _rest_days(home_rows, kickoff),
             },
             "away": {
                 "last5": away_last5,
                 "last10": away_overall,
+                "window": away_form,
                 "away": away_venue,
                 "restDays": _rest_days(away_rows, kickoff),
             },
             "h2h": h2h,
             "injuriesIncluded": False,
+            "lineupScenario": {
+                "home": home_lineup,
+                "away": away_lineup,
+            },
         },
         "h2h": h2h,
     }
@@ -321,8 +392,9 @@ def build_prediction(
     away_rest = _rest_days(away_rows, kickoff)
     home_factor, home_rest_label = _rest_factor(home_rest)
     away_factor, away_rest_label = _rest_factor(away_rest)
-    lam_home = _clamp(lam_home * home_factor)
-    lam_away = _clamp(lam_away * away_factor)
+    # Un jugador local fuera baja el ataque local y endurece menos la defensa local → más goles del visitante.
+    lam_home = _clamp(lam_home * home_factor * home_lineup["attack"] / max(away_lineup["defense"], 0.72))
+    lam_away = _clamp(lam_away * away_factor * away_lineup["attack"] / max(home_lineup["defense"], 0.72))
 
     matrix = score_matrix(lam_home, lam_away)
     if not matrix:
@@ -348,8 +420,8 @@ def build_prediction(
         for home_goals, away_goals, probability in ranking
     ]
 
-    sample_home = home_overall["n"]
-    sample_away = away_overall["n"]
+    sample_home = home_form["n"]
+    sample_away = away_form["n"]
     if season and sample_home >= 8 and sample_away >= 8:
         confidence = "alta"
     elif sample_home >= 5 and sample_away >= 5:
@@ -364,23 +436,35 @@ def build_prediction(
         "away": f"la victoria de {away_name}",
     }[favorite]
     weight_text = (
-        f"La tasa combina {int(weights['season'] * 100)}% del modelo de temporada y {int(weights['recent'] * 100)}% de la forma reciente."
+        f"La tasa combina {int(weights['season'] * 100)}% del modelo de temporada y {int(weights['recent'] * 100)}% de la forma de los últimos {window} partidos."
         if weights["season"] and weights["recent"]
         else (
             "La tasa sale solo del modelo de temporada porque la forma reciente no tiene suficientes partidos."
             if weights["season"]
-            else "La tasa sale solo de la forma reciente porque la competición no tiene una muestra suficiente para el ajuste de temporada."
+            else f"La tasa sale solo de la forma de los últimos {window} partidos porque la competición no tiene una muestra suficiente para el ajuste de temporada."
         )
     )
     analysis = [
         f"La mayor probabilidad es {favorite_label}: {probabilities['home']}% local, {probabilities['draw']}% empate y {probabilities['away']}% visita. El modelo espera {lam_home:.2f} goles de {home_name} y {lam_away:.2f} de {away_name}.",
-        f"{home_name} suma {home_last5['points']} puntos en sus últimos {home_last5['n']} partidos y {home_overall['points']} en los últimos {home_overall['n']}. {away_name} suma {away_last5['points']} de {away_last5['n']} y {away_overall['points']} de {away_overall['n']}.",
+        f"{home_name} suma {home_form['points']} puntos en sus últimos {home_form['n']} partidos (ventana {window}). {away_name} suma {away_form['points']} de {away_form['n']}.",
         f"Rendimiento del local en casa: {_fmt(home_venue['gf'])} goles a favor y {_fmt(home_venue['ga'])} en contra"
         + (f" en {home_venue['n']} partidos." if home_venue["n"] else ". Información no disponible para una muestra en casa.")
         + f" El visitante fuera: {_fmt(away_venue['gf'])} a favor y {_fmt(away_venue['ga'])} en contra"
         + (f" en {away_venue['n']} partidos." if away_venue["n"] else ". Información no disponible para una muestra como visitante."),
         weight_text,
     ]
+    if home_lineup.get("removed") or away_lineup.get("removed"):
+        home_out = ", ".join(item["name"] for item in home_lineup.get("removed") or []) or "ninguno"
+        away_out = ", ".join(item["name"] for item in away_lineup.get("removed") or []) or "ninguno"
+        analysis.append(
+            f"Escenario de alineación: fuera del local {home_out}; fuera del visitante {away_out}. "
+            f"Factores aplicados local ataque×{home_lineup['attack']:.2f} defensa×{home_lineup['defense']:.2f}, "
+            f"visita ataque×{away_lineup['attack']:.2f} defensa×{away_lineup['defense']:.2f}."
+        )
+    else:
+        analysis.append(
+            "No hay reportes médicos ni de suspensiones en la API. Sin jugadores marcados como no disponibles, la alineación no altera el pronóstico base."
+        )
     if h2h and h2h.get("available") and h2h.get("played"):
         analysis.append(
             f"En {h2h['played']} enfrentamientos disponibles, {home_name} ganó {h2h['homeWins']}, empató {h2h['draws']} y perdió {h2h['awayWins']}. Ese historial se muestra como contexto y no modifica la tasa de goles."
@@ -395,9 +479,7 @@ def build_prediction(
         analysis.append(f"{away_name} jugó hace {away_rest} días, así que su tasa ofensiva se reduce un 3%.")
     elif away_rest_label == "largo":
         analysis.append(f"{away_name} lleva {away_rest} días sin jugar, así que su tasa ofensiva sube un 2%.")
-    analysis.append(
-        "No hay reportes médicos ni de suspensiones en la API, así que la disponibilidad de jugadores no altera el pronóstico. Estas cifras son probabilidades del modelo, no un resultado seguro."
-    )
+    analysis.append("Estas cifras son probabilidades del modelo, no un resultado seguro.")
 
     return {
         **base,
@@ -421,5 +503,7 @@ def build_prediction(
             "awayMatches": sample_away,
             "seasonMatches": len(season_matches),
             "seasonModel": season is not None,
+            "window": window,
         },
+        "lineup": {"home": home_lineup, "away": away_lineup},
     }

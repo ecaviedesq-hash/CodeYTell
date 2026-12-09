@@ -12,7 +12,7 @@ import httpx
 from .config import OPENAI_API_KEY, TIMEZONE
 from .football import FootballClient, NotFoundError, UpstreamError
 from .index import SearchIndex
-from .model import build_prediction
+from .model import build_prediction, lineup_factors, summarize
 from .normalize import (
     FINISHED,
     UPCOMING,
@@ -31,7 +31,7 @@ from .normalize import (
     team_result_rows,
 )
 
-logger = logging.getLogger("codeytell.service")
+logger = logging.getLogger("Pelototal.service")
 TZ = ZoneInfo(TIMEZONE)
 NUMBER_RE = re.compile(r"\d+(?:[.,]\d+)?")
 
@@ -224,7 +224,7 @@ class FootballService:
             except (NotFoundError, UpstreamError):
                 return {"matches": []}
 
-    async def prediction(self, match_id: int) -> dict:
+    async def _prediction_context(self, match_id: int) -> dict:
         raw = await self.raw_match(match_id)
         card = normalize_match(raw)
         if not card.get("home") or not card.get("away"):
@@ -246,16 +246,31 @@ class FootballService:
             "matches": [],
             "note": "Información no disponible",
         }
+        return {
+            "raw": raw,
+            "card": card,
+            "home_rows": team_result_rows(home_payload, home_id),
+            "away_rows": team_result_rows(away_payload, away_id),
+            "season_rows": season_goal_rows(season_payload),
+            "h2h": h2h,
+            "home_matches": home_payload,
+            "away_matches": away_payload,
+        }
+
+    async def prediction(self, match_id: int, window: int = 10) -> dict:
+        ctx = await self._prediction_context(match_id)
+        card = ctx["card"]
         result = build_prediction(
             card["home"]["name"],
             card["away"]["name"],
-            home_id,
-            away_id,
-            team_result_rows(home_payload, home_id),
-            team_result_rows(away_payload, away_id),
-            season_goal_rows(season_payload),
-            h2h,
+            card["home"]["id"],
+            card["away"]["id"],
+            ctx["home_rows"],
+            ctx["away_rows"],
+            ctx["season_rows"],
+            ctx["h2h"],
             parse_utc(card.get("utcDate")),
+            window=window,
         )
         paragraphs, explanation = await polish_analysis(result.get("analysis") or [])
         result["analysis"] = paragraphs
@@ -269,6 +284,169 @@ class FootballService:
             "competition": card["competition"],
         }
         return result
+
+    async def explorer(
+        self,
+        match_id: int,
+        window: int = 10,
+        unavailable_home: list[int] | None = None,
+        unavailable_away: list[int] | None = None,
+    ) -> dict:
+        window = 5 if window <= 5 else 10 if window <= 10 else 20
+        ctx = await self._prediction_context(match_id)
+        card = ctx["card"]
+        home_team, away_team = await asyncio.gather(
+            self.team(card["home"]["id"]),
+            self.team(card["away"]["id"]),
+        )
+        home_lineup = lineup_factors(home_team["squad"], set(unavailable_home or []))
+        away_lineup = lineup_factors(away_team["squad"], set(unavailable_away or []))
+        baseline = build_prediction(
+            card["home"]["name"],
+            card["away"]["name"],
+            card["home"]["id"],
+            card["away"]["id"],
+            ctx["home_rows"],
+            ctx["away_rows"],
+            ctx["season_rows"],
+            ctx["h2h"],
+            parse_utc(card.get("utcDate")),
+            window=window,
+        )
+        scenario = build_prediction(
+            card["home"]["name"],
+            card["away"]["name"],
+            card["home"]["id"],
+            card["away"]["id"],
+            ctx["home_rows"],
+            ctx["away_rows"],
+            ctx["season_rows"],
+            ctx["h2h"],
+            parse_utc(card.get("utcDate")),
+            window=window,
+            home_lineup=home_lineup,
+            away_lineup=away_lineup,
+        )
+
+        def calendar_from_rows(rows: list[dict], upcoming_cards: list[dict]) -> dict:
+            now = datetime.now(TZ)
+            finished = []
+            for row in rows:
+                moment = parse_utc(row.get("date"))
+                if moment is not None:
+                    finished.append(moment.astimezone(TZ))
+            finished.sort()
+            upcoming_dates = []
+            for item in upcoming_cards:
+                moment = parse_utc(item.get("utcDate"))
+                if moment is not None and moment.astimezone(TZ) >= now:
+                    upcoming_dates.append(moment.astimezone(TZ))
+            upcoming_dates.sort()
+            last_14 = sum(1 for moment in finished if 0 <= (now - moment).days <= 14)
+            last_30 = sum(1 for moment in finished if 0 <= (now - moment).days <= 30)
+            return {
+                "kind": "estimacion",
+                "matchesLast14Days": last_14,
+                "matchesLast30Days": last_30,
+                "daysSinceLastMatch": (now.date() - finished[-1].date()).days if finished else None,
+                "daysUntilNext": (upcoming_dates[0].date() - now.date()).days if upcoming_dates else None,
+                "note": "Estimación estadística a partir del calendario. No indica fatiga individual ni una lesión.",
+            }
+
+        def pack_team(profile: dict, rows: list[dict], payload: dict, side: str) -> dict:
+            finished_cards = []
+            upcoming_cards = []
+            for match in payload.get("matches") or []:
+                if not (match.get("homeTeam") or {}).get("id") or not (match.get("awayTeam") or {}).get("id"):
+                    continue
+                card_item = normalize_match(match)
+                if card_item["status"] in FINISHED:
+                    finished_cards.append(card_item)
+                elif card_item["status"] in UPCOMING:
+                    upcoming_cards.append(card_item)
+            finished_cards.sort(key=lambda item: item.get("utcDate") or "", reverse=True)
+            unavailable = set((unavailable_home if side == "home" else unavailable_away) or [])
+            form = summarize(rows[:window])
+            return {
+                "team": {
+                    "id": profile["id"],
+                    "name": profile["name"],
+                    "shortName": profile["shortName"],
+                    "tla": profile["tla"],
+                    "crest": profile["crest"],
+                    "country": profile.get("country"),
+                },
+                "standing": profile.get("standing"),
+                "form": form,
+                "recentMatches": finished_cards[:window],
+                "squad": [
+                    {
+                        **player,
+                        "available": player["id"] not in unavailable,
+                        "medicalStatus": "Sin reporte médico",
+                    }
+                    for player in profile["squad"]
+                ],
+                "calendar": calendar_from_rows(rows, upcoming_cards),
+                "medical": {
+                    "injured": "Información no disponible",
+                    "injuryType": "Información no disponible",
+                    "recovery": "Información no disponible",
+                    "suspended": "Información no disponible",
+                    "doubtful": "Información no disponible",
+                    "minutes": "Información no disponible",
+                    "note": "Reporte médico no confirmado. football-data.org no publica lesiones ni sanciones.",
+                },
+            }
+
+        delta = None
+        if baseline.get("available") and scenario.get("available"):
+            base_p = baseline["probabilities"]
+            scen_p = scenario["probabilities"]
+            delta = {
+                "home": round(scen_p["home"] - base_p["home"], 1),
+                "draw": round(scen_p["draw"] - base_p["draw"], 1),
+                "away": round(scen_p["away"] - base_p["away"], 1),
+                "lambdaHome": round(scenario["lambdas"]["home"] - baseline["lambdas"]["home"], 2),
+                "lambdaAway": round(scenario["lambdas"]["away"] - baseline["lambdas"]["away"], 2),
+            }
+
+        return {
+            "match": card,
+            "window": window,
+            "windows": [5, 10, 20],
+            "source": "football-data.org",
+            "home": pack_team(home_team, ctx["home_rows"], ctx["home_matches"], "home"),
+            "away": pack_team(away_team, ctx["away_rows"], ctx["away_matches"], "away"),
+            "baseline": {
+                "available": baseline.get("available"),
+                "probabilities": baseline.get("probabilities"),
+                "lambdas": baseline.get("lambdas"),
+                "confidence": baseline.get("confidence"),
+            },
+            "scenario": {
+                "available": scenario.get("available"),
+                "reason": scenario.get("reason"),
+                "probabilities": scenario.get("probabilities"),
+                "lambdas": scenario.get("lambdas"),
+                "overUnder": scenario.get("overUnder"),
+                "scorelines": scenario.get("scorelines"),
+                "confidence": scenario.get("confidence"),
+                "analysis": scenario.get("analysis") or [],
+                "lineup": scenario.get("lineup"),
+            },
+            "delta": delta,
+            "unavailable": {
+                "home": unavailable_home or [],
+                "away": unavailable_away or [],
+            },
+            "notes": [
+                "Haz clic en un escudo para abrir las estadísticas de ese equipo dentro del explorador.",
+                "Selecciona un jugador para ver su estado físico. Los partes médicos confirmados no están en la API.",
+                "Cambia la ventana a 5, 10 o 20 partidos para recalcular la forma reciente.",
+                "Marca jugadores como no disponibles para ver un escenario de alineación; no inventa lesiones.",
+            ],
+        }
 
     async def _safe_h2h(self, match_id: int) -> dict | None:
         try:

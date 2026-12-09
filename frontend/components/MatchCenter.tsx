@@ -49,7 +49,14 @@ export function MatchCenter() {
 
   return (
     <div className="mx-auto max-w-5xl">
-      <p className="text-[11px] uppercase tracking-[0.18em] text-lime">Centro de análisis</p>
+      <div className="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <p className="text-[11px] uppercase tracking-[0.18em] text-lime">Centro de análisis</p>
+        </div>
+        <Link href={`/explorador/${match.id}`} className="rounded-full bg-lime px-4 py-2 text-sm font-semibold text-ink">
+          Abrir Match Explorer
+        </Link>
+      </div>
       <div className="mt-3 panel">
         <div className="mb-6 flex flex-wrap items-center justify-between gap-3 text-sm text-mist">
           <span className="flex items-center gap-2">

@@ -28,7 +28,7 @@ from .service import FootballService
 from .store import Store
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s %(message)s")
-logger = logging.getLogger("codeytell")
+logger = logging.getLogger("Pelototal")
 CLIENT_RE = re.compile(r"^[A-Za-z0-9-]{8,64}$")
 
 
@@ -59,14 +59,14 @@ async def lifespan(app: FastAPI):
     app.state.store = store
     app.state.service = service
     warmer = asyncio.create_task(service.warm())
-    logger.info("CodeYTell listo. Supabase: %s. Favoritos: %s", store.status(), store.storage())
+    logger.info("Pelototal listo. Supabase: %s. Favoritos: %s", store.status(), store.storage())
     yield
     warmer.cancel()
     await client.close()
     await store.close()
 
 
-app = FastAPI(title="CodeYTell", version="1.0.0", lifespan=lifespan)
+app = FastAPI(title="Pelototal", version="1.0.0", lifespan=lifespan)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"],
@@ -113,7 +113,7 @@ async def health(request: Request):
     current = store(request)
     return {
         "ok": True,
-        "app": "CodeYTell",
+        "app": "Pelototal",
         "footballConfigured": bool(FOOTBALL_API_TOKEN),
         "dataSource": "football-data.org",
         "supabase": current.status(),
@@ -139,9 +139,59 @@ async def match_detail(match_id: int, request: Request):
 
 
 @app.get("/api/matches/{match_id}/prediction")
-async def match_prediction(match_id: int, request: Request):
+async def match_prediction(match_id: int, request: Request, window: int = 10):
     try:
-        return await service(request).prediction(match_id)
+        return await service(request).prediction(match_id, window=window)
+    except (NotFoundError, UpstreamError) as error:
+        raise translate(error) from error
+
+
+class ExplorerIn(BaseModel):
+    window: int = 10
+    unavailableHome: list[int] = []
+    unavailableAway: list[int] = []
+
+
+@app.get("/api/matches/{match_id}/explorer")
+async def match_explorer_get(
+    match_id: int,
+    request: Request,
+    window: int = 10,
+    unavailableHome: str = "",
+    unavailableAway: str = "",
+):
+    def parse_ids(raw: str) -> list[int]:
+        ids = []
+        for part in raw.split(","):
+            part = part.strip()
+            if not part:
+                continue
+            try:
+                ids.append(int(part))
+            except ValueError:
+                continue
+        return ids
+
+    try:
+        return await service(request).explorer(
+            match_id,
+            window=window,
+            unavailable_home=parse_ids(unavailableHome),
+            unavailable_away=parse_ids(unavailableAway),
+        )
+    except (NotFoundError, UpstreamError) as error:
+        raise translate(error) from error
+
+
+@app.post("/api/matches/{match_id}/explorer")
+async def match_explorer_post(match_id: int, body: ExplorerIn, request: Request):
+    try:
+        return await service(request).explorer(
+            match_id,
+            window=body.window,
+            unavailable_home=body.unavailableHome,
+            unavailable_away=body.unavailableAway,
+        )
     except (NotFoundError, UpstreamError) as error:
         raise translate(error) from error
 

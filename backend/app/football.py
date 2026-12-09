@@ -8,7 +8,7 @@ import httpx
 
 from .cache import DiskCache, RateLimiter
 
-logger = logging.getLogger("codeytell.football")
+logger = logging.getLogger("Pelototal.football")
 
 
 class UpstreamError(RuntimeError):
@@ -32,7 +32,7 @@ class FootballClient:
             timeout=25,
             headers={
                 "X-Auth-Token": self.token,
-                "User-Agent": "CodeYTell/1.0",
+                "User-Agent": "Pelototal/1.0",
             },
         )
 

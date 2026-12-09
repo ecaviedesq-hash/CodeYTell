@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
@@ -39,7 +39,7 @@ export function Dashboard() {
   useEffect(() => {
     if (!data || alerts !== "granted") return;
     const favoriteTeams = new Set(favorites.filter((item) => item.entityType === "team").map((item) => item.entityId));
-    const key = "codeytell-scores";
+    const key = "Pelototal-scores";
     const previous = JSON.parse(sessionStorage.getItem(key) || "{}") as Record<string, string>;
     const next = { ...previous };
     const pool = [...data.live, ...data.results, ...data.upcoming];
@@ -47,7 +47,7 @@ export function Dashboard() {
       if (!favoriteTeams.has(String(match.home.id)) && !favoriteTeams.has(String(match.away.id))) continue;
       const signature = `${match.score.home}-${match.score.away}-${match.status}`;
       if (previous[match.id] && previous[match.id] !== signature && match.score.home !== null) {
-        new Notification("CodeYTell", {
+        new Notification("Pelototal", {
           body: `${match.home.shortName} ${match.score.home}-${match.score.away} ${match.away.shortName}`,
         });
       }

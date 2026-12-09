@@ -8,7 +8,7 @@ from pathlib import Path
 
 import httpx
 
-logger = logging.getLogger("codeytell.store")
+logger = logging.getLogger("Pelototal.store")
 
 
 class Store:

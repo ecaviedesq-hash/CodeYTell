@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Manrope, Outfit } from "next/font/google";
 import { Shell } from "@/components/Shell";
 import "./globals.css";
@@ -8,8 +8,8 @@ const body = Manrope({ subsets: ["latin"], variable: "--font-body" });
 
 export const metadata: Metadata = {
   title: {
-    default: "CodeYTell",
-    template: "%s · CodeYTell",
+    default: "Pelototal",
+    template: "%s · Pelototal",
   },
   description: "Análisis de partidos, rendimiento y predicciones estadísticas de fútbol.",
 };

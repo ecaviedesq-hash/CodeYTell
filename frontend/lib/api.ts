@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import type { HistoryItem } from "./types";
 
-const CLIENT_KEY = "codeytell-client";
+const CLIENT_KEY = "Pelototal-client";
 
 export function clientId() {
   let id = localStorage.getItem(CLIENT_KEY);
@@ -66,7 +66,7 @@ export function useFetch<T>(path: string | null) {
 export async function remember(item: HistoryItem) {
   try {
     await api("/api/history", { method: "POST", body: JSON.stringify(item) });
-    window.dispatchEvent(new Event("codeytell-history"));
+    window.dispatchEvent(new Event("Pelototal-history"));
   } catch {
     // El historial no debe bloquear la navegación.
   }

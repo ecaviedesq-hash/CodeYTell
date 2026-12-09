@@ -1,15 +1,16 @@
-"use client";
+﻿"use client";
 
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
-import { Activity, Heart, LayoutDashboard, Search } from "lucide-react";
+import { Activity, Compass, Heart, LayoutDashboard, Search } from "lucide-react";
 import { api } from "@/lib/api";
 import type { CompetitionBrief, SearchResponse } from "@/lib/types";
 import { AppState, useAppState } from "./AppState";
 
 const NAV = [
   { href: "/", label: "Inicio", icon: LayoutDashboard },
+  { href: "/explorador", label: "Explorer", icon: Compass },
   { href: "/lesiones", label: "Lesiones", icon: Activity },
   { href: "/favoritos", label: "Favoritos", icon: Heart },
 ];
@@ -39,7 +40,13 @@ function ShellFrame({ children }: { children: React.ReactNode }) {
         <Logo />
         <nav className="mt-8 space-y-1">
           {NAV.map((item) => (
-            <NavLink key={item.href} href={item.href} label={item.label} icon={item.icon} active={pathname === item.href} />
+            <NavLink
+              key={item.href}
+              href={item.href}
+              label={item.label}
+              icon={item.icon}
+              active={item.href === "/" ? pathname === "/" : pathname === item.href || pathname.startsWith(`${item.href}/`)}
+            />
           ))}
         </nav>
         <p className="mb-2 mt-8 px-2 text-[11px] uppercase tracking-[0.16em] text-mist">Competiciones</p>
@@ -83,7 +90,13 @@ function ShellFrame({ children }: { children: React.ReactNode }) {
             key={item.href}
             href={item.href}
             className={`flex flex-1 flex-col items-center gap-1 rounded-2xl py-2 text-[11px] ${
-              pathname === item.href ? "text-lime" : "text-mist"
+              item.href === "/"
+                ? pathname === "/"
+                  ? "text-lime"
+                  : "text-mist"
+                : pathname === item.href || pathname.startsWith(`${item.href}/`)
+                  ? "text-lime"
+                  : "text-mist"
             }`}
           >
             <item.icon size={18} />
@@ -105,7 +118,7 @@ function Logo() {
         </svg>
       </span>
       <span>
-        <span className="block font-display text-lg leading-none">CodeYTell</span>
+        <span className="block font-display text-lg leading-none">Pelototal</span>
         <span className="mt-1 block text-[11px] uppercase tracking-[0.16em] text-mist">Análisis de fútbol</span>
       </span>
     </Link>

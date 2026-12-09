@@ -112,6 +112,7 @@ export type Prediction = {
   methodology: string[];
   explanation?: string;
   confidence?: string;
+  window?: number;
   weights?: { season: number; recent: number };
   lambdas?: { home: number; away: number };
   probabilities?: { home: number; draw: number; away: number };
@@ -120,10 +121,10 @@ export type Prediction = {
   scorelines?: { home: number; away: number; probability: number }[];
   expectedGoals?: { home: number; away: number; label: string };
   analysis: string[];
-  sample?: { homeMatches: number; awayMatches: number; seasonMatches: number; seasonModel: boolean };
+  sample?: { homeMatches: number; awayMatches: number; seasonMatches: number; seasonModel: boolean; window?: number };
   features: {
-    home: { last5: FormSummary; last10: FormSummary; atHome: FormSummary; restDays: number | null };
-    away: { last5: FormSummary; last10: FormSummary; away: FormSummary; restDays: number | null };
+    home: { last5: FormSummary; last10: FormSummary; window?: FormSummary; atHome: FormSummary; restDays: number | null };
+    away: { last5: FormSummary; last10: FormSummary; window?: FormSummary; away: FormSummary; restDays: number | null };
     h2h: H2H | null;
     injuriesIncluded: boolean;
   };
@@ -135,6 +136,78 @@ export type Prediction = {
     away: TeamBrief;
     competition: CompetitionBrief | null;
   };
+};
+
+export type ExplorerPlayer = Player & {
+  available: boolean;
+  medicalStatus: string;
+};
+
+export type ExplorerSide = {
+  team: TeamBrief & { country?: string | null };
+  standing: {
+    position: number | null;
+    points: number | null;
+    goalDifference: number | null;
+  } | null;
+  form: FormSummary;
+  recentMatches: Match[];
+  squad: ExplorerPlayer[];
+  calendar: {
+    kind: string;
+    matchesLast14Days: number;
+    matchesLast30Days: number;
+    daysSinceLastMatch: number | null;
+    daysUntilNext: number | null;
+    note: string;
+  };
+  medical: {
+    injured: string;
+    injuryType: string;
+    recovery: string;
+    suspended: string;
+    doubtful: string;
+    minutes: string;
+    note: string;
+  };
+};
+
+export type MatchExplorerData = {
+  match: Match;
+  window: number;
+  windows: number[];
+  source: string;
+  home: ExplorerSide;
+  away: ExplorerSide;
+  baseline: {
+    available?: boolean;
+    probabilities?: { home: number; draw: number; away: number };
+    lambdas?: { home: number; away: number };
+    confidence?: string;
+  };
+  scenario: {
+    available?: boolean;
+    reason?: string | null;
+    probabilities?: { home: number; draw: number; away: number };
+    lambdas?: { home: number; away: number };
+    overUnder?: { line: number; over: number; under: number };
+    scorelines?: { home: number; away: number; probability: number }[];
+    confidence?: string;
+    analysis: string[];
+    lineup?: {
+      home: { attack: number; defense: number; removed: { id: number; name: string }[]; note: string | null };
+      away: { attack: number; defense: number; removed: { id: number; name: string }[]; note: string | null };
+    };
+  };
+  delta: {
+    home: number;
+    draw: number;
+    away: number;
+    lambdaHome: number;
+    lambdaAway: number;
+  } | null;
+  unavailable: { home: number[]; away: number[] };
+  notes: string[];
 };
 
 export type SeasonStats = {

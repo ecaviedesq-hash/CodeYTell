@@ -75,3 +75,47 @@ body {
 .chip-active {
   @apply border-lime/50 bg-lime text-ink hover:text-ink;
 }
+
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+.reveal-in {
+  opacity: 1;
+  transform: none;
+}
+
+.crest-shell {
+  @apply grid place-items-center rounded-full bg-white/[0.04] p-3 transition duration-300;
+}
+
+.crest-shell:hover {
+  transform: translateY(-4px) scale(1.04);
+  box-shadow: 0 0 0 1px rgba(198, 241, 53, 0.35), 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+.crest-active {
+  box-shadow: 0 0 0 1px rgba(198, 241, 53, 0.55), 0 0 28px rgba(198, 241, 53, 0.18);
+}
+
+@keyframes crest-pop {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.12) rotate(-4deg);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.crest-pop {
+  animation: crest-pop 0.65s ease;
+}
+
+.team-spotlight {
+  transition: box-shadow 0.35s ease, transform 0.35s ease;
+}

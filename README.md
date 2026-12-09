@@ -1,4 +1,4 @@
-# CodeYTell
+﻿# Pelototal
 
 Plataforma de análisis de fútbol. El panel, los partidos, los perfiles y las predicciones usan datos reales de [football-data.org](https://www.football-data.org/). Si un dato no viene en la API, la interfaz muestra «Información no disponible».
 
@@ -7,6 +7,7 @@ Plataforma de análisis de fútbol. El panel, los partidos, los perfiles y las p
 - Dashboard con partidos del día, en vivo, próximos y resultados.
 - Tarjetas con escudos que abren el perfil del equipo.
 - Centro de partido: estadísticas, plantillas, historial, análisis y predicción.
+- Match Explorer: escudos interactivos, forma de 5/10/20 partidos, estado físico por jugador y escenarios de alineación.
 - Perfiles de equipos y jugadores, clasificación y goleadores.
 - Favoritos, buscador, historial de consultas y alertas de marcador.
 - Lesiones: el parte médico y la estimación de calendario van separados.

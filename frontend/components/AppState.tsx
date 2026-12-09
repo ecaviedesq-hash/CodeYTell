@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 import { api } from "@/lib/api";
@@ -32,8 +32,8 @@ export function AppState({ children }: { children: React.ReactNode }) {
     void refreshFavorites().catch(() => undefined);
     void refreshHistory().catch(() => undefined);
     const onHistory = () => void refreshHistory().catch(() => undefined);
-    window.addEventListener("codeytell-history", onHistory);
-    return () => window.removeEventListener("codeytell-history", onHistory);
+    window.addEventListener("Pelototal-history", onHistory);
+    return () => window.removeEventListener("Pelototal-history", onHistory);
   }, [refreshFavorites, refreshHistory]);
 
   const has = useCallback(

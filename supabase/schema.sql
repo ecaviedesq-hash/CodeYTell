@@ -1,4 +1,4 @@
--- CodeYTell: favoritos e historial.
+﻿-- Pelototal: favoritos e historial.
 -- Pégalo en el editor SQL de Supabase y ejecútalo una vez.
 -- La clave publicable no puede crear tablas; por eso este paso es manual.
 
