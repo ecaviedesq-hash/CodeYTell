@@ -16,6 +16,14 @@ FOOTBALL_API_BASE = os.getenv("FOOTBALL_API_BASE", "https://api.football-data.or
 SUPABASE_URL = os.getenv("SUPABASE_URL", "").rstrip("/")
 SUPABASE_KEY = os.getenv("SUPABASE_PUBLISHABLE_KEY", "").strip()
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "").strip()
+ALLOWED_ORIGINS = [
+    origin.strip()
+    for origin in os.getenv(
+        "ALLOWED_ORIGINS",
+        "http://localhost:3000,http://127.0.0.1:3000",
+    ).split(",")
+    if origin.strip()
+]
 
 DATA_DIR = BACKEND_DIR / "data"
 CACHE_DIR = DATA_DIR / "cache"

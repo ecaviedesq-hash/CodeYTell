@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: pelototal-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: FOOTBALL_API_TOKEN
+        sync: false
+      - key: FOOTBALL_API_BASE
+        value: https://api.football-data.org/v4
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_PUBLISHABLE_KEY
+        sync: false
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: PYTHON_VERSION
+        value: "3.12.8"

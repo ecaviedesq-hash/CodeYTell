@@ -13,6 +13,7 @@ from pydantic import BaseModel, Field
 
 from .cache import DiskCache
 from .config import (
+    ALLOWED_ORIGINS,
     CACHE_DIR,
     FOOTBALL_API_BASE,
     FOOTBALL_API_TOKEN,
@@ -69,7 +70,8 @@ async def lifespan(app: FastAPI):
 app = FastAPI(title="Pelototal", version="1.0.0", lifespan=lifespan)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"],
+    allow_origins=ALLOWED_ORIGINS or ["http://localhost:3000", "http://127.0.0.1:3000"],
+    allow_origin_regex=r"https://.*\.(vercel\.app|trycloudflare\.com)$",
     allow_methods=["*"],
     allow_headers=["*"],
 )
