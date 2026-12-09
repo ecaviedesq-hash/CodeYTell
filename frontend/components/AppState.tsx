@@ -32,8 +32,8 @@ export function AppState({ children }: { children: React.ReactNode }) {
     void refreshFavorites().catch(() => undefined);
     void refreshHistory().catch(() => undefined);
     const onHistory = () => void refreshHistory().catch(() => undefined);
-    window.addEventListener("Pelototal-history", onHistory);
-    return () => window.removeEventListener("Pelototal-history", onHistory);
+    window.addEventListener("pelototal-history", onHistory);
+    return () => window.removeEventListener("pelototal-history", onHistory);
   }, [refreshFavorites, refreshHistory]);
 
   const has = useCallback(

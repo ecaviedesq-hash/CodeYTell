@@ -54,7 +54,7 @@ export function PlayerView() {
             <p className="mt-1 text-sm text-mist">
               {showValue(data.nationality)} · {data.age !== null ? `${data.age} años` : "Edad: información no disponible"}
             </p>
-            {!data.photo && <p className="text-xs text-mist">Fotografía: {data.photoNote}</p>}
+            {!data.photo && <p className="text-xs text-mist">Fotografía: {data.photoNote || "Información no disponible"}</p>}
           </div>
         </div>
         <FavoriteButton entityType="player" entityId={data.id} name={data.name} crest={null} teamId={data.team?.id} />

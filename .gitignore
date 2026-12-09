@@ -19,6 +19,10 @@ frontend/node_modules/
 frontend/.next/
 frontend/out/
 
+# Snapshot local. El sitio público vive en la rama gh-pages.
+frontend/public/static-api/**
+!frontend/public/static-api/manifest.json
+
 # Muestras locales
 _matches.json
 _match.json

@@ -36,21 +36,13 @@ Abre http://localhost:3000.
 
 Copia `.env.example` a `.env` si todavía no existe. El token de fútbol y la clave de Supabase solo los lee el backend.
 
-## Publicar un enlace para otras personas
+## Enlace público (gratis)
 
-GitHub Pages (`*.github.io`) no sirve: solo muestra el README. Pelototal necesita frontend + API.
+https://ecaviedesq-hash.github.io/CodeYTell/
 
-1. **Backend en Render**  
-   - New → Blueprint → repo `CodeYTell` (usa `render.yaml`).  
-   - Env vars: `FOOTBALL_API_TOKEN`, `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY`, y `ALLOWED_ORIGINS` con la URL de Vercel.  
-   - Anota la URL del servicio, por ejemplo `https://pelototal-api.onrender.com`.
+Ese HTTPS es GitHub Pages. Sirve un snapshot de los partidos del día (dashboard, equipos, jugadores y Match Explorer). No cobra. Los marcadores no se actualizan solos: hay que volver a exportar y publicar la rama `gh-pages`.
 
-2. **Frontend en Vercel**  
-   - Importa el mismo repo. Root Directory: `frontend`.  
-   - Env var: `BACKEND_URL=https://pelototal-api.onrender.com` (sin slash final).  
-   - Despliega y comparte la URL `https://….vercel.app`.
-
-El plan gratuito de Render puede dormir tras inactividad; la primera visita puede tardar ~30–60 s.
+Desarrollo local completo (API en vivo) sigue siendo `localhost:3000` + puerto 8000.
 
 ## Supabase
 
