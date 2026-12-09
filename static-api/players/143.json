@@ -1,0 +1,38 @@
+{
+  "id": 143,
+  "name": "Manuel Akanji",
+  "nationality": "Switzerland",
+  "position": "Defence",
+  "positionLabel": "Defensa",
+  "dateOfBirth": "1995-07-19",
+  "age": 31,
+  "shirtNumber": 5,
+  "team": {
+    "id": 108,
+    "name": "FC Internazionale Milano",
+    "shortName": "Inter",
+    "tla": "INT",
+    "crest": "https://crests.football-data.org/108.png"
+  },
+  "photo": null,
+  "photoNote": "Información no disponible",
+  "seasonStats": {
+    "available": false,
+    "competition": "Serie A",
+    "goals": null,
+    "assists": null,
+    "playedMatches": null,
+    "penalties": null,
+    "minutes": null,
+    "note": "Información no disponible"
+  },
+  "availability": {
+    "medical": "Información no disponible",
+    "note": "La API no publica lesiones confirmadas, suspensiones ni tiempo de recuperación."
+  },
+  "trend": {
+    "available": false,
+    "note": "Información no disponible. La API no entrega la evolución partido a partido del jugador."
+  },
+  "source": "football-data.org"
+}

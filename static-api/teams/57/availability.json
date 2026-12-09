@@ -1,0 +1,181 @@
+{
+  "team": {
+    "id": 57,
+    "name": "Arsenal FC",
+    "shortName": "Arsenal",
+    "tla": "ARS",
+    "crest": "https://crests.football-data.org/57.png"
+  },
+  "source": "football-data.org",
+  "medicalReportsAvailable": false,
+  "updatedAt": "2026-12-09T14:52:24.882913-05:00",
+  "medical": {
+    "injured": "Información no disponible",
+    "injuryType": "Información no disponible",
+    "recovery": "Información no disponible",
+    "suspended": "Información no disponible",
+    "doubtful": "Información no disponible",
+    "minutes": "Información no disponible",
+    "note": "Reporte médico no confirmado. football-data.org no publica lesiones, sanciones ni minutos."
+  },
+  "calendar": {
+    "kind": "estimacion",
+    "matchesLast14Days": 4,
+    "matchesLast30Days": 5,
+    "daysSinceLastMatch": 3,
+    "daysUntilNext": 0,
+    "note": "Estimación estadística a partir del calendario del equipo. No indica fatiga individual ni una lesión."
+  },
+  "squad": [
+    {
+      "id": 3189,
+      "name": "Kepa Arrizabalaga",
+      "positionLabel": "Portero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 4832,
+      "name": "David Raya",
+      "positionLabel": "Portero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 74831,
+      "name": "Illan Meslier",
+      "positionLabel": "Portero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 6154,
+      "name": "Ben White",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 6317,
+      "name": "Ezri Konsa",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 23128,
+      "name": "Gabriel Magalhães",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 80171,
+      "name": "William Saliba",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 98816,
+      "name": "Jurrien Timber",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 125674,
+      "name": "Piero Hincapié",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 133512,
+      "name": "Riccardo Calafiori",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 172839,
+      "name": "Cristhian Mosquera",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 1684,
+      "name": "Bruno Guimarães",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 4032,
+      "name": "Eberechi Eze",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 7427,
+      "name": "Martin Ødegaard",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 7935,
+      "name": "Mikel Merino",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 8215,
+      "name": "Declan Rice",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 115035,
+      "name": "Martín Zubimendi",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 244120,
+      "name": "Myles Lewis-Skelly",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 171,
+      "name": "Kai Havertz",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 8279,
+      "name": "Viktor Gyökeres",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 99813,
+      "name": "Bukayo Saka",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 144434,
+      "name": "Christos Tzolis",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 167720,
+      "name": "Noni Madueke",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 285128,
+      "name": "Max Dowman",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 302255,
+      "name": "Maalik Hashi",
+      "positionLabel": "Información no disponible",
+      "medicalStatus": "Sin reporte médico"
+    }
+  ]
+}

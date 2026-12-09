@@ -1,0 +1,211 @@
+{
+  "team": {
+    "id": 4,
+    "name": "Borussia Dortmund",
+    "shortName": "Dortmund",
+    "tla": "BVB",
+    "crest": "https://crests.football-data.org/4.png"
+  },
+  "source": "football-data.org",
+  "medicalReportsAvailable": false,
+  "updatedAt": "2026-12-09T14:51:25.953835-05:00",
+  "medical": {
+    "injured": "Información no disponible",
+    "injuryType": "Información no disponible",
+    "recovery": "Información no disponible",
+    "suspended": "Información no disponible",
+    "doubtful": "Información no disponible",
+    "minutes": "Información no disponible",
+    "note": "Reporte médico no confirmado. football-data.org no publica lesiones, sanciones ni minutos."
+  },
+  "calendar": {
+    "kind": "estimacion",
+    "matchesLast14Days": 3,
+    "matchesLast30Days": 4,
+    "daysSinceLastMatch": 3,
+    "daysUntilNext": 0,
+    "note": "Estimación estadística a partir del calendario del equipo. No indica fatiga individual ni una lesión."
+  },
+  "squad": [
+    {
+      "id": 334,
+      "name": "Gregor Kobel",
+      "positionLabel": "Portero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 7109,
+      "name": "Patrick Drewes",
+      "positionLabel": "Portero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 9389,
+      "name": "Alexander Meyer",
+      "positionLabel": "Portero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 176268,
+      "name": "Silas Ostrzinski",
+      "positionLabel": "Portero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 379,
+      "name": "Waldemar Anton",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 3183,
+      "name": "Emre Can",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 8805,
+      "name": "Ramy Bensebaini",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 44030,
+      "name": "Julian Ryerson",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 75539,
+      "name": "Nico Schlotterbeck",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 145937,
+      "name": "Daniel Svensson",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 246542,
+      "name": "Kouakou Gadou",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 261058,
+      "name": "Filippo Mané",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 276255,
+      "name": "Kaua Prates",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 290034,
+      "name": "Luca Reggiani",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 9551,
+      "name": "Marcel Sabitzer",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 53426,
+      "name": "Joey Veerman",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 101074,
+      "name": "Felix Kalu Nmecha",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 167570,
+      "name": "Carney Chukwuemeka",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 171692,
+      "name": "Jobe Bellingham",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 172452,
+      "name": "Ioannis Konstantelias",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 188476,
+      "name": "Ethan Nwaneri",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 246522,
+      "name": "Konstantinos Karetsas",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 250337,
+      "name": "Justin Lerma",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 278316,
+      "name": "Mussa Kaba",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 299456,
+      "name": "Enzo dos Santos",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 211,
+      "name": "Sehrou Guirassy",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 125151,
+      "name": "Fábio Silva",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 133903,
+      "name": "Maximilian Beier",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 279090,
+      "name": "Samuele Inácio",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 279093,
+      "name": "Mathis Albert",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    }
+  ]
+}

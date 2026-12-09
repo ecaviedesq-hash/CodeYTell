@@ -1,0 +1,96 @@
+{
+  "available": true,
+  "played": 2,
+  "homeWins": 2,
+  "draws": 0,
+  "awayWins": 0,
+  "homeGoals": 5,
+  "awayGoals": 1,
+  "matches": [
+    {
+      "id": 524112,
+      "utcDate": "2025-04-16T19:00:00Z",
+      "localDate": "2025-04-16",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 2,
+      "stage": "QUARTER_FINALS",
+      "stageLabel": "Cuartos",
+      "venue": null,
+      "referee": "François Letexier",
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "home": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "tla": "RMA",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "away": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 2,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2025-06-14T20:20:19Z"
+    },
+    {
+      "id": 524108,
+      "utcDate": "2025-04-08T19:00:00Z",
+      "localDate": "2025-04-08",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 1,
+      "stage": "QUARTER_FINALS",
+      "stageLabel": "Cuartos",
+      "venue": null,
+      "referee": "Irfan Peljto",
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "home": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "away": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "tla": "RMA",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "score": {
+        "home": 3,
+        "away": 0,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2025-06-14T20:20:19Z"
+    }
+  ],
+  "note": null
+}

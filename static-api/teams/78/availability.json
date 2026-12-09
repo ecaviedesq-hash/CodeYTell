@@ -1,0 +1,181 @@
+{
+  "team": {
+    "id": 78,
+    "name": "Club Atlético de Madrid",
+    "shortName": "Atleti",
+    "tla": "ATL",
+    "crest": "https://crests.football-data.org/78.png"
+  },
+  "source": "football-data.org",
+  "medicalReportsAvailable": false,
+  "updatedAt": "2026-12-09T14:52:26.508657-05:00",
+  "medical": {
+    "injured": "Información no disponible",
+    "injuryType": "Información no disponible",
+    "recovery": "Información no disponible",
+    "suspended": "Información no disponible",
+    "doubtful": "Información no disponible",
+    "minutes": "Información no disponible",
+    "note": "Reporte médico no confirmado. football-data.org no publica lesiones, sanciones ni minutos."
+  },
+  "calendar": {
+    "kind": "estimacion",
+    "matchesLast14Days": 4,
+    "matchesLast30Days": 6,
+    "daysSinceLastMatch": 3,
+    "daysUntilNext": 0,
+    "note": "Estimación estadística a partir del calendario del equipo. No indica fatiga individual ni una lesión."
+  },
+  "squad": [
+    {
+      "id": 120,
+      "name": "Jan Oblak",
+      "positionLabel": "Portero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 46554,
+      "name": "Juan Musso",
+      "positionLabel": "Portero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 279062,
+      "name": "Salvi Esquivel",
+      "positionLabel": "Portero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 70,
+      "name": "Marcos Llorente",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 15542,
+      "name": "Dávid Hancko",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 16739,
+      "name": "Alejandro Grimaldo",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 45735,
+      "name": "Christian Romero",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 99791,
+      "name": "Robin Le Normand",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 176745,
+      "name": "Marc Pubill",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 289895,
+      "name": "Daniel Martínez",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 295747,
+      "name": "Jorge Domínguez",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 112,
+      "name": "Koke",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 73998,
+      "name": "Morten Hjulmand",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 123265,
+      "name": "Johnny",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 170442,
+      "name": "Obed Vargas",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 177509,
+      "name": "Pablo Barrios",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 189617,
+      "name": "Rodrigo Mendoza",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 213217,
+      "name": "Kang-in Lee",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 8167,
+      "name": "Alexander Sørloth",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 8924,
+      "name": "Jonathan David",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 9554,
+      "name": "Ademola Lookman",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 98571,
+      "name": "Julián Álvarez",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 144576,
+      "name": "Alejandro Baena",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 171964,
+      "name": "Giuliano Simeone",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 172828,
+      "name": "Arnau Ortiz",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    }
+  ]
+}

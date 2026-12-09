@@ -1,0 +1,187 @@
+{
+  "team": {
+    "id": 86,
+    "name": "Real Madrid CF",
+    "shortName": "Real Madrid",
+    "tla": "RMA",
+    "crest": "https://crests.football-data.org/86.png"
+  },
+  "source": "football-data.org",
+  "medicalReportsAvailable": false,
+  "updatedAt": "2026-12-09T14:52:27.017179-05:00",
+  "medical": {
+    "injured": "Información no disponible",
+    "injuryType": "Información no disponible",
+    "recovery": "Información no disponible",
+    "suspended": "Información no disponible",
+    "doubtful": "Información no disponible",
+    "minutes": "Información no disponible",
+    "note": "Reporte médico no confirmado. football-data.org no publica lesiones, sanciones ni minutos."
+  },
+  "calendar": {
+    "kind": "estimacion",
+    "matchesLast14Days": 4,
+    "matchesLast30Days": 5,
+    "daysSinceLastMatch": 3,
+    "daysUntilNext": 0,
+    "note": "Estimación estadística a partir del calendario del equipo. No indica fatiga individual ni una lesión."
+  },
+  "squad": [
+    {
+      "id": 3641,
+      "name": "Thibaut Courtois",
+      "positionLabel": "Portero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 28995,
+      "name": "Andriy Lunin",
+      "positionLabel": "Portero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 1337,
+      "name": "Éder Militão",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 3177,
+      "name": "Antonio Rüdiger",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 7417,
+      "name": "Denzel Dumfries",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 7867,
+      "name": "Trent Alexander-Arnold",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 8458,
+      "name": "Ferland Mendy",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 9542,
+      "name": "Ibrahima Konaté",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 15863,
+      "name": "Cucurella",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 182020,
+      "name": "Álvaro Carreras",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 191727,
+      "name": "Dean Huijsen",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 272712,
+      "name": "Raúl",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 96,
+      "name": "Federico Valverde",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 3254,
+      "name": "Bernardo Silva",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 8514,
+      "name": "Aurélien Tchouameni",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 102343,
+      "name": "Eduardo Camavinga",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 125010,
+      "name": "Jude Bellingham",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 169162,
+      "name": "Arda Guler",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 283110,
+      "name": "Thiago Pitarch",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 1324,
+      "name": "Rodrygo",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 1556,
+      "name": "Vinicius Junior",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 3374,
+      "name": "Kylian Mbappé",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 7887,
+      "name": "Brahim Diaz",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 188487,
+      "name": "Endrick",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 247061,
+      "name": "Carlos Espí",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 277484,
+      "name": "Yan Diomandé",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    }
+  ]
+}

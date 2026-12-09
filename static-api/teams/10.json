@@ -1,0 +1,959 @@
+{
+  "id": 10,
+  "name": "VfB Stuttgart",
+  "shortName": "Stuttgart",
+  "tla": "VFB",
+  "crest": "https://crests.football-data.org/10.png",
+  "country": "Germany",
+  "countryFlag": "https://crests.football-data.org/759.svg",
+  "founded": 1893,
+  "venue": "Mercedes-Benz Arena",
+  "clubColors": "White / Red",
+  "website": "http://www.vfb.de",
+  "coach": "Sebastian Hoeneß",
+  "competitions": [
+    {
+      "id": 2011,
+      "name": "DFB-Pokal",
+      "code": "DFB",
+      "emblem": "https://crests.football-data.org/DFB_CUP.png"
+    },
+    {
+      "id": 2002,
+      "name": "Bundesliga",
+      "code": "BL1",
+      "emblem": "https://crests.football-data.org/BL1.png"
+    },
+    {
+      "id": 2001,
+      "name": "UEFA Champions League",
+      "code": "CL",
+      "emblem": "https://crests.football-data.org/CL.png"
+    }
+  ],
+  "standing": {
+    "position": 12,
+    "played": 12,
+    "won": 4,
+    "draw": 2,
+    "lost": 6,
+    "points": 14,
+    "goalsFor": 19,
+    "goalsAgainst": 22,
+    "goalDifference": -3,
+    "form": [
+      "L",
+      "D",
+      "L",
+      "D",
+      "W"
+    ],
+    "team": {
+      "id": 10,
+      "name": "VfB Stuttgart",
+      "shortName": "Stuttgart",
+      "tla": "VFB",
+      "crest": "https://crests.football-data.org/10.png"
+    },
+    "group": "Matchday",
+    "competition": {
+      "id": 2002,
+      "name": "Bundesliga",
+      "code": "BL1",
+      "emblem": "https://crests.football-data.org/BL1.png"
+    },
+    "homeRecord": {
+      "position": null,
+      "played": 14,
+      "won": 8,
+      "draw": 3,
+      "lost": 3,
+      "points": 27,
+      "goalsFor": 29,
+      "goalsAgainst": 14,
+      "goalDifference": 15,
+      "form": [
+        "D",
+        "W",
+        "L",
+        "D",
+        "L"
+      ],
+      "team": null,
+      "derived": true
+    },
+    "awayRecord": {
+      "position": null,
+      "played": 17,
+      "won": 4,
+      "draw": 5,
+      "lost": 8,
+      "points": 17,
+      "goalsFor": 31,
+      "goalsAgainst": 37,
+      "goalDifference": -6,
+      "form": [
+        "L",
+        "L",
+        "D",
+        "L",
+        "W"
+      ],
+      "team": null,
+      "derived": true
+    }
+  },
+  "squad": [
+    {
+      "id": 6603,
+      "name": "Fabian Bredlow",
+      "nationality": "Germany",
+      "position": "Goalkeeper",
+      "positionLabel": "Portero",
+      "dateOfBirth": "1995-03-02",
+      "age": 31,
+      "shirtNumber": null
+    },
+    {
+      "id": 9888,
+      "name": "Marius Funk",
+      "nationality": "Germany",
+      "position": "Goalkeeper",
+      "positionLabel": "Portero",
+      "dateOfBirth": "1996-01-01",
+      "age": 30,
+      "shirtNumber": null
+    },
+    {
+      "id": 67401,
+      "name": "Stefan Drljača",
+      "nationality": "Germany",
+      "position": "Goalkeeper",
+      "positionLabel": "Portero",
+      "dateOfBirth": "1999-04-20",
+      "age": 27,
+      "shirtNumber": null
+    },
+    {
+      "id": 206327,
+      "name": "Dennis Seimen",
+      "nationality": "Germany",
+      "position": "Goalkeeper",
+      "positionLabel": "Portero",
+      "dateOfBirth": "2005-12-01",
+      "age": 21,
+      "shirtNumber": null
+    },
+    {
+      "id": 6483,
+      "name": "Dan-Axel Zagadou",
+      "nationality": "France",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1999-06-03",
+      "age": 27,
+      "shirtNumber": null
+    },
+    {
+      "id": 6523,
+      "name": "Josha Vagnoman",
+      "nationality": "Germany",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2000-12-11",
+      "age": 25,
+      "shirtNumber": null
+    },
+    {
+      "id": 6549,
+      "name": "Maximilian Mittelstädt",
+      "nationality": "Germany",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1997-03-18",
+      "age": 29,
+      "shirtNumber": null
+    },
+    {
+      "id": 7748,
+      "name": "Julian Chabot",
+      "nationality": "Germany",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1998-02-12",
+      "age": 28,
+      "shirtNumber": null
+    },
+    {
+      "id": 111071,
+      "name": "Leonidas Stergiou",
+      "nationality": "Switzerland",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2002-03-03",
+      "age": 24,
+      "shirtNumber": null
+    },
+    {
+      "id": 135485,
+      "name": "Lorenz Assignon",
+      "nationality": "France",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2000-06-22",
+      "age": 26,
+      "shirtNumber": null
+    },
+    {
+      "id": 157263,
+      "name": "Ramon Hendriks",
+      "nationality": "Netherlands",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2001-07-18",
+      "age": 25,
+      "shirtNumber": null
+    },
+    {
+      "id": 170857,
+      "name": "Ameen Al Dakhil",
+      "nationality": "Belgium",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2002-03-06",
+      "age": 24,
+      "shirtNumber": null
+    },
+    {
+      "id": 176711,
+      "name": "Luca Jaquez",
+      "nationality": "Switzerland",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2003-06-02",
+      "age": 23,
+      "shirtNumber": null
+    },
+    {
+      "id": 221768,
+      "name": "Finn Jeltsch",
+      "nationality": "Germany",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2006-07-17",
+      "age": 20,
+      "shirtNumber": null
+    },
+    {
+      "id": 190,
+      "name": "Nikolas Nartey",
+      "nationality": "Denmark",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2000-02-22",
+      "age": 26,
+      "shirtNumber": null
+    },
+    {
+      "id": 6836,
+      "name": "Grischa Prömel",
+      "nationality": "Germany",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "1995-01-09",
+      "age": 31,
+      "shirtNumber": null
+    },
+    {
+      "id": 7079,
+      "name": "Atakan Karazor",
+      "nationality": "Turkey",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "1996-10-13",
+      "age": 30,
+      "shirtNumber": null
+    },
+    {
+      "id": 128565,
+      "name": "Angelo Stiller",
+      "nationality": "Germany",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2001-04-04",
+      "age": 25,
+      "shirtNumber": null
+    },
+    {
+      "id": 189873,
+      "name": "Bilal El Khannouss",
+      "nationality": "Morocco",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2005-05-09",
+      "age": 21,
+      "shirtNumber": null
+    },
+    {
+      "id": 246680,
+      "name": "Yanik Spalt",
+      "nationality": "Austria",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2007-09-03",
+      "age": 19,
+      "shirtNumber": null
+    },
+    {
+      "id": 263221,
+      "name": "Jarzinho Malanga",
+      "nationality": "Germany",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2006-07-10",
+      "age": 20,
+      "shirtNumber": null
+    },
+    {
+      "id": 296854,
+      "name": "Ertugrul Yigit",
+      "nationality": "Germany",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2009-01-08",
+      "age": 17,
+      "shirtNumber": null
+    },
+    {
+      "id": 206,
+      "name": "Chris Führich",
+      "nationality": "Germany",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "1998-01-09",
+      "age": 28,
+      "shirtNumber": null
+    },
+    {
+      "id": 6928,
+      "name": "Deniz Undav",
+      "nationality": "Germany",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "1996-07-19",
+      "age": 30,
+      "shirtNumber": null
+    },
+    {
+      "id": 33242,
+      "name": "Ermedin Demirovic",
+      "nationality": "Bosnia-Herzegovina",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "1998-03-25",
+      "age": 28,
+      "shirtNumber": null
+    },
+    {
+      "id": 123333,
+      "name": "Jamie Leweling",
+      "nationality": "Germany",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2001-02-26",
+      "age": 25,
+      "shirtNumber": null
+    },
+    {
+      "id": 145057,
+      "name": "Tiago Tomás",
+      "nationality": "Portugal",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2002-06-16",
+      "age": 24,
+      "shirtNumber": null
+    },
+    {
+      "id": 184970,
+      "name": "Dzenan Pejcinovic",
+      "nationality": "Germany",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2005-02-15",
+      "age": 21,
+      "shirtNumber": null
+    },
+    {
+      "id": 191186,
+      "name": "Justin Diehl",
+      "nationality": "Germany",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2004-11-27",
+      "age": 22,
+      "shirtNumber": null
+    },
+    {
+      "id": 214587,
+      "name": "Leo Sauer",
+      "nationality": "Slovakia",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2005-12-16",
+      "age": 20,
+      "shirtNumber": null
+    }
+  ],
+  "results": [
+    {
+      "id": 565880,
+      "utcDate": "2026-12-06T16:30:00Z",
+      "localDate": "2026-12-06",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 12,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Max Burda",
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "id": 719,
+        "name": "SV 07 Elversberg",
+        "shortName": "Elversberg",
+        "tla": "ELV",
+        "crest": "https://crests.football-data.org/719.png"
+      },
+      "away": {
+        "id": 10,
+        "name": "VfB Stuttgart",
+        "shortName": "Stuttgart",
+        "tla": "VFB",
+        "crest": "https://crests.football-data.org/10.png"
+      },
+      "score": {
+        "home": 5,
+        "away": 2,
+        "htHome": 3,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:26Z"
+    },
+    {
+      "id": 565870,
+      "utcDate": "2026-11-28T17:30:00Z",
+      "localDate": "2026-11-28",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 11,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Sascha Stegemann",
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "id": 10,
+        "name": "VfB Stuttgart",
+        "shortName": "Stuttgart",
+        "tla": "VFB",
+        "crest": "https://crests.football-data.org/10.png"
+      },
+      "away": {
+        "id": 19,
+        "name": "Eintracht Frankfurt",
+        "shortName": "Frankfurt",
+        "tla": "SGE",
+        "crest": "https://crests.football-data.org/19.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 2,
+        "htHome": 1,
+        "htAway": 1,
+        "winner": "DRAW"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:26Z"
+    },
+    {
+      "id": 575406,
+      "utcDate": "2026-11-25T20:00:00Z",
+      "localDate": "2026-11-25",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 5,
+      "stage": "LEAGUE_STAGE",
+      "stageLabel": "Fase de liga",
+      "venue": null,
+      "referee": "François Letexier",
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "home": {
+        "id": 108,
+        "name": "FC Internazionale Milano",
+        "shortName": "Inter",
+        "tla": "INT",
+        "crest": "https://crests.football-data.org/108.png"
+      },
+      "away": {
+        "id": 10,
+        "name": "VfB Stuttgart",
+        "shortName": "Stuttgart",
+        "tla": "VFB",
+        "crest": "https://crests.football-data.org/10.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 0,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:30Z"
+    },
+    {
+      "id": 565861,
+      "utcDate": "2026-11-21T17:30:00Z",
+      "localDate": "2026-11-21",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 10,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Daniel Siebert",
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "id": 6,
+        "name": "FC Schalke 04",
+        "shortName": "Schalke",
+        "tla": "S04",
+        "crest": "https://crests.football-data.org/6.png"
+      },
+      "away": {
+        "id": 10,
+        "name": "VfB Stuttgart",
+        "shortName": "Stuttgart",
+        "tla": "VFB",
+        "crest": "https://crests.football-data.org/10.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "DRAW"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:26Z"
+    },
+    {
+      "id": 565849,
+      "utcDate": "2026-11-07T17:30:00Z",
+      "localDate": "2026-11-07",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 9,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Sören Storks",
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "id": 10,
+        "name": "VfB Stuttgart",
+        "shortName": "Stuttgart",
+        "tla": "VFB",
+        "crest": "https://crests.football-data.org/10.png"
+      },
+      "away": {
+        "id": 12,
+        "name": "SV Werder Bremen",
+        "shortName": "Bremen",
+        "tla": "SVW",
+        "crest": "https://crests.football-data.org/12.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "htHome": 1,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:26Z"
+    },
+    {
+      "id": 575378,
+      "utcDate": "2026-11-03T17:45:00Z",
+      "localDate": "2026-11-03",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 4,
+      "stage": "LEAGUE_STAGE",
+      "stageLabel": "Fase de liga",
+      "venue": null,
+      "referee": "Chris Kavanagh",
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "home": {
+        "id": 610,
+        "name": "Galatasaray SK",
+        "shortName": "Galatasaray",
+        "tla": "GAL",
+        "crest": "https://crests.football-data.org/610.png"
+      },
+      "away": {
+        "id": 10,
+        "name": "VfB Stuttgart",
+        "shortName": "Stuttgart",
+        "tla": "VFB",
+        "crest": "https://crests.football-data.org/10.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 0,
+        "htHome": 2,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:30Z"
+    },
+    {
+      "id": 565847,
+      "utcDate": "2026-10-31T14:30:00Z",
+      "localDate": "2026-10-31",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 8,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Benjamin Brand",
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "id": 3,
+        "name": "Bayer 04 Leverkusen",
+        "shortName": "Leverkusen",
+        "tla": "B04",
+        "crest": "https://crests.football-data.org/3.png"
+      },
+      "away": {
+        "id": 10,
+        "name": "VfB Stuttgart",
+        "shortName": "Stuttgart",
+        "tla": "VFB",
+        "crest": "https://crests.football-data.org/10.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 4,
+        "htHome": 1,
+        "htAway": 2,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:26Z"
+    },
+    {
+      "id": 565833,
+      "utcDate": "2026-10-23T18:30:00Z",
+      "localDate": "2026-10-23",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 7,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Matthias Jöllenbeck",
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "id": 10,
+        "name": "VfB Stuttgart",
+        "shortName": "Stuttgart",
+        "tla": "VFB",
+        "crest": "https://crests.football-data.org/10.png"
+      },
+      "away": {
+        "id": 18,
+        "name": "Borussia Mönchengladbach",
+        "shortName": "M'gladbach",
+        "tla": "BMG",
+        "crest": "https://crests.football-data.org/18.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 3,
+        "htHome": 1,
+        "htAway": 1,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:26Z"
+    }
+  ],
+  "upcoming": [
+    {
+      "id": 575322,
+      "utcDate": "2026-12-09T20:00:00Z",
+      "localDate": "2026-12-09",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "stageLabel": "Fase de liga",
+      "venue": null,
+      "referee": "Donatas Rumšas",
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "home": {
+        "id": 10,
+        "name": "VfB Stuttgart",
+        "shortName": "Stuttgart",
+        "tla": "VFB",
+        "crest": "https://crests.football-data.org/10.png"
+      },
+      "away": {
+        "id": 521,
+        "name": "Lille OSC",
+        "shortName": "Lille",
+        "tla": "LIL",
+        "crest": "https://crests.football-data.org/521.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:00:15Z"
+    },
+    {
+      "id": 565886,
+      "utcDate": "2026-12-12T14:30:00Z",
+      "localDate": "2026-12-12",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 13,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "id": 10,
+        "name": "VfB Stuttgart",
+        "shortName": "Stuttgart",
+        "tla": "VFB",
+        "crest": "https://crests.football-data.org/10.png"
+      },
+      "away": {
+        "id": 28,
+        "name": "1. FC Union Berlin",
+        "shortName": "Union Berlin",
+        "tla": "UNB",
+        "crest": "https://crests.football-data.org/28.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:26Z"
+    },
+    {
+      "id": 565897,
+      "utcDate": "2026-12-20T14:30:00Z",
+      "localDate": "2026-12-20",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 14,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "id": 17,
+        "name": "SC Freiburg",
+        "shortName": "Freiburg",
+        "tla": "SCF",
+        "crest": "https://crests.football-data.org/17.png"
+      },
+      "away": {
+        "id": 10,
+        "name": "VfB Stuttgart",
+        "shortName": "Stuttgart",
+        "tla": "VFB",
+        "crest": "https://crests.football-data.org/10.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:26Z"
+    },
+    {
+      "id": 565902,
+      "utcDate": "2027-01-09T14:30:00Z",
+      "localDate": "2027-01-09",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 15,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "id": 10,
+        "name": "VfB Stuttgart",
+        "shortName": "Stuttgart",
+        "tla": "VFB",
+        "crest": "https://crests.football-data.org/10.png"
+      },
+      "away": {
+        "id": 16,
+        "name": "FC Augsburg",
+        "shortName": "Augsburg",
+        "tla": "FCA",
+        "crest": "https://crests.football-data.org/16.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:26Z"
+    },
+    {
+      "id": 565914,
+      "utcDate": "2027-01-12T17:30:00Z",
+      "localDate": "2027-01-12",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "id": 721,
+        "name": "RB Leipzig",
+        "shortName": "RB Leipzig",
+        "tla": "RBL",
+        "crest": "https://crests.football-data.org/721.png"
+      },
+      "away": {
+        "id": 10,
+        "name": "VfB Stuttgart",
+        "shortName": "Stuttgart",
+        "tla": "VFB",
+        "crest": "https://crests.football-data.org/10.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:26Z"
+    }
+  ],
+  "source": "football-data.org"
+}

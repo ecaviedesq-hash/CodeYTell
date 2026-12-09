@@ -1,0 +1,913 @@
+{
+  "id": 77,
+  "name": "Athletic Club",
+  "shortName": "Athletic",
+  "tla": "ATH",
+  "crest": "https://crests.football-data.org/77.png",
+  "country": "Spain",
+  "countryFlag": "https://crests.football-data.org/760.svg",
+  "founded": 1898,
+  "venue": "San Mamés",
+  "clubColors": "Red / White / Black",
+  "website": "http://www.athletic-club.eus",
+  "coach": "Edin Terzić",
+  "competitions": [
+    {
+      "id": 2014,
+      "name": "Primera Division",
+      "code": "PD",
+      "emblem": "https://crests.football-data.org/laliga.png"
+    },
+    {
+      "id": 2079,
+      "name": "Copa del Rey",
+      "code": "CDR",
+      "emblem": null
+    }
+  ],
+  "standing": {
+    "position": 6,
+    "played": 15,
+    "won": 6,
+    "draw": 5,
+    "lost": 4,
+    "points": 23,
+    "goalsFor": 22,
+    "goalsAgainst": 16,
+    "goalDifference": 6,
+    "form": [
+      "D",
+      "W",
+      "L",
+      "D",
+      "W"
+    ],
+    "team": {
+      "id": 77,
+      "name": "Athletic Club",
+      "shortName": "Athletic",
+      "tla": "ATH",
+      "crest": "https://crests.football-data.org/77.png"
+    },
+    "group": "Matchday",
+    "competition": {
+      "id": 2014,
+      "name": "Primera Division",
+      "code": "PD",
+      "emblem": "https://crests.football-data.org/laliga.png"
+    },
+    "homeRecord": {
+      "position": null,
+      "played": 18,
+      "won": 7,
+      "draw": 5,
+      "lost": 6,
+      "points": 26,
+      "goalsFor": 26,
+      "goalsAgainst": 20,
+      "goalDifference": 6,
+      "form": [
+        "D",
+        "L",
+        "W",
+        "W",
+        "D"
+      ],
+      "team": null,
+      "derived": true
+    },
+    "awayRecord": {
+      "position": null,
+      "played": 15,
+      "won": 4,
+      "draw": 3,
+      "lost": 8,
+      "points": 15,
+      "goalsFor": 20,
+      "goalsAgainst": 29,
+      "goalDifference": -9,
+      "form": [
+        "W",
+        "D",
+        "L",
+        "D",
+        "W"
+      ],
+      "team": null,
+      "derived": true
+    }
+  },
+  "squad": [
+    {
+      "id": 32570,
+      "name": "Unai Simón",
+      "nationality": "Spain",
+      "position": "Goalkeeper",
+      "positionLabel": "Portero",
+      "dateOfBirth": "1997-06-11",
+      "age": 29,
+      "shirtNumber": null
+    },
+    {
+      "id": 203459,
+      "name": "Álex Padilla",
+      "nationality": "Spain",
+      "position": "Goalkeeper",
+      "positionLabel": "Portero",
+      "dateOfBirth": "2003-09-01",
+      "age": 23,
+      "shirtNumber": null
+    },
+    {
+      "id": 7884,
+      "name": "Aymeric Laporte",
+      "nationality": "Spain",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1994-05-27",
+      "age": 32,
+      "shirtNumber": null
+    },
+    {
+      "id": 8479,
+      "name": "Yuri Berchiche",
+      "nationality": "Spain",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1990-02-10",
+      "age": 36,
+      "shirtNumber": null
+    },
+    {
+      "id": 32579,
+      "name": "Yeray Álvarez",
+      "nationality": "Spain",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1995-01-24",
+      "age": 31,
+      "shirtNumber": null
+    },
+    {
+      "id": 32618,
+      "name": "Daniel Vivian",
+      "nationality": "Spain",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1999-07-05",
+      "age": 27,
+      "shirtNumber": null
+    },
+    {
+      "id": 136000,
+      "name": "Jesús Areso",
+      "nationality": "Spain",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1999-07-02",
+      "age": 27,
+      "shirtNumber": null
+    },
+    {
+      "id": 151439,
+      "name": "Aitor Paredes Casamichana",
+      "nationality": "Spain",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2000-04-29",
+      "age": 26,
+      "shirtNumber": null
+    },
+    {
+      "id": 179600,
+      "name": "Johaneko Louis-Jean",
+      "nationality": "France",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2004-06-28",
+      "age": 22,
+      "shirtNumber": null
+    },
+    {
+      "id": 229042,
+      "name": "Hugo Rincón",
+      "nationality": "Spain",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2003-01-27",
+      "age": 23,
+      "shirtNumber": null
+    },
+    {
+      "id": 261644,
+      "name": "Unai Egiluz",
+      "nationality": "Spain",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2002-03-19",
+      "age": 24,
+      "shirtNumber": null
+    },
+    {
+      "id": 32481,
+      "name": "Ruiz de Galarreta",
+      "nationality": "Spain",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "1993-08-06",
+      "age": 33,
+      "shirtNumber": null
+    },
+    {
+      "id": 126878,
+      "name": "Oihan Sancet",
+      "nationality": "Spain",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2000-04-25",
+      "age": 26,
+      "shirtNumber": null
+    },
+    {
+      "id": 168663,
+      "name": "Benat Prados",
+      "nationality": "Spain",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2001-02-08",
+      "age": 25,
+      "shirtNumber": null
+    },
+    {
+      "id": 244599,
+      "name": "Mikel Jauregizar",
+      "nationality": "Spain",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2003-11-13",
+      "age": 23,
+      "shirtNumber": null
+    },
+    {
+      "id": 270747,
+      "name": "Peio Canales",
+      "nationality": "Spain",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2005-01-17",
+      "age": 21,
+      "shirtNumber": null
+    },
+    {
+      "id": 278297,
+      "name": "Alejandro Rego",
+      "nationality": "Spain",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2003-06-11",
+      "age": 23,
+      "shirtNumber": null
+    },
+    {
+      "id": 279951,
+      "name": "Beñat Gerenabarrena",
+      "nationality": "Spain",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2003-03-29",
+      "age": 23,
+      "shirtNumber": null
+    },
+    {
+      "id": 2294,
+      "name": "Álex Berenguer",
+      "nationality": "Spain",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "1995-07-04",
+      "age": 31,
+      "shirtNumber": null
+    },
+    {
+      "id": 32629,
+      "name": "Iñaki Williams",
+      "nationality": "Ghana",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "1994-06-15",
+      "age": 32,
+      "shirtNumber": null
+    },
+    {
+      "id": 81565,
+      "name": "Gorka Guruzeta",
+      "nationality": "Spain",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "1996-09-12",
+      "age": 30,
+      "shirtNumber": null
+    },
+    {
+      "id": 101870,
+      "name": "Roberto Navarro",
+      "nationality": "Spain",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2002-04-12",
+      "age": 24,
+      "shirtNumber": null
+    },
+    {
+      "id": 157135,
+      "name": "Nico Williams",
+      "nationality": "Spain",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2002-07-12",
+      "age": 24,
+      "shirtNumber": null
+    },
+    {
+      "id": 172027,
+      "name": "Nico Serrano",
+      "nationality": "Spain",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2003-03-05",
+      "age": 23,
+      "shirtNumber": null
+    },
+    {
+      "id": 185137,
+      "name": "Álvaro Djaló",
+      "nationality": "Spain",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "1999-08-16",
+      "age": 27,
+      "shirtNumber": null
+    },
+    {
+      "id": 261580,
+      "name": "Sannadi",
+      "nationality": "Spain",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2001-02-01",
+      "age": 25,
+      "shirtNumber": null
+    }
+  ],
+  "results": [
+    {
+      "id": 564775,
+      "utcDate": "2026-12-06T15:15:00Z",
+      "localDate": "2026-12-06",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 15,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Víctor García Verdura",
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 77,
+        "name": "Athletic Club",
+        "shortName": "Athletic",
+        "tla": "ATH",
+        "crest": "https://crests.football-data.org/77.png"
+      },
+      "away": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "tla": "RMA",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "DRAW"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564767,
+      "utcDate": "2026-11-28T15:15:00Z",
+      "localDate": "2026-11-28",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 14,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Miguel Ortiz Arias",
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 84,
+        "name": "Málaga CF",
+        "shortName": "Málaga",
+        "tla": "MAL",
+        "crest": "https://crests.football-data.org/84.png"
+      },
+      "away": {
+        "id": 77,
+        "name": "Athletic Club",
+        "shortName": "Athletic",
+        "tla": "ATH",
+        "crest": "https://crests.football-data.org/77.png"
+      },
+      "score": {
+        "home": 3,
+        "away": 4,
+        "htHome": 1,
+        "htAway": 4,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564748,
+      "utcDate": "2026-11-20T20:00:00Z",
+      "localDate": "2026-11-20",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 13,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Mateo Busquets Ferrer",
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 77,
+        "name": "Athletic Club",
+        "shortName": "Athletic",
+        "tla": "ATH",
+        "crest": "https://crests.football-data.org/77.png"
+      },
+      "away": {
+        "id": 80,
+        "name": "RCD Espanyol de Barcelona",
+        "shortName": "Espanyol",
+        "tla": "ESP",
+        "crest": "https://crests.football-data.org/80.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 1,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564739,
+      "utcDate": "2026-11-07T17:30:00Z",
+      "localDate": "2026-11-07",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 12,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Miguel Sesma Espinosa",
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 79,
+        "name": "CA Osasuna",
+        "shortName": "Osasuna",
+        "tla": "OSA",
+        "crest": "https://crests.football-data.org/79.png"
+      },
+      "away": {
+        "id": 77,
+        "name": "Athletic Club",
+        "shortName": "Athletic",
+        "tla": "ATH",
+        "crest": "https://crests.football-data.org/77.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "DRAW"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564729,
+      "utcDate": "2026-11-01T20:00:00Z",
+      "localDate": "2026-11-01",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 11,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Alejandro Hernández Hernández",
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 77,
+        "name": "Athletic Club",
+        "shortName": "Athletic",
+        "tla": "ATH",
+        "crest": "https://crests.football-data.org/77.png"
+      },
+      "away": {
+        "id": 92,
+        "name": "Real Sociedad de Fútbol",
+        "shortName": "Real Sociedad",
+        "tla": "RSO",
+        "crest": "https://crests.football-data.org/92.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "htHome": 2,
+        "htAway": 1,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564720,
+      "utcDate": "2026-10-25T13:00:00Z",
+      "localDate": "2026-10-25",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 10,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Francisco Hernández Maeso",
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 77,
+        "name": "Athletic Club",
+        "shortName": "Athletic",
+        "tla": "ATH",
+        "crest": "https://crests.football-data.org/77.png"
+      },
+      "away": {
+        "id": 82,
+        "name": "Getafe CF",
+        "shortName": "Getafe",
+        "tla": "GET",
+        "crest": "https://crests.football-data.org/82.png"
+      },
+      "score": {
+        "home": 4,
+        "away": 0,
+        "htHome": 2,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564685,
+      "utcDate": "2026-10-21T18:00:00Z",
+      "localDate": "2026-10-21",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 6,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Alejandro Quintero González",
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 88,
+        "name": "Levante UD",
+        "shortName": "Levante",
+        "tla": "LEV",
+        "crest": "https://crests.football-data.org/88.png"
+      },
+      "away": {
+        "id": 77,
+        "name": "Athletic Club",
+        "shortName": "Athletic",
+        "tla": "ATH",
+        "crest": "https://crests.football-data.org/77.png"
+      },
+      "score": {
+        "home": 3,
+        "away": 1,
+        "htHome": 2,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564711,
+      "utcDate": "2026-10-17T19:00:00Z",
+      "localDate": "2026-10-17",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 9,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Adrián Cordero Vega",
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 95,
+        "name": "Valencia CF",
+        "shortName": "Valencia",
+        "tla": "VAL",
+        "crest": "https://crests.football-data.org/95.png"
+      },
+      "away": {
+        "id": 77,
+        "name": "Athletic Club",
+        "shortName": "Athletic",
+        "tla": "ATH",
+        "crest": "https://crests.football-data.org/77.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "DRAW"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    }
+  ],
+  "upcoming": [
+    {
+      "id": 564781,
+      "utcDate": "2026-12-13T15:15:00Z",
+      "localDate": "2026-12-13",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 560,
+        "name": "RC Deportivo La Coruña",
+        "shortName": "Deportivo",
+        "tla": "DEP",
+        "crest": "https://crests.football-data.org/560.png"
+      },
+      "away": {
+        "id": 77,
+        "name": "Athletic Club",
+        "shortName": "Athletic",
+        "tla": "ATH",
+        "crest": "https://crests.football-data.org/77.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564788,
+      "utcDate": "2026-12-21T20:00:00Z",
+      "localDate": "2026-12-21",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 17,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 77,
+        "name": "Athletic Club",
+        "shortName": "Athletic",
+        "tla": "ATH",
+        "crest": "https://crests.football-data.org/77.png"
+      },
+      "away": {
+        "id": 90,
+        "name": "Real Betis Balompié",
+        "shortName": "Real Betis",
+        "tla": "BET",
+        "crest": "https://crests.football-data.org/90.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564801,
+      "utcDate": "2027-01-03T17:30:00Z",
+      "localDate": "2027-01-03",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 18,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 5335,
+        "name": "Real Racing Club de Santander",
+        "shortName": "Santander",
+        "tla": "SAN",
+        "crest": "https://crests.football-data.org/5335.png"
+      },
+      "away": {
+        "id": 77,
+        "name": "Athletic Club",
+        "shortName": "Athletic",
+        "tla": "ATH",
+        "crest": "https://crests.football-data.org/77.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564808,
+      "utcDate": "2027-01-10T00:00:00Z",
+      "localDate": "2027-01-09",
+      "status": "SCHEDULED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 19,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 77,
+        "name": "Athletic Club",
+        "shortName": "Athletic",
+        "tla": "ATH",
+        "crest": "https://crests.football-data.org/77.png"
+      },
+      "away": {
+        "id": 94,
+        "name": "Villarreal CF",
+        "shortName": "Villarreal",
+        "tla": "VIL",
+        "crest": "https://crests.football-data.org/94.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564824,
+      "utcDate": "2027-01-17T00:00:00Z",
+      "localDate": "2027-01-16",
+      "status": "SCHEDULED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 82,
+        "name": "Getafe CF",
+        "shortName": "Getafe",
+        "tla": "GET",
+        "crest": "https://crests.football-data.org/82.png"
+      },
+      "away": {
+        "id": 77,
+        "name": "Athletic Club",
+        "shortName": "Athletic",
+        "tla": "ATH",
+        "crest": "https://crests.football-data.org/77.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    }
+  ],
+  "source": "football-data.org"
+}

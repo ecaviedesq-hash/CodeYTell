@@ -1,0 +1,211 @@
+{
+  "team": {
+    "id": 64,
+    "name": "Liverpool FC",
+    "shortName": "Liverpool",
+    "tla": "LIV",
+    "crest": "https://crests.football-data.org/64.png"
+  },
+  "source": "football-data.org",
+  "medicalReportsAvailable": false,
+  "updatedAt": "2026-12-09T14:52:24.905910-05:00",
+  "medical": {
+    "injured": "Información no disponible",
+    "injuryType": "Información no disponible",
+    "recovery": "Información no disponible",
+    "suspended": "Información no disponible",
+    "doubtful": "Información no disponible",
+    "minutes": "Información no disponible",
+    "note": "Reporte médico no confirmado. football-data.org no publica lesiones, sanciones ni minutos."
+  },
+  "calendar": {
+    "kind": "estimacion",
+    "matchesLast14Days": 4,
+    "matchesLast30Days": 5,
+    "daysSinceLastMatch": 4,
+    "daysUntilNext": 0,
+    "note": "Estimación estadística a partir del calendario del equipo. No indica fatiga individual ni una lesión."
+  },
+  "squad": [
+    {
+      "id": 1795,
+      "name": "Alisson Becker",
+      "positionLabel": "Portero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 11629,
+      "name": "Freddie Woodman",
+      "positionLabel": "Portero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 84506,
+      "name": "Giorgi Mamardashvili",
+      "positionLabel": "Portero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 152579,
+      "name": "Vítězslav Jaroš",
+      "positionLabel": "Portero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 165154,
+      "name": "Harvey Davies",
+      "positionLabel": "Portero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 7383,
+      "name": "Kostas Tsimikas",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 7862,
+      "name": "Joe Gomez",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 7869,
+      "name": "Virgil van Dijk",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 28292,
+      "name": "Ronald Araújo",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 128954,
+      "name": "Jeremie Frimpong",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 171141,
+      "name": "Milos Kerkez",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 175865,
+      "name": "Conor Bradley",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 192563,
+      "name": "Giovanni Leoni",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 206127,
+      "name": "Jeremy Jacquet",
+      "positionLabel": "Defensa",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 3269,
+      "name": "Wataru Endō",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 16347,
+      "name": "Dominik Szoboszlai",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 19334,
+      "name": "Florian Wirtz",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 45681,
+      "name": "Alexis Mac Allister",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 81793,
+      "name": "Ryan Gravenberch",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 214502,
+      "name": "James McConnell",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 230517,
+      "name": "Trey Nyoni",
+      "positionLabel": "Centrocampista",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 1780,
+      "name": "Federico Chiesa",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 6486,
+      "name": "Alexander Isak",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 7459,
+      "name": "Cody Gakpo",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 152454,
+      "name": "Hugo Ekitike",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 172762,
+      "name": "Bradley Barcola",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 244989,
+      "name": "Lewis Koumas",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 273423,
+      "name": "Víctor Muñoz",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 273453,
+      "name": "Rio Ngumoha",
+      "positionLabel": "Delantero",
+      "medicalStatus": "Sin reporte médico"
+    },
+    {
+      "id": 302268,
+      "name": "Joshua Sonni-Lambie",
+      "positionLabel": "Información no disponible",
+      "medicalStatus": "Sin reporte médico"
+    }
+  ]
+}

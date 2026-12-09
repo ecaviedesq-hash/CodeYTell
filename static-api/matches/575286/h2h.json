@@ -1,0 +1,54 @@
+{
+  "available": true,
+  "played": 1,
+  "homeWins": 0,
+  "draws": 0,
+  "awayWins": 1,
+  "homeGoals": 0,
+  "awayGoals": 2,
+  "matches": [
+    {
+      "id": 551932,
+      "utcDate": "2026-01-28T20:00:00Z",
+      "localDate": "2026-01-28",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 8,
+      "stage": "LEAGUE_STAGE",
+      "stageLabel": "Fase de liga",
+      "venue": null,
+      "referee": "István Kovács",
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "home": {
+        "id": 4,
+        "name": "Borussia Dortmund",
+        "shortName": "Dortmund",
+        "tla": "BVB",
+        "crest": "https://crests.football-data.org/4.png"
+      },
+      "away": {
+        "id": 108,
+        "name": "FC Internazionale Milano",
+        "shortName": "Inter",
+        "tla": "INT",
+        "crest": "https://crests.football-data.org/108.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 2,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-06-13T20:20:17Z"
+    }
+  ],
+  "note": null
+}

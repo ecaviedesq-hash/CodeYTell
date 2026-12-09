@@ -1,0 +1,38 @@
+{
+  "id": 70,
+  "name": "Marcos Llorente",
+  "nationality": "Spain",
+  "position": "Midfield",
+  "positionLabel": "Centrocampista",
+  "dateOfBirth": "1995-01-30",
+  "age": 31,
+  "shirtNumber": 5,
+  "team": {
+    "id": 78,
+    "name": "Club Atlético de Madrid",
+    "shortName": "Atleti",
+    "tla": "ATL",
+    "crest": "https://crests.football-data.org/78.png"
+  },
+  "photo": null,
+  "photoNote": "Información no disponible",
+  "seasonStats": {
+    "available": false,
+    "competition": "Primera Division",
+    "goals": null,
+    "assists": null,
+    "playedMatches": null,
+    "penalties": null,
+    "minutes": null,
+    "note": "Información no disponible"
+  },
+  "availability": {
+    "medical": "Información no disponible",
+    "note": "La API no publica lesiones confirmadas, suspensiones ni tiempo de recuperación."
+  },
+  "trend": {
+    "available": false,
+    "note": "Información no disponible. La API no entrega la evolución partido a partido del jugador."
+  },
+  "source": "football-data.org"
+}

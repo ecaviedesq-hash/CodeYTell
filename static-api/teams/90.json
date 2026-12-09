@@ -1,0 +1,919 @@
+{
+  "id": 90,
+  "name": "Real Betis Balompié",
+  "shortName": "Real Betis",
+  "tla": "BET",
+  "crest": "https://crests.football-data.org/90.png",
+  "country": "Spain",
+  "countryFlag": "https://crests.football-data.org/760.svg",
+  "founded": 1907,
+  "venue": "Estadio Benito Villamarín",
+  "clubColors": "Green / White",
+  "website": "http://www.realbetisbalompie.es",
+  "coach": "Manuel Pellegrini",
+  "competitions": [
+    {
+      "id": 2014,
+      "name": "Primera Division",
+      "code": "PD",
+      "emblem": "https://crests.football-data.org/laliga.png"
+    },
+    {
+      "id": 2001,
+      "name": "UEFA Champions League",
+      "code": "CL",
+      "emblem": "https://crests.football-data.org/CL.png"
+    },
+    {
+      "id": 2079,
+      "name": "Copa del Rey",
+      "code": "CDR",
+      "emblem": null
+    }
+  ],
+  "standing": {
+    "position": 4,
+    "played": 15,
+    "won": 9,
+    "draw": 3,
+    "lost": 3,
+    "points": 30,
+    "goalsFor": 27,
+    "goalsAgainst": 22,
+    "goalDifference": 5,
+    "form": [
+      "D",
+      "W",
+      "L",
+      "W",
+      "D"
+    ],
+    "team": {
+      "id": 90,
+      "name": "Real Betis Balompié",
+      "shortName": "Real Betis",
+      "tla": "BET",
+      "crest": "https://crests.football-data.org/90.png"
+    },
+    "group": "Matchday",
+    "competition": {
+      "id": 2014,
+      "name": "Primera Division",
+      "code": "PD",
+      "emblem": "https://crests.football-data.org/laliga.png"
+    },
+    "homeRecord": {
+      "position": null,
+      "played": 16,
+      "won": 10,
+      "draw": 4,
+      "lost": 2,
+      "points": 34,
+      "goalsFor": 25,
+      "goalsAgainst": 15,
+      "goalDifference": 10,
+      "form": [
+        "D",
+        "L",
+        "W",
+        "W",
+        "L"
+      ],
+      "team": null,
+      "derived": true
+    },
+    "awayRecord": {
+      "position": null,
+      "played": 17,
+      "won": 7,
+      "draw": 5,
+      "lost": 5,
+      "points": 26,
+      "goalsFor": 29,
+      "goalsAgainst": 29,
+      "goalDifference": 0,
+      "form": [
+        "W",
+        "W",
+        "D",
+        "W",
+        "L"
+      ],
+      "team": null,
+      "derived": true
+    }
+  },
+  "squad": [
+    {
+      "id": 100130,
+      "name": "Álvaro Vallés Rosa",
+      "nationality": "Spain",
+      "position": "Goalkeeper",
+      "positionLabel": "Portero",
+      "dateOfBirth": "1997-07-25",
+      "age": 29,
+      "shirtNumber": null
+    },
+    {
+      "id": 150546,
+      "name": "Diego Conde",
+      "nationality": "Spain",
+      "position": "Goalkeeper",
+      "positionLabel": "Portero",
+      "dateOfBirth": "1998-10-28",
+      "age": 28,
+      "shirtNumber": null
+    },
+    {
+      "id": 9,
+      "name": "Diego Llorente",
+      "nationality": "Spain",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1993-08-16",
+      "age": 33,
+      "shirtNumber": null
+    },
+    {
+      "id": 7783,
+      "name": "Héctor Bellerín",
+      "nationality": "Spain",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1995-03-19",
+      "age": 31,
+      "shirtNumber": null
+    },
+    {
+      "id": 33037,
+      "name": "Júnior Firpo",
+      "nationality": "Dominican Republic",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1996-05-10",
+      "age": 30,
+      "shirtNumber": null
+    },
+    {
+      "id": 33038,
+      "name": "Bartra",
+      "nationality": "Spain",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1991-01-15",
+      "age": 35,
+      "shirtNumber": null
+    },
+    {
+      "id": 99993,
+      "name": "Francisco Garcia",
+      "nationality": "Spain",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1999-08-14",
+      "age": 27,
+      "shirtNumber": null
+    },
+    {
+      "id": 138031,
+      "name": "Natan",
+      "nationality": "Brazil",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2001-02-06",
+      "age": 25,
+      "shirtNumber": null
+    },
+    {
+      "id": 179155,
+      "name": "Valentín Gómez",
+      "nationality": "Argentina",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2003-06-26",
+      "age": 23,
+      "shirtNumber": null
+    },
+    {
+      "id": 272694,
+      "name": "Ángel Ortiz",
+      "nationality": "Spain",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2004-07-25",
+      "age": 22,
+      "shirtNumber": null
+    },
+    {
+      "id": 66,
+      "name": "Isco",
+      "nationality": "Spain",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "1992-04-21",
+      "age": 34,
+      "shirtNumber": null
+    },
+    {
+      "id": 68,
+      "name": "Dani Ceballos",
+      "nationality": "Spain",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "1996-08-07",
+      "age": 30,
+      "shirtNumber": null
+    },
+    {
+      "id": 3216,
+      "name": "Giovani Lo Celso",
+      "nationality": "Argentina",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "1996-04-09",
+      "age": 30,
+      "shirtNumber": null
+    },
+    {
+      "id": 32710,
+      "name": "Marc Roca",
+      "nationality": "Spain",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "1996-11-26",
+      "age": 30,
+      "shirtNumber": null
+    },
+    {
+      "id": 33117,
+      "name": "Pablo Fornals",
+      "nationality": "Spain",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "1996-02-22",
+      "age": 30,
+      "shirtNumber": null
+    },
+    {
+      "id": 99992,
+      "name": "Álvaro Fidalgo",
+      "nationality": "Spain",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "1997-04-09",
+      "age": 29,
+      "shirtNumber": null
+    },
+    {
+      "id": 126913,
+      "name": "Iker Losada",
+      "nationality": "Spain",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2001-08-01",
+      "age": 25,
+      "shirtNumber": null
+    },
+    {
+      "id": 179141,
+      "name": "Nelson Deossa",
+      "nationality": "Colombia",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2000-02-06",
+      "age": 26,
+      "shirtNumber": null
+    },
+    {
+      "id": 245200,
+      "name": "Facundo Bernal",
+      "nationality": "Uruguay",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2003-08-21",
+      "age": 23,
+      "shirtNumber": null
+    },
+    {
+      "id": 32415,
+      "name": "Cucho Hernández",
+      "nationality": "Colombia",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "1999-04-20",
+      "age": 27,
+      "shirtNumber": null
+    },
+    {
+      "id": 33045,
+      "name": "Aitor Ruibal",
+      "nationality": "Spain",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "1996-03-22",
+      "age": 30,
+      "shirtNumber": null
+    },
+    {
+      "id": 97085,
+      "name": "Antony",
+      "nationality": "Brazil",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2000-02-24",
+      "age": 26,
+      "shirtNumber": null
+    },
+    {
+      "id": 128731,
+      "name": "Rodrigo Riquelme",
+      "nationality": "Spain",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2000-04-02",
+      "age": 26,
+      "shirtNumber": null
+    },
+    {
+      "id": 131041,
+      "name": "Troy Parrott",
+      "nationality": "Ireland",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2002-02-04",
+      "age": 24,
+      "shirtNumber": null
+    },
+    {
+      "id": 175941,
+      "name": "Abdessamad Ezzalzouli",
+      "nationality": "Morocco",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2001-12-17",
+      "age": 24,
+      "shirtNumber": null
+    },
+    {
+      "id": 304704,
+      "name": "José Antonio Morante",
+      "nationality": "Spain",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2007-06-28",
+      "age": 19,
+      "shirtNumber": null
+    }
+  ],
+  "results": [
+    {
+      "id": 575422,
+      "utcDate": "2026-12-09T17:45:00Z",
+      "localDate": "2026-12-09",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "stageLabel": "Fase de liga",
+      "venue": null,
+      "referee": "François Letexier",
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "home": {
+        "id": 90,
+        "name": "Real Betis Balompié",
+        "shortName": "Real Betis",
+        "tla": "BET",
+        "crest": "https://crests.football-data.org/90.png"
+      },
+      "away": {
+        "id": 7397,
+        "name": "Como 1907",
+        "shortName": "Como 1907",
+        "tla": "COM",
+        "crest": "https://crests.football-data.org/7397.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "DRAW"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:41:50Z"
+    },
+    {
+      "id": 564771,
+      "utcDate": "2026-12-06T20:00:00Z",
+      "localDate": "2026-12-06",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 15,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Adrián Cordero Vega",
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 78,
+        "name": "Club Atlético de Madrid",
+        "shortName": "Atleti",
+        "tla": "ATL",
+        "crest": "https://crests.football-data.org/78.png"
+      },
+      "away": {
+        "id": 90,
+        "name": "Real Betis Balompié",
+        "shortName": "Real Betis",
+        "tla": "BET",
+        "crest": "https://crests.football-data.org/90.png"
+      },
+      "score": {
+        "home": 5,
+        "away": 6,
+        "htHome": 2,
+        "htAway": 1,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564760,
+      "utcDate": "2026-11-28T13:00:00Z",
+      "localDate": "2026-11-28",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 14,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Luis Bestard Servera",
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 90,
+        "name": "Real Betis Balompié",
+        "shortName": "Real Betis",
+        "tla": "BET",
+        "crest": "https://crests.football-data.org/90.png"
+      },
+      "away": {
+        "id": 87,
+        "name": "Rayo Vallecano de Madrid",
+        "shortName": "Rayo Vallecano",
+        "tla": "RAY",
+        "crest": "https://crests.football-data.org/87.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 1,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 575401,
+      "utcDate": "2026-11-24T20:00:00Z",
+      "localDate": "2026-11-24",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 5,
+      "stage": "LEAGUE_STAGE",
+      "stageLabel": "Fase de liga",
+      "venue": null,
+      "referee": "Jérôme Brisard",
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "home": {
+        "id": 7509,
+        "name": "ŠK Slovan Bratislava",
+        "shortName": "Sl. Bratislava",
+        "tla": "SBA",
+        "crest": "https://crests.football-data.org/7509.png"
+      },
+      "away": {
+        "id": 90,
+        "name": "Real Betis Balompié",
+        "shortName": "Real Betis",
+        "tla": "BET",
+        "crest": "https://crests.football-data.org/90.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 2,
+        "htHome": 0,
+        "htAway": 1,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:30Z"
+    },
+    {
+      "id": 564756,
+      "utcDate": "2026-11-21T17:30:00Z",
+      "localDate": "2026-11-21",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 13,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "José Sánchez Martínez",
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 559,
+        "name": "Sevilla FC",
+        "shortName": "Sevilla FC",
+        "tla": "SEV",
+        "crest": "https://crests.football-data.org/559.png"
+      },
+      "away": {
+        "id": 90,
+        "name": "Real Betis Balompié",
+        "shortName": "Real Betis",
+        "tla": "BET",
+        "crest": "https://crests.football-data.org/90.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "DRAW"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564738,
+      "utcDate": "2026-11-08T13:00:00Z",
+      "localDate": "2026-11-08",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 12,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "César Soto Grado",
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 285,
+        "name": "Elche CF",
+        "shortName": "Elche",
+        "tla": "ELC",
+        "crest": "https://crests.football-data.org/285.png"
+      },
+      "away": {
+        "id": 90,
+        "name": "Real Betis Balompié",
+        "shortName": "Real Betis",
+        "tla": "BET",
+        "crest": "https://crests.football-data.org/90.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 2,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 575391,
+      "utcDate": "2026-11-04T20:00:00Z",
+      "localDate": "2026-11-04",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 4,
+      "stage": "LEAGUE_STAGE",
+      "stageLabel": "Fase de liga",
+      "venue": null,
+      "referee": "Serdar Gözübüyük",
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "home": {
+        "id": 4,
+        "name": "Borussia Dortmund",
+        "shortName": "Dortmund",
+        "tla": "BVB",
+        "crest": "https://crests.football-data.org/4.png"
+      },
+      "away": {
+        "id": 90,
+        "name": "Real Betis Balompié",
+        "shortName": "Real Betis",
+        "tla": "BET",
+        "crest": "https://crests.football-data.org/90.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:30Z"
+    },
+    {
+      "id": 564736,
+      "utcDate": "2026-10-31T17:30:00Z",
+      "localDate": "2026-10-31",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 11,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Mateo Busquets Ferrer",
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 90,
+        "name": "Real Betis Balompié",
+        "shortName": "Real Betis",
+        "tla": "BET",
+        "crest": "https://crests.football-data.org/90.png"
+      },
+      "away": {
+        "id": 84,
+        "name": "Málaga CF",
+        "shortName": "Málaga",
+        "tla": "MAL",
+        "crest": "https://crests.football-data.org/84.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "htHome": 2,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    }
+  ],
+  "upcoming": [
+    {
+      "id": 564785,
+      "utcDate": "2026-12-12T20:00:00Z",
+      "localDate": "2026-12-12",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 90,
+        "name": "Real Betis Balompié",
+        "shortName": "Real Betis",
+        "tla": "BET",
+        "crest": "https://crests.football-data.org/90.png"
+      },
+      "away": {
+        "id": 5335,
+        "name": "Real Racing Club de Santander",
+        "shortName": "Santander",
+        "tla": "SAN",
+        "crest": "https://crests.football-data.org/5335.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564788,
+      "utcDate": "2026-12-21T20:00:00Z",
+      "localDate": "2026-12-21",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 17,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 77,
+        "name": "Athletic Club",
+        "shortName": "Athletic",
+        "tla": "ATH",
+        "crest": "https://crests.football-data.org/77.png"
+      },
+      "away": {
+        "id": 90,
+        "name": "Real Betis Balompié",
+        "shortName": "Real Betis",
+        "tla": "BET",
+        "crest": "https://crests.football-data.org/90.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564803,
+      "utcDate": "2027-01-04T20:00:00Z",
+      "localDate": "2027-01-04",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 18,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 90,
+        "name": "Real Betis Balompié",
+        "shortName": "Real Betis",
+        "tla": "BET",
+        "crest": "https://crests.football-data.org/90.png"
+      },
+      "away": {
+        "id": 263,
+        "name": "Deportivo Alavés",
+        "shortName": "Alavés",
+        "tla": "ALA",
+        "crest": "https://crests.football-data.org/263.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564816,
+      "utcDate": "2027-01-10T00:00:00Z",
+      "localDate": "2027-01-09",
+      "status": "SCHEDULED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 19,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 80,
+        "name": "RCD Espanyol de Barcelona",
+        "shortName": "Espanyol",
+        "tla": "ESP",
+        "crest": "https://crests.football-data.org/80.png"
+      },
+      "away": {
+        "id": 90,
+        "name": "Real Betis Balompié",
+        "shortName": "Real Betis",
+        "tla": "BET",
+        "crest": "https://crests.football-data.org/90.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564826,
+      "utcDate": "2027-01-17T00:00:00Z",
+      "localDate": "2027-01-16",
+      "status": "SCHEDULED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 90,
+        "name": "Real Betis Balompié",
+        "shortName": "Real Betis",
+        "tla": "BET",
+        "crest": "https://crests.football-data.org/90.png"
+      },
+      "away": {
+        "id": 560,
+        "name": "RC Deportivo La Coruña",
+        "shortName": "Deportivo",
+        "tla": "DEP",
+        "crest": "https://crests.football-data.org/560.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    }
+  ],
+  "source": "football-data.org"
+}

@@ -1,0 +1,953 @@
+{
+  "id": 4,
+  "name": "Borussia Dortmund",
+  "shortName": "Dortmund",
+  "tla": "BVB",
+  "crest": "https://crests.football-data.org/4.png",
+  "country": "Germany",
+  "countryFlag": "https://crests.football-data.org/759.svg",
+  "founded": 1909,
+  "venue": "Signal Iduna Park",
+  "clubColors": "Black / Yellow",
+  "website": "http://www.bvb.de",
+  "coach": "Niko Kovać",
+  "competitions": [
+    {
+      "id": 2002,
+      "name": "Bundesliga",
+      "code": "BL1",
+      "emblem": "https://crests.football-data.org/BL1.png"
+    },
+    {
+      "id": 2001,
+      "name": "UEFA Champions League",
+      "code": "CL",
+      "emblem": "https://crests.football-data.org/CL.png"
+    }
+  ],
+  "standing": {
+    "position": 1,
+    "played": 12,
+    "won": 8,
+    "draw": 3,
+    "lost": 1,
+    "points": 27,
+    "goalsFor": 19,
+    "goalsAgainst": 9,
+    "goalDifference": 10,
+    "form": [
+      "W",
+      "L",
+      "D",
+      "W",
+      "W"
+    ],
+    "team": {
+      "id": 4,
+      "name": "Borussia Dortmund",
+      "shortName": "Dortmund",
+      "tla": "BVB",
+      "crest": "https://crests.football-data.org/4.png"
+    },
+    "group": "Matchday",
+    "competition": {
+      "id": 2002,
+      "name": "Bundesliga",
+      "code": "BL1",
+      "emblem": "https://crests.football-data.org/BL1.png"
+    },
+    "homeRecord": {
+      "position": null,
+      "played": 15,
+      "won": 11,
+      "draw": 1,
+      "lost": 3,
+      "points": 34,
+      "goalsFor": 32,
+      "goalsAgainst": 16,
+      "goalDifference": 16,
+      "form": [
+        "L",
+        "W",
+        "W",
+        "W",
+        "D"
+      ],
+      "team": null,
+      "derived": true
+    },
+    "awayRecord": {
+      "position": null,
+      "played": 16,
+      "won": 8,
+      "draw": 4,
+      "lost": 4,
+      "points": 28,
+      "goalsFor": 21,
+      "goalsAgainst": 17,
+      "goalDifference": 4,
+      "form": [
+        "W",
+        "D",
+        "W",
+        "D",
+        "W"
+      ],
+      "team": null,
+      "derived": true
+    }
+  },
+  "squad": [
+    {
+      "id": 334,
+      "name": "Gregor Kobel",
+      "nationality": "Switzerland",
+      "position": "Goalkeeper",
+      "positionLabel": "Portero",
+      "dateOfBirth": "1997-12-06",
+      "age": 29,
+      "shirtNumber": null
+    },
+    {
+      "id": 7109,
+      "name": "Patrick Drewes",
+      "nationality": "Germany",
+      "position": "Goalkeeper",
+      "positionLabel": "Portero",
+      "dateOfBirth": "1993-02-04",
+      "age": 33,
+      "shirtNumber": null
+    },
+    {
+      "id": 9389,
+      "name": "Alexander Meyer",
+      "nationality": "Germany",
+      "position": "Goalkeeper",
+      "positionLabel": "Portero",
+      "dateOfBirth": "1991-04-13",
+      "age": 35,
+      "shirtNumber": null
+    },
+    {
+      "id": 176268,
+      "name": "Silas Ostrzinski",
+      "nationality": "Germany",
+      "position": "Goalkeeper",
+      "positionLabel": "Portero",
+      "dateOfBirth": "2003-11-19",
+      "age": 23,
+      "shirtNumber": null
+    },
+    {
+      "id": 379,
+      "name": "Waldemar Anton",
+      "nationality": "Germany",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1996-07-20",
+      "age": 30,
+      "shirtNumber": null
+    },
+    {
+      "id": 3183,
+      "name": "Emre Can",
+      "nationality": "Germany",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1994-01-12",
+      "age": 32,
+      "shirtNumber": null
+    },
+    {
+      "id": 8805,
+      "name": "Ramy Bensebaini",
+      "nationality": "Algeria",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1995-04-16",
+      "age": 31,
+      "shirtNumber": null
+    },
+    {
+      "id": 44030,
+      "name": "Julian Ryerson",
+      "nationality": "Norway",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1997-11-17",
+      "age": 29,
+      "shirtNumber": null
+    },
+    {
+      "id": 75539,
+      "name": "Nico Schlotterbeck",
+      "nationality": "Germany",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1999-12-01",
+      "age": 27,
+      "shirtNumber": null
+    },
+    {
+      "id": 145937,
+      "name": "Daniel Svensson",
+      "nationality": "Sweden",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2002-02-12",
+      "age": 24,
+      "shirtNumber": null
+    },
+    {
+      "id": 246542,
+      "name": "Kouakou Gadou",
+      "nationality": "France",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2007-01-17",
+      "age": 19,
+      "shirtNumber": null
+    },
+    {
+      "id": 261058,
+      "name": "Filippo Mané",
+      "nationality": "Italy",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2005-03-08",
+      "age": 21,
+      "shirtNumber": null
+    },
+    {
+      "id": 276255,
+      "name": "Kaua Prates",
+      "nationality": "Brazil",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2008-08-12",
+      "age": 18,
+      "shirtNumber": null
+    },
+    {
+      "id": 290034,
+      "name": "Luca Reggiani",
+      "nationality": "Italy",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2008-01-09",
+      "age": 18,
+      "shirtNumber": null
+    },
+    {
+      "id": 9551,
+      "name": "Marcel Sabitzer",
+      "nationality": "Austria",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "1994-03-17",
+      "age": 32,
+      "shirtNumber": null
+    },
+    {
+      "id": 53426,
+      "name": "Joey Veerman",
+      "nationality": "Netherlands",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "1998-11-19",
+      "age": 28,
+      "shirtNumber": null
+    },
+    {
+      "id": 101074,
+      "name": "Felix Kalu Nmecha",
+      "nationality": "Germany",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2000-10-10",
+      "age": 26,
+      "shirtNumber": null
+    },
+    {
+      "id": 167570,
+      "name": "Carney Chukwuemeka",
+      "nationality": "Austria",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2003-10-20",
+      "age": 23,
+      "shirtNumber": null
+    },
+    {
+      "id": 171692,
+      "name": "Jobe Bellingham",
+      "nationality": "England",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2005-09-23",
+      "age": 21,
+      "shirtNumber": null
+    },
+    {
+      "id": 172452,
+      "name": "Ioannis Konstantelias",
+      "nationality": "Greece",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2003-05-10",
+      "age": 23,
+      "shirtNumber": null
+    },
+    {
+      "id": 188476,
+      "name": "Ethan Nwaneri",
+      "nationality": "England",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2007-03-21",
+      "age": 19,
+      "shirtNumber": null
+    },
+    {
+      "id": 246522,
+      "name": "Konstantinos Karetsas",
+      "nationality": "Belgium",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2007-11-19",
+      "age": 19,
+      "shirtNumber": null
+    },
+    {
+      "id": 250337,
+      "name": "Justin Lerma",
+      "nationality": "Ecuador",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2008-05-05",
+      "age": 18,
+      "shirtNumber": null
+    },
+    {
+      "id": 278316,
+      "name": "Mussa Kaba",
+      "nationality": "Germany",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2008-11-17",
+      "age": 18,
+      "shirtNumber": null
+    },
+    {
+      "id": 299456,
+      "name": "Enzo dos Santos",
+      "nationality": "Luxembourg",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2009-01-28",
+      "age": 17,
+      "shirtNumber": null
+    },
+    {
+      "id": 211,
+      "name": "Sehrou Guirassy",
+      "nationality": "Guinea",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "1996-03-12",
+      "age": 30,
+      "shirtNumber": null
+    },
+    {
+      "id": 125151,
+      "name": "Fábio Silva",
+      "nationality": "Portugal",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2002-07-19",
+      "age": 24,
+      "shirtNumber": null
+    },
+    {
+      "id": 133903,
+      "name": "Maximilian Beier",
+      "nationality": "Germany",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2002-10-17",
+      "age": 24,
+      "shirtNumber": null
+    },
+    {
+      "id": 279090,
+      "name": "Samuele Inácio",
+      "nationality": "Italy",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2008-04-02",
+      "age": 18,
+      "shirtNumber": null
+    },
+    {
+      "id": 279093,
+      "name": "Mathis Albert",
+      "nationality": "USA",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2009-05-21",
+      "age": 17,
+      "shirtNumber": null
+    }
+  ],
+  "results": [
+    {
+      "id": 565876,
+      "utcDate": "2026-12-06T14:30:00Z",
+      "localDate": "2026-12-06",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 12,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Sven Jablonski",
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "id": 6,
+        "name": "FC Schalke 04",
+        "shortName": "Schalke",
+        "tla": "S04",
+        "crest": "https://crests.football-data.org/6.png"
+      },
+      "away": {
+        "id": 4,
+        "name": "Borussia Dortmund",
+        "shortName": "Dortmund",
+        "tla": "BVB",
+        "crest": "https://crests.football-data.org/4.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 1,
+        "htHome": 0,
+        "htAway": 1,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:26Z"
+    },
+    {
+      "id": 565872,
+      "utcDate": "2026-11-29T18:30:00Z",
+      "localDate": "2026-11-29",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 11,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Daniel Schlager",
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "id": 4,
+        "name": "Borussia Dortmund",
+        "shortName": "Dortmund",
+        "tla": "BVB",
+        "crest": "https://crests.football-data.org/4.png"
+      },
+      "away": {
+        "id": 3,
+        "name": "Bayer 04 Leverkusen",
+        "shortName": "Leverkusen",
+        "tla": "B04",
+        "crest": "https://crests.football-data.org/3.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 2,
+        "htHome": 1,
+        "htAway": 0,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:26Z"
+    },
+    {
+      "id": 575399,
+      "utcDate": "2026-11-24T20:00:00Z",
+      "localDate": "2026-11-24",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 5,
+      "stage": "LEAGUE_STAGE",
+      "stageLabel": "Fase de liga",
+      "venue": null,
+      "referee": "Maurizio Mariani",
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "home": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "away": {
+        "id": 4,
+        "name": "Borussia Dortmund",
+        "shortName": "Dortmund",
+        "tla": "BVB",
+        "crest": "https://crests.football-data.org/4.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "htHome": 1,
+        "htAway": 0,
+        "winner": "DRAW"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:30Z"
+    },
+    {
+      "id": 565862,
+      "utcDate": "2026-11-21T14:30:00Z",
+      "localDate": "2026-11-21",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 10,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Robert Hartmann",
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "id": 18,
+        "name": "Borussia Mönchengladbach",
+        "shortName": "M'gladbach",
+        "tla": "BMG",
+        "crest": "https://crests.football-data.org/18.png"
+      },
+      "away": {
+        "id": 4,
+        "name": "Borussia Dortmund",
+        "shortName": "Dortmund",
+        "tla": "BVB",
+        "crest": "https://crests.football-data.org/4.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 1,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:26Z"
+    },
+    {
+      "id": 565850,
+      "utcDate": "2026-11-07T14:30:00Z",
+      "localDate": "2026-11-07",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 9,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Harm Osmers",
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "id": 4,
+        "name": "Borussia Dortmund",
+        "shortName": "Dortmund",
+        "tla": "BVB",
+        "crest": "https://crests.football-data.org/4.png"
+      },
+      "away": {
+        "id": 719,
+        "name": "SV 07 Elversberg",
+        "shortName": "Elversberg",
+        "tla": "ELV",
+        "crest": "https://crests.football-data.org/719.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:26Z"
+    },
+    {
+      "id": 575391,
+      "utcDate": "2026-11-04T20:00:00Z",
+      "localDate": "2026-11-04",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 4,
+      "stage": "LEAGUE_STAGE",
+      "stageLabel": "Fase de liga",
+      "venue": null,
+      "referee": "Serdar Gözübüyük",
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "home": {
+        "id": 4,
+        "name": "Borussia Dortmund",
+        "shortName": "Dortmund",
+        "tla": "BVB",
+        "crest": "https://crests.football-data.org/4.png"
+      },
+      "away": {
+        "id": 90,
+        "name": "Real Betis Balompié",
+        "shortName": "Real Betis",
+        "tla": "BET",
+        "crest": "https://crests.football-data.org/90.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:30Z"
+    },
+    {
+      "id": 565845,
+      "utcDate": "2026-10-31T17:30:00Z",
+      "localDate": "2026-10-31",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 8,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Tobias Stieler",
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "id": 5,
+        "name": "FC Bayern München",
+        "shortName": "Bayern",
+        "tla": "FCB",
+        "crest": "https://crests.football-data.org/5.png"
+      },
+      "away": {
+        "id": 4,
+        "name": "Borussia Dortmund",
+        "shortName": "Dortmund",
+        "tla": "BVB",
+        "crest": "https://crests.football-data.org/4.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 2,
+        "htHome": 1,
+        "htAway": 0,
+        "winner": "DRAW"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:26Z"
+    },
+    {
+      "id": 565837,
+      "utcDate": "2026-10-24T16:30:00Z",
+      "localDate": "2026-10-24",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 7,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Sven Jablonski",
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "id": 4,
+        "name": "Borussia Dortmund",
+        "shortName": "Dortmund",
+        "tla": "BVB",
+        "crest": "https://crests.football-data.org/4.png"
+      },
+      "away": {
+        "id": 19,
+        "name": "Eintracht Frankfurt",
+        "shortName": "Frankfurt",
+        "tla": "SGE",
+        "crest": "https://crests.football-data.org/19.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:26Z"
+    }
+  ],
+  "upcoming": [
+    {
+      "id": 575286,
+      "utcDate": "2026-12-09T20:00:00Z",
+      "localDate": "2026-12-09",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "stageLabel": "Fase de liga",
+      "venue": null,
+      "referee": "Michael Oliver",
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "home": {
+        "id": 4,
+        "name": "Borussia Dortmund",
+        "shortName": "Dortmund",
+        "tla": "BVB",
+        "crest": "https://crests.football-data.org/4.png"
+      },
+      "away": {
+        "id": 108,
+        "name": "FC Internazionale Milano",
+        "shortName": "Inter",
+        "tla": "INT",
+        "crest": "https://crests.football-data.org/108.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T19:58:38Z"
+    },
+    {
+      "id": 565887,
+      "utcDate": "2026-12-12T14:30:00Z",
+      "localDate": "2026-12-12",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 13,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "id": 4,
+        "name": "Borussia Dortmund",
+        "shortName": "Dortmund",
+        "tla": "BVB",
+        "crest": "https://crests.football-data.org/4.png"
+      },
+      "away": {
+        "id": 16,
+        "name": "FC Augsburg",
+        "shortName": "Augsburg",
+        "tla": "FCA",
+        "crest": "https://crests.football-data.org/16.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:26Z"
+    },
+    {
+      "id": 565898,
+      "utcDate": "2026-12-19T17:30:00Z",
+      "localDate": "2026-12-19",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 14,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "id": 721,
+        "name": "RB Leipzig",
+        "shortName": "RB Leipzig",
+        "tla": "RBL",
+        "crest": "https://crests.football-data.org/721.png"
+      },
+      "away": {
+        "id": 4,
+        "name": "Borussia Dortmund",
+        "shortName": "Dortmund",
+        "tla": "BVB",
+        "crest": "https://crests.football-data.org/4.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:26Z"
+    },
+    {
+      "id": 565908,
+      "utcDate": "2027-01-08T19:30:00Z",
+      "localDate": "2027-01-08",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 15,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "id": 4,
+        "name": "Borussia Dortmund",
+        "shortName": "Dortmund",
+        "tla": "BVB",
+        "crest": "https://crests.football-data.org/4.png"
+      },
+      "away": {
+        "id": 15,
+        "name": "1. FSV Mainz 05",
+        "shortName": "Mainz",
+        "tla": "M05",
+        "crest": "https://crests.football-data.org/15.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:26Z"
+    },
+    {
+      "id": 565919,
+      "utcDate": "2027-01-12T19:30:00Z",
+      "localDate": "2027-01-12",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "id": 1,
+        "name": "1. FC Köln",
+        "shortName": "1. FC Köln",
+        "tla": "KOE",
+        "crest": "https://crests.football-data.org/1.png"
+      },
+      "away": {
+        "id": 4,
+        "name": "Borussia Dortmund",
+        "shortName": "Dortmund",
+        "tla": "BVB",
+        "crest": "https://crests.football-data.org/4.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:26Z"
+    }
+  ],
+  "source": "football-data.org"
+}

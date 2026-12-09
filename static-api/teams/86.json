@@ -1,0 +1,913 @@
+{
+  "id": 86,
+  "name": "Real Madrid CF",
+  "shortName": "Real Madrid",
+  "tla": "RMA",
+  "crest": "https://crests.football-data.org/86.png",
+  "country": "Spain",
+  "countryFlag": "https://crests.football-data.org/760.svg",
+  "founded": 1902,
+  "venue": "Estadio Santiago Bernabéu",
+  "clubColors": "White / Purple",
+  "website": "http://www.realmadrid.com",
+  "coach": "José Mourinho",
+  "competitions": [
+    {
+      "id": 2014,
+      "name": "Primera Division",
+      "code": "PD",
+      "emblem": "https://crests.football-data.org/laliga.png"
+    },
+    {
+      "id": 2001,
+      "name": "UEFA Champions League",
+      "code": "CL",
+      "emblem": "https://crests.football-data.org/CL.png"
+    }
+  ],
+  "standing": {
+    "position": 2,
+    "played": 16,
+    "won": 12,
+    "draw": 1,
+    "lost": 3,
+    "points": 37,
+    "goalsFor": 39,
+    "goalsAgainst": 14,
+    "goalDifference": 25,
+    "form": [
+      "D",
+      "W",
+      "L",
+      "W",
+      "W"
+    ],
+    "team": {
+      "id": 86,
+      "name": "Real Madrid CF",
+      "shortName": "Real Madrid",
+      "tla": "RMA",
+      "crest": "https://crests.football-data.org/86.png"
+    },
+    "group": "Matchday",
+    "competition": {
+      "id": 2014,
+      "name": "Primera Division",
+      "code": "PD",
+      "emblem": "https://crests.football-data.org/laliga.png"
+    },
+    "homeRecord": {
+      "position": null,
+      "played": 16,
+      "won": 13,
+      "draw": 1,
+      "lost": 2,
+      "points": 40,
+      "goalsFor": 44,
+      "goalsAgainst": 17,
+      "goalDifference": 27,
+      "form": [
+        "L",
+        "W",
+        "W",
+        "W",
+        "W"
+      ],
+      "team": null,
+      "derived": true
+    },
+    "awayRecord": {
+      "position": null,
+      "played": 17,
+      "won": 10,
+      "draw": 2,
+      "lost": 5,
+      "points": 32,
+      "goalsFor": 34,
+      "goalsAgainst": 22,
+      "goalDifference": 12,
+      "form": [
+        "D",
+        "W",
+        "W",
+        "W",
+        "W"
+      ],
+      "team": null,
+      "derived": true
+    }
+  },
+  "squad": [
+    {
+      "id": 3641,
+      "name": "Thibaut Courtois",
+      "nationality": "Belgium",
+      "position": "Goalkeeper",
+      "positionLabel": "Portero",
+      "dateOfBirth": "1992-05-11",
+      "age": 34,
+      "shirtNumber": null
+    },
+    {
+      "id": 28995,
+      "name": "Andriy Lunin",
+      "nationality": "Ukraine",
+      "position": "Goalkeeper",
+      "positionLabel": "Portero",
+      "dateOfBirth": "1999-02-11",
+      "age": 27,
+      "shirtNumber": null
+    },
+    {
+      "id": 1337,
+      "name": "Éder Militão",
+      "nationality": "Brazil",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1998-01-18",
+      "age": 28,
+      "shirtNumber": null
+    },
+    {
+      "id": 3177,
+      "name": "Antonio Rüdiger",
+      "nationality": "Germany",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1993-03-03",
+      "age": 33,
+      "shirtNumber": null
+    },
+    {
+      "id": 7417,
+      "name": "Denzel Dumfries",
+      "nationality": "Netherlands",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1996-04-18",
+      "age": 30,
+      "shirtNumber": null
+    },
+    {
+      "id": 7867,
+      "name": "Trent Alexander-Arnold",
+      "nationality": "England",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1998-10-07",
+      "age": 28,
+      "shirtNumber": null
+    },
+    {
+      "id": 8458,
+      "name": "Ferland Mendy",
+      "nationality": "France",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1995-06-08",
+      "age": 31,
+      "shirtNumber": null
+    },
+    {
+      "id": 9542,
+      "name": "Ibrahima Konaté",
+      "nationality": "France",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1999-05-25",
+      "age": 27,
+      "shirtNumber": null
+    },
+    {
+      "id": 15863,
+      "name": "Cucurella",
+      "nationality": "Spain",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1998-07-22",
+      "age": 28,
+      "shirtNumber": null
+    },
+    {
+      "id": 182020,
+      "name": "Álvaro Carreras",
+      "nationality": "Spain",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2003-03-23",
+      "age": 23,
+      "shirtNumber": null
+    },
+    {
+      "id": 191727,
+      "name": "Dean Huijsen",
+      "nationality": "Spain",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2005-04-14",
+      "age": 21,
+      "shirtNumber": null
+    },
+    {
+      "id": 272712,
+      "name": "Raúl",
+      "nationality": "Spain",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2003-02-13",
+      "age": 23,
+      "shirtNumber": null
+    },
+    {
+      "id": 96,
+      "name": "Federico Valverde",
+      "nationality": "Uruguay",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "1998-07-22",
+      "age": 28,
+      "shirtNumber": null
+    },
+    {
+      "id": 3254,
+      "name": "Bernardo Silva",
+      "nationality": "Portugal",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "1994-08-10",
+      "age": 32,
+      "shirtNumber": null
+    },
+    {
+      "id": 8514,
+      "name": "Aurélien Tchouameni",
+      "nationality": "France",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2000-01-27",
+      "age": 26,
+      "shirtNumber": null
+    },
+    {
+      "id": 102343,
+      "name": "Eduardo Camavinga",
+      "nationality": "France",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2002-11-10",
+      "age": 24,
+      "shirtNumber": null
+    },
+    {
+      "id": 125010,
+      "name": "Jude Bellingham",
+      "nationality": "England",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2003-06-29",
+      "age": 23,
+      "shirtNumber": null
+    },
+    {
+      "id": 169162,
+      "name": "Arda Guler",
+      "nationality": "Turkey",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2005-02-25",
+      "age": 21,
+      "shirtNumber": null
+    },
+    {
+      "id": 283110,
+      "name": "Thiago Pitarch",
+      "nationality": "Spain",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2007-08-03",
+      "age": 19,
+      "shirtNumber": null
+    },
+    {
+      "id": 1324,
+      "name": "Rodrygo",
+      "nationality": "Brazil",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2001-01-09",
+      "age": 25,
+      "shirtNumber": null
+    },
+    {
+      "id": 1556,
+      "name": "Vinicius Junior",
+      "nationality": "Brazil",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2000-07-12",
+      "age": 26,
+      "shirtNumber": null
+    },
+    {
+      "id": 3374,
+      "name": "Kylian Mbappé",
+      "nationality": "France",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "1998-12-20",
+      "age": 27,
+      "shirtNumber": null
+    },
+    {
+      "id": 7887,
+      "name": "Brahim Diaz",
+      "nationality": "Morocco",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "1999-08-03",
+      "age": 27,
+      "shirtNumber": null
+    },
+    {
+      "id": 188487,
+      "name": "Endrick",
+      "nationality": "Brazil",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2006-07-21",
+      "age": 20,
+      "shirtNumber": null
+    },
+    {
+      "id": 247061,
+      "name": "Carlos Espí",
+      "nationality": "Spain",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2005-07-24",
+      "age": 21,
+      "shirtNumber": null
+    },
+    {
+      "id": 277484,
+      "name": "Yan Diomandé",
+      "nationality": "Ivory Coast",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2006-11-14",
+      "age": 20,
+      "shirtNumber": null
+    }
+  ],
+  "results": [
+    {
+      "id": 564775,
+      "utcDate": "2026-12-06T15:15:00Z",
+      "localDate": "2026-12-06",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 15,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Víctor García Verdura",
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 77,
+        "name": "Athletic Club",
+        "shortName": "Athletic",
+        "tla": "ATH",
+        "crest": "https://crests.football-data.org/77.png"
+      },
+      "away": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "tla": "RMA",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "DRAW"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564855,
+      "utcDate": "2026-12-02T18:00:00Z",
+      "localDate": "2026-12-02",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 23,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "José Sánchez Martínez",
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 92,
+        "name": "Real Sociedad de Fútbol",
+        "shortName": "Real Sociedad",
+        "tla": "RSO",
+        "crest": "https://crests.football-data.org/92.png"
+      },
+      "away": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "tla": "RMA",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 4,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564762,
+      "utcDate": "2026-11-28T20:00:00Z",
+      "localDate": "2026-11-28",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 14,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "César Soto Grado",
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "tla": "RMA",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "away": {
+        "id": 263,
+        "name": "Deportivo Alavés",
+        "shortName": "Alavés",
+        "tla": "ALA",
+        "crest": "https://crests.football-data.org/263.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 2,
+        "htHome": 0,
+        "htAway": 1,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 575397,
+      "utcDate": "2026-11-24T20:00:00Z",
+      "localDate": "2026-11-24",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 5,
+      "stage": "LEAGUE_STAGE",
+      "stageLabel": "Fase de liga",
+      "venue": null,
+      "referee": "Espen Eskås",
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "home": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "tla": "RMA",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "away": {
+        "id": 674,
+        "name": "PSV",
+        "shortName": "PSV",
+        "tla": "PSV",
+        "crest": "https://crests.football-data.org/674.png"
+      },
+      "score": {
+        "home": 5,
+        "away": 1,
+        "htHome": 0,
+        "htAway": 1,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:30Z"
+    },
+    {
+      "id": 564754,
+      "utcDate": "2026-11-21T20:00:00Z",
+      "localDate": "2026-11-21",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 13,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Adrián Cordero Vega",
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "tla": "RMA",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "away": {
+        "id": 558,
+        "name": "RC Celta de Vigo",
+        "shortName": "Celta",
+        "tla": "CEL",
+        "crest": "https://crests.football-data.org/558.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "htHome": 0,
+        "htAway": 1,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564741,
+      "utcDate": "2026-11-07T20:00:00Z",
+      "localDate": "2026-11-07",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 12,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Francisco Hernández Maeso",
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 95,
+        "name": "Valencia CF",
+        "shortName": "Valencia",
+        "tla": "VAL",
+        "crest": "https://crests.football-data.org/95.png"
+      },
+      "away": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "tla": "RMA",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 3,
+        "htHome": 0,
+        "htAway": 2,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 575386,
+      "utcDate": "2026-11-04T17:45:00Z",
+      "localDate": "2026-11-04",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 4,
+      "stage": "LEAGUE_STAGE",
+      "stageLabel": "Fase de liga",
+      "venue": null,
+      "referee": "Maurizio Mariani",
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "home": {
+        "id": 1899,
+        "name": "PAE AEK",
+        "shortName": "PAE AEK",
+        "tla": "AEK",
+        "crest": "https://crests.football-data.org/1899.png"
+      },
+      "away": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "tla": "RMA",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 3,
+        "htHome": 1,
+        "htAway": 1,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:30Z"
+    },
+    {
+      "id": 564734,
+      "utcDate": "2026-11-01T15:15:00Z",
+      "localDate": "2026-11-01",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 11,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "José Munuera Montero",
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 5335,
+        "name": "Real Racing Club de Santander",
+        "shortName": "Santander",
+        "tla": "SAN",
+        "crest": "https://crests.football-data.org/5335.png"
+      },
+      "away": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "tla": "RMA",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 3,
+        "htHome": 0,
+        "htAway": 3,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    }
+  ],
+  "upcoming": [
+    {
+      "id": 575280,
+      "utcDate": "2026-12-09T20:00:00Z",
+      "localDate": "2026-12-09",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "stageLabel": "Fase de liga",
+      "venue": null,
+      "referee": "Sven Jablonski",
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "home": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "away": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "tla": "RMA",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:05:34Z"
+    },
+    {
+      "id": 564780,
+      "utcDate": "2026-12-13T20:00:00Z",
+      "localDate": "2026-12-13",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "tla": "RMA",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "away": {
+        "id": 79,
+        "name": "CA Osasuna",
+        "shortName": "Osasuna",
+        "tla": "OSA",
+        "crest": "https://crests.football-data.org/79.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564796,
+      "utcDate": "2026-12-20T20:00:00Z",
+      "localDate": "2026-12-20",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 17,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 560,
+        "name": "RC Deportivo La Coruña",
+        "shortName": "Deportivo",
+        "tla": "DEP",
+        "crest": "https://crests.football-data.org/560.png"
+      },
+      "away": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "tla": "RMA",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564798,
+      "utcDate": "2027-01-03T15:15:00Z",
+      "localDate": "2027-01-03",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 18,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "tla": "RMA",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "away": {
+        "id": 82,
+        "name": "Getafe CF",
+        "shortName": "Getafe",
+        "tla": "GET",
+        "crest": "https://crests.football-data.org/82.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    },
+    {
+      "id": 564810,
+      "utcDate": "2027-01-10T00:00:00Z",
+      "localDate": "2027-01-09",
+      "status": "SCHEDULED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 19,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "tla": "RMA",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "away": {
+        "id": 88,
+        "name": "Levante UD",
+        "shortName": "Levante",
+        "tla": "LEV",
+        "crest": "https://crests.football-data.org/88.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:31Z"
+    }
+  ],
+  "source": "football-data.org"
+}

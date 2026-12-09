@@ -1,0 +1,38 @@
+{
+  "id": 190,
+  "name": "Nikolas Nartey",
+  "nationality": "Denmark",
+  "position": "Midfield",
+  "positionLabel": "Centrocampista",
+  "dateOfBirth": "2000-02-22",
+  "age": 26,
+  "shirtNumber": 28,
+  "team": {
+    "id": 10,
+    "name": "VfB Stuttgart",
+    "shortName": "Stuttgart",
+    "tla": "VFB",
+    "crest": "https://crests.football-data.org/10.png"
+  },
+  "photo": null,
+  "photoNote": "Información no disponible",
+  "seasonStats": {
+    "available": false,
+    "competition": "Bundesliga",
+    "goals": null,
+    "assists": null,
+    "playedMatches": null,
+    "penalties": null,
+    "minutes": null,
+    "note": "Información no disponible"
+  },
+  "availability": {
+    "medical": "Información no disponible",
+    "note": "La API no publica lesiones confirmadas, suspensiones ni tiempo de recuperación."
+  },
+  "trend": {
+    "available": false,
+    "note": "Información no disponible. La API no entrega la evolución partido a partido del jugador."
+  },
+  "source": "football-data.org"
+}

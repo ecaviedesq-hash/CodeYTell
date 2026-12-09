@@ -1,0 +1,1211 @@
+{
+  "match": {
+    "id": 575423,
+    "utcDate": "2026-12-09T17:45:00Z",
+    "localDate": "2026-12-09",
+    "status": "FINISHED",
+    "statusLabel": "Finalizado",
+    "live": false,
+    "matchday": 6,
+    "stage": "LEAGUE_STAGE",
+    "stageLabel": "Fase de liga",
+    "venue": null,
+    "referee": "Tobias Stieler",
+    "competition": {
+      "id": 2001,
+      "name": "UEFA Champions League",
+      "code": "CL",
+      "emblem": "https://crests.football-data.org/CL.png"
+    },
+    "home": {
+      "id": 7509,
+      "name": "ŠK Slovan Bratislava",
+      "shortName": "Sl. Bratislava",
+      "tla": "SBA",
+      "crest": "https://crests.football-data.org/7509.png"
+    },
+    "away": {
+      "id": 1887,
+      "name": "FK Shakhtar Donetsk",
+      "shortName": "Shaktar",
+      "tla": "SHD",
+      "crest": "https://crests.football-data.org/1887.png"
+    },
+    "score": {
+      "home": 0,
+      "away": 3,
+      "htHome": 0,
+      "htAway": 1,
+      "winner": "AWAY_TEAM"
+    },
+    "minute": null,
+    "lastUpdated": "2026-12-09T19:40:27Z"
+  },
+  "window": 10,
+  "windows": [
+    5,
+    10,
+    20
+  ],
+  "source": "football-data.org",
+  "home": {
+    "team": {
+      "id": 7509,
+      "name": "ŠK Slovan Bratislava",
+      "shortName": "Sl. Bratislava",
+      "tla": "SBA",
+      "crest": "https://crests.football-data.org/7509.png",
+      "country": "Slovakia"
+    },
+    "standing": {
+      "position": 36,
+      "played": 6,
+      "won": 0,
+      "draw": 0,
+      "lost": 6,
+      "points": 0,
+      "goalsFor": 1,
+      "goalsAgainst": 22,
+      "goalDifference": -21,
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "team": {
+        "id": 7509,
+        "name": "ŠK Slovan Bratislava",
+        "shortName": "Sl. Bratislava",
+        "tla": "SBA",
+        "crest": "https://crests.football-data.org/7509.png"
+      },
+      "group": "League phase",
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "homeRecord": {
+        "position": null,
+        "played": 3,
+        "won": 0,
+        "draw": 0,
+        "lost": 3,
+        "points": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 8,
+        "goalDifference": -8,
+        "form": [
+          "L",
+          "L",
+          "L"
+        ],
+        "team": null,
+        "derived": true
+      },
+      "awayRecord": {
+        "position": null,
+        "played": 3,
+        "won": 0,
+        "draw": 0,
+        "lost": 3,
+        "points": 0,
+        "goalsFor": 1,
+        "goalsAgainst": 14,
+        "goalDifference": -13,
+        "form": [
+          "L",
+          "L",
+          "L"
+        ],
+        "team": null,
+        "derived": true
+      }
+    },
+    "form": {
+      "n": 6,
+      "gf": 0.17,
+      "ga": 3.67,
+      "points": 0,
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "L",
+        "L"
+      ]
+    },
+    "recentMatches": [
+      {
+        "id": 575423,
+        "utcDate": "2026-12-09T17:45:00Z",
+        "localDate": "2026-12-09",
+        "status": "FINISHED",
+        "statusLabel": "Finalizado",
+        "live": false,
+        "matchday": 6,
+        "stage": "LEAGUE_STAGE",
+        "stageLabel": "Fase de liga",
+        "venue": null,
+        "referee": "Tobias Stieler",
+        "competition": {
+          "id": 2001,
+          "name": "UEFA Champions League",
+          "code": "CL",
+          "emblem": "https://crests.football-data.org/CL.png"
+        },
+        "home": {
+          "id": 7509,
+          "name": "ŠK Slovan Bratislava",
+          "shortName": "Sl. Bratislava",
+          "tla": "SBA",
+          "crest": "https://crests.football-data.org/7509.png"
+        },
+        "away": {
+          "id": 1887,
+          "name": "FK Shakhtar Donetsk",
+          "shortName": "Shaktar",
+          "tla": "SHD",
+          "crest": "https://crests.football-data.org/1887.png"
+        },
+        "score": {
+          "home": 0,
+          "away": 3,
+          "htHome": 0,
+          "htAway": 1,
+          "winner": "AWAY_TEAM"
+        },
+        "minute": null,
+        "lastUpdated": "2026-12-09T20:35:27Z"
+      },
+      {
+        "id": 575401,
+        "utcDate": "2026-11-24T20:00:00Z",
+        "localDate": "2026-11-24",
+        "status": "FINISHED",
+        "statusLabel": "Finalizado",
+        "live": false,
+        "matchday": 5,
+        "stage": "LEAGUE_STAGE",
+        "stageLabel": "Fase de liga",
+        "venue": null,
+        "referee": "Jérôme Brisard",
+        "competition": {
+          "id": 2001,
+          "name": "UEFA Champions League",
+          "code": "CL",
+          "emblem": "https://crests.football-data.org/CL.png"
+        },
+        "home": {
+          "id": 7509,
+          "name": "ŠK Slovan Bratislava",
+          "shortName": "Sl. Bratislava",
+          "tla": "SBA",
+          "crest": "https://crests.football-data.org/7509.png"
+        },
+        "away": {
+          "id": 90,
+          "name": "Real Betis Balompié",
+          "shortName": "Real Betis",
+          "tla": "BET",
+          "crest": "https://crests.football-data.org/90.png"
+        },
+        "score": {
+          "home": 0,
+          "away": 2,
+          "htHome": 0,
+          "htAway": 1,
+          "winner": "AWAY_TEAM"
+        },
+        "minute": null,
+        "lastUpdated": "2026-12-09T15:20:30Z"
+      },
+      {
+        "id": 575385,
+        "utcDate": "2026-11-03T20:00:00Z",
+        "localDate": "2026-11-03",
+        "status": "FINISHED",
+        "statusLabel": "Finalizado",
+        "live": false,
+        "matchday": 4,
+        "stage": "LEAGUE_STAGE",
+        "stageLabel": "Fase de liga",
+        "venue": null,
+        "referee": "Donatas Rumšas",
+        "competition": {
+          "id": 2001,
+          "name": "UEFA Champions League",
+          "code": "CL",
+          "emblem": "https://crests.football-data.org/CL.png"
+        },
+        "home": {
+          "id": 2016,
+          "name": "LASK Linz",
+          "shortName": "LASK",
+          "tla": "LIN",
+          "crest": "https://crests.football-data.org/2016.png"
+        },
+        "away": {
+          "id": 7509,
+          "name": "ŠK Slovan Bratislava",
+          "shortName": "Sl. Bratislava",
+          "tla": "SBA",
+          "crest": "https://crests.football-data.org/7509.png"
+        },
+        "score": {
+          "home": 4,
+          "away": 0,
+          "htHome": 3,
+          "htAway": 0,
+          "winner": "HOME_TEAM"
+        },
+        "minute": null,
+        "lastUpdated": "2026-12-09T15:20:30Z"
+      },
+      {
+        "id": 575364,
+        "utcDate": "2026-10-20T19:00:00Z",
+        "localDate": "2026-10-20",
+        "status": "FINISHED",
+        "statusLabel": "Finalizado",
+        "live": false,
+        "matchday": 3,
+        "stage": "LEAGUE_STAGE",
+        "stageLabel": "Fase de liga",
+        "venue": null,
+        "referee": "Sandro Schärer",
+        "competition": {
+          "id": 2001,
+          "name": "UEFA Champions League",
+          "code": "CL",
+          "emblem": "https://crests.football-data.org/CL.png"
+        },
+        "home": {
+          "id": 100,
+          "name": "AS Roma",
+          "shortName": "Roma",
+          "tla": "ROM",
+          "crest": "https://crests.football-data.org/100.png"
+        },
+        "away": {
+          "id": 7509,
+          "name": "ŠK Slovan Bratislava",
+          "shortName": "Sl. Bratislava",
+          "tla": "SBA",
+          "crest": "https://crests.football-data.org/7509.png"
+        },
+        "score": {
+          "home": 4,
+          "away": 0,
+          "htHome": 2,
+          "htAway": 0,
+          "winner": "HOME_TEAM"
+        },
+        "minute": null,
+        "lastUpdated": "2026-12-09T15:20:30Z"
+      },
+      {
+        "id": 575358,
+        "utcDate": "2026-10-14T19:00:00Z",
+        "localDate": "2026-10-14",
+        "status": "FINISHED",
+        "statusLabel": "Finalizado",
+        "live": false,
+        "matchday": 2,
+        "stage": "LEAGUE_STAGE",
+        "stageLabel": "Fase de liga",
+        "venue": null,
+        "referee": "Irfan Peljto",
+        "competition": {
+          "id": 2001,
+          "name": "UEFA Champions League",
+          "code": "CL",
+          "emblem": "https://crests.football-data.org/CL.png"
+        },
+        "home": {
+          "id": 7509,
+          "name": "ŠK Slovan Bratislava",
+          "shortName": "Sl. Bratislava",
+          "tla": "SBA",
+          "crest": "https://crests.football-data.org/7509.png"
+        },
+        "away": {
+          "id": 10,
+          "name": "VfB Stuttgart",
+          "shortName": "Stuttgart",
+          "tla": "VFB",
+          "crest": "https://crests.football-data.org/10.png"
+        },
+        "score": {
+          "home": 0,
+          "away": 3,
+          "htHome": 0,
+          "htAway": 1,
+          "winner": "AWAY_TEAM"
+        },
+        "minute": null,
+        "lastUpdated": "2026-12-09T15:20:30Z"
+      },
+      {
+        "id": 575332,
+        "utcDate": "2026-09-09T19:00:00Z",
+        "localDate": "2026-09-09",
+        "status": "FINISHED",
+        "statusLabel": "Finalizado",
+        "live": false,
+        "matchday": 1,
+        "stage": "LEAGUE_STAGE",
+        "stageLabel": "Fase de liga",
+        "venue": null,
+        "referee": "Mikola Balakin",
+        "competition": {
+          "id": 2001,
+          "name": "UEFA Champions League",
+          "code": "CL",
+          "emblem": "https://crests.football-data.org/CL.png"
+        },
+        "home": {
+          "id": 524,
+          "name": "Paris Saint-Germain FC",
+          "shortName": "PSG",
+          "tla": "PSG",
+          "crest": "https://crests.football-data.org/524.png"
+        },
+        "away": {
+          "id": 7509,
+          "name": "ŠK Slovan Bratislava",
+          "shortName": "Sl. Bratislava",
+          "tla": "SBA",
+          "crest": "https://crests.football-data.org/7509.png"
+        },
+        "score": {
+          "home": 6,
+          "away": 1,
+          "htHome": 3,
+          "htAway": 0,
+          "winner": "HOME_TEAM"
+        },
+        "minute": null,
+        "lastUpdated": "2026-12-09T15:20:30Z"
+      }
+    ],
+    "squad": [
+      {
+        "id": 304315,
+        "name": "Daniel Gramblička",
+        "nationality": "Slovakia",
+        "position": null,
+        "positionLabel": "Información no disponible",
+        "dateOfBirth": "2008-12-22",
+        "age": 17,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      }
+    ],
+    "calendar": {
+      "kind": "estimacion",
+      "matchesLast14Days": 2,
+      "matchesLast30Days": 2,
+      "daysSinceLastMatch": 0,
+      "daysUntilNext": 41,
+      "note": "Estimación estadística a partir del calendario. No indica fatiga individual ni una lesión."
+    },
+    "medical": {
+      "injured": "Información no disponible",
+      "injuryType": "Información no disponible",
+      "recovery": "Información no disponible",
+      "suspended": "Información no disponible",
+      "doubtful": "Información no disponible",
+      "minutes": "Información no disponible",
+      "note": "Reporte médico no confirmado. football-data.org no publica lesiones ni sanciones."
+    }
+  },
+  "away": {
+    "team": {
+      "id": 1887,
+      "name": "FK Shakhtar Donetsk",
+      "shortName": "Shaktar",
+      "tla": "SHD",
+      "crest": "https://crests.football-data.org/1887.png",
+      "country": "Ukraine"
+    },
+    "standing": null,
+    "form": {
+      "n": 6,
+      "gf": 1.17,
+      "ga": 0.83,
+      "points": 7,
+      "form": [
+        "W",
+        "L",
+        "L",
+        "L",
+        "W",
+        "D"
+      ]
+    },
+    "recentMatches": [
+      {
+        "id": 575423,
+        "utcDate": "2026-12-09T17:45:00Z",
+        "localDate": "2026-12-09",
+        "status": "FINISHED",
+        "statusLabel": "Finalizado",
+        "live": false,
+        "matchday": 6,
+        "stage": "LEAGUE_STAGE",
+        "stageLabel": "Fase de liga",
+        "venue": null,
+        "referee": "Tobias Stieler",
+        "competition": {
+          "id": 2001,
+          "name": "UEFA Champions League",
+          "code": "CL",
+          "emblem": "https://crests.football-data.org/CL.png"
+        },
+        "home": {
+          "id": 7509,
+          "name": "ŠK Slovan Bratislava",
+          "shortName": "Sl. Bratislava",
+          "tla": "SBA",
+          "crest": "https://crests.football-data.org/7509.png"
+        },
+        "away": {
+          "id": 1887,
+          "name": "FK Shakhtar Donetsk",
+          "shortName": "Shaktar",
+          "tla": "SHD",
+          "crest": "https://crests.football-data.org/1887.png"
+        },
+        "score": {
+          "home": 0,
+          "away": 3,
+          "htHome": 0,
+          "htAway": 1,
+          "winner": "AWAY_TEAM"
+        },
+        "minute": null,
+        "lastUpdated": "2026-12-09T20:35:27Z"
+      },
+      {
+        "id": 575412,
+        "utcDate": "2026-11-25T20:00:00Z",
+        "localDate": "2026-11-25",
+        "status": "FINISHED",
+        "statusLabel": "Finalizado",
+        "live": false,
+        "matchday": 5,
+        "stage": "LEAGUE_STAGE",
+        "stageLabel": "Fase de liga",
+        "venue": null,
+        "referee": "Michael Oliver",
+        "competition": {
+          "id": 2001,
+          "name": "UEFA Champions League",
+          "code": "CL",
+          "emblem": "https://crests.football-data.org/CL.png"
+        },
+        "home": {
+          "id": 1887,
+          "name": "FK Shakhtar Donetsk",
+          "shortName": "Shaktar",
+          "tla": "SHD",
+          "crest": "https://crests.football-data.org/1887.png"
+        },
+        "away": {
+          "id": 613,
+          "name": "Fenerbahçe SK",
+          "shortName": "Fenerbahçe",
+          "tla": "FEN",
+          "crest": "https://crests.football-data.org/613.png"
+        },
+        "score": {
+          "home": 0,
+          "away": 1,
+          "htHome": 0,
+          "htAway": 0,
+          "winner": "AWAY_TEAM"
+        },
+        "minute": null,
+        "lastUpdated": "2026-12-09T15:20:30Z"
+      },
+      {
+        "id": 575377,
+        "utcDate": "2026-11-03T17:45:00Z",
+        "localDate": "2026-11-03",
+        "status": "FINISHED",
+        "statusLabel": "Finalizado",
+        "live": false,
+        "matchday": 4,
+        "stage": "LEAGUE_STAGE",
+        "stageLabel": "Fase de liga",
+        "venue": null,
+        "referee": "Ivan Kružliak",
+        "competition": {
+          "id": 2001,
+          "name": "UEFA Champions League",
+          "code": "CL",
+          "emblem": "https://crests.football-data.org/CL.png"
+        },
+        "home": {
+          "id": 1887,
+          "name": "FK Shakhtar Donetsk",
+          "shortName": "Shaktar",
+          "tla": "SHD",
+          "crest": "https://crests.football-data.org/1887.png"
+        },
+        "away": {
+          "id": 498,
+          "name": "Sporting Clube de Portugal",
+          "shortName": "Sporting CP",
+          "tla": "SPO",
+          "crest": "https://crests.football-data.org/498.png"
+        },
+        "score": {
+          "home": 0,
+          "away": 1,
+          "htHome": 0,
+          "htAway": 0,
+          "winner": "AWAY_TEAM"
+        },
+        "minute": null,
+        "lastUpdated": "2026-12-09T15:20:30Z"
+      },
+      {
+        "id": 575371,
+        "utcDate": "2026-10-21T19:00:00Z",
+        "localDate": "2026-10-21",
+        "status": "FINISHED",
+        "statusLabel": "Finalizado",
+        "live": false,
+        "matchday": 3,
+        "stage": "LEAGUE_STAGE",
+        "stageLabel": "Fase de liga",
+        "venue": null,
+        "referee": "Harm Osmers",
+        "competition": {
+          "id": 2001,
+          "name": "UEFA Champions League",
+          "code": "CL",
+          "emblem": "https://crests.football-data.org/CL.png"
+        },
+        "home": {
+          "id": 108,
+          "name": "FC Internazionale Milano",
+          "shortName": "Inter",
+          "tla": "INT",
+          "crest": "https://crests.football-data.org/108.png"
+        },
+        "away": {
+          "id": 1887,
+          "name": "FK Shakhtar Donetsk",
+          "shortName": "Shaktar",
+          "tla": "SHD",
+          "crest": "https://crests.football-data.org/1887.png"
+        },
+        "score": {
+          "home": 1,
+          "away": 0,
+          "htHome": 0,
+          "htAway": 0,
+          "winner": "HOME_TEAM"
+        },
+        "minute": null,
+        "lastUpdated": "2026-12-09T15:20:30Z"
+      },
+      {
+        "id": 575357,
+        "utcDate": "2026-10-14T19:00:00Z",
+        "localDate": "2026-10-14",
+        "status": "FINISHED",
+        "statusLabel": "Finalizado",
+        "live": false,
+        "matchday": 2,
+        "stage": "LEAGUE_STAGE",
+        "stageLabel": "Fase de liga",
+        "venue": null,
+        "referee": "Chris Kavanagh",
+        "competition": {
+          "id": 2001,
+          "name": "UEFA Champions League",
+          "code": "CL",
+          "emblem": "https://crests.football-data.org/CL.png"
+        },
+        "home": {
+          "id": 1887,
+          "name": "FK Shakhtar Donetsk",
+          "shortName": "Shaktar",
+          "tla": "SHD",
+          "crest": "https://crests.football-data.org/1887.png"
+        },
+        "away": {
+          "id": 1899,
+          "name": "PAE AEK",
+          "shortName": "PAE AEK",
+          "tla": "AEK",
+          "crest": "https://crests.football-data.org/1899.png"
+        },
+        "score": {
+          "home": 3,
+          "away": 1,
+          "htHome": 1,
+          "htAway": 1,
+          "winner": "HOME_TEAM"
+        },
+        "minute": null,
+        "lastUpdated": "2026-12-09T15:20:30Z"
+      },
+      {
+        "id": 575336,
+        "utcDate": "2026-09-10T16:45:00Z",
+        "localDate": "2026-09-10",
+        "status": "FINISHED",
+        "statusLabel": "Finalizado",
+        "live": false,
+        "matchday": 1,
+        "stage": "LEAGUE_STAGE",
+        "stageLabel": "Fase de liga",
+        "venue": null,
+        "referee": "Halil Meler",
+        "competition": {
+          "id": 2001,
+          "name": "UEFA Champions League",
+          "code": "CL",
+          "emblem": "https://crests.football-data.org/CL.png"
+        },
+        "home": {
+          "id": 674,
+          "name": "PSV",
+          "shortName": "PSV",
+          "tla": "PSV",
+          "crest": "https://crests.football-data.org/674.png"
+        },
+        "away": {
+          "id": 1887,
+          "name": "FK Shakhtar Donetsk",
+          "shortName": "Shaktar",
+          "tla": "SHD",
+          "crest": "https://crests.football-data.org/1887.png"
+        },
+        "score": {
+          "home": 1,
+          "away": 1,
+          "htHome": 0,
+          "htAway": 1,
+          "winner": "DRAW"
+        },
+        "minute": null,
+        "lastUpdated": "2026-12-09T15:20:30Z"
+      }
+    ],
+    "squad": [
+      {
+        "id": 98993,
+        "name": "Dmytro Riznyk",
+        "nationality": "Ukraine",
+        "position": "Goalkeeper",
+        "positionLabel": "Portero",
+        "dateOfBirth": "1999-01-30",
+        "age": 27,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 133541,
+        "name": "Kiril Fesiun",
+        "nationality": "Ukraine",
+        "position": "Goalkeeper",
+        "positionLabel": "Portero",
+        "dateOfBirth": "2002-08-07",
+        "age": 24,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 189613,
+        "name": "Tymur Puzankov",
+        "nationality": "Ukraine",
+        "position": "Goalkeeper",
+        "positionLabel": "Portero",
+        "dateOfBirth": "2003-03-04",
+        "age": 23,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 212694,
+        "name": "Denys Tvardovskyi",
+        "nationality": "Ukraine",
+        "position": "Goalkeeper",
+        "positionLabel": "Portero",
+        "dateOfBirth": "2003-06-13",
+        "age": 23,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 8440,
+        "name": "Marlon",
+        "nationality": "Brazil",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "1995-09-07",
+        "age": 31,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 16475,
+        "name": "Mykola Matviienko",
+        "nationality": "Ukraine",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "1996-05-02",
+        "age": 30,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 111974,
+        "name": "Valerii Bondar",
+        "nationality": "Ukraine",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "1999-02-27",
+        "age": 27,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 123406,
+        "name": "Viktor Korniienko",
+        "nationality": "Ukraine",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "1999-02-14",
+        "age": 27,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 157679,
+        "name": "Pedrinho",
+        "nationality": "Brazil",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": null,
+        "age": null,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 168748,
+        "name": "Oleksandr Karavaev",
+        "nationality": "Ukraine",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "1992-06-02",
+        "age": 34,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 178049,
+        "name": "Vinicius Tobias",
+        "nationality": "Brazil",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "2004-02-23",
+        "age": 22,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 188125,
+        "name": "Irakli Azarovi",
+        "nationality": "Georgia",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "2026-06-30",
+        "age": 0,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 191042,
+        "name": "Alan Matturro",
+        "nationality": "Uruguay",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "2004-10-11",
+        "age": 22,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 245564,
+        "name": "Alaa Ghram",
+        "nationality": "Tunisia",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "2001-07-24",
+        "age": 25,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 170972,
+        "name": "Dmytro Kryskiv",
+        "nationality": "Ukraine",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "2000-10-06",
+        "age": 26,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 181465,
+        "name": "Marlon Gomes",
+        "nationality": "Brazil",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "2003-12-14",
+        "age": 22,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 188110,
+        "name": "Oleg Ocheretko",
+        "nationality": "Ukraine",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "2003-03-25",
+        "age": 23,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 205296,
+        "name": "Yegor Nazaryna",
+        "nationality": "Ukraine",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "1997-07-10",
+        "age": 29,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 247308,
+        "name": "Viktor Tsukanov",
+        "nationality": "Ukraine",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "2006-02-04",
+        "age": 20,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 273196,
+        "name": "Isaque",
+        "nationality": "Brazil",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "2007-02-24",
+        "age": 19,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 1448,
+        "name": "Pedrinho",
+        "nationality": "Brazil",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "1998-04-13",
+        "age": 28,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 29016,
+        "name": "Marian Shved",
+        "nationality": "Ukraine",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "1997-07-16",
+        "age": 29,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 33940,
+        "name": "Lassina Franck Traoré",
+        "nationality": "Burkina Faso",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "2001-01-12",
+        "age": 25,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 187512,
+        "name": "Eguinaldo",
+        "nationality": "Brazil",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "2004-08-09",
+        "age": 22,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 203300,
+        "name": "Alisson Santana",
+        "nationality": "Brazil",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "2005-09-21",
+        "age": 21,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 206781,
+        "name": "Elias Kaua",
+        "nationality": "Brazil",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "2006-03-28",
+        "age": 20,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 212742,
+        "name": "Newerton",
+        "nationality": "Brazil",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "2005-06-03",
+        "age": 21,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 250265,
+        "name": "Gleiker Mendoza",
+        "nationality": "Venezuela",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "2001-12-08",
+        "age": 25,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 263586,
+        "name": "Prosper Obah",
+        "nationality": "Nigeria",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "2003-11-24",
+        "age": 23,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 272883,
+        "name": "Luca Meirelles",
+        "nationality": "Brazil",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "2007-03-15",
+        "age": 19,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 273332,
+        "name": "Lucas Ferreira",
+        "nationality": "Brazil",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "2006-04-28",
+        "age": 20,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 290568,
+        "name": "Bruno Ramos",
+        "nationality": "Brazil",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "2008-08-16",
+        "age": 18,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      }
+    ],
+    "calendar": {
+      "kind": "estimacion",
+      "matchesLast14Days": 2,
+      "matchesLast30Days": 2,
+      "daysSinceLastMatch": 0,
+      "daysUntilNext": 42,
+      "note": "Estimación estadística a partir del calendario. No indica fatiga individual ni una lesión."
+    },
+    "medical": {
+      "injured": "Información no disponible",
+      "injuryType": "Información no disponible",
+      "recovery": "Información no disponible",
+      "suspended": "Información no disponible",
+      "doubtful": "Información no disponible",
+      "minutes": "Información no disponible",
+      "note": "Reporte médico no confirmado. football-data.org no publica lesiones ni sanciones."
+    }
+  },
+  "baseline": {
+    "available": true,
+    "probabilities": {
+      "home": 2.3,
+      "draw": 16.1,
+      "away": 81.6
+    },
+    "lambdas": {
+      "home": 0.19,
+      "away": 2.06
+    },
+    "confidence": "media"
+  },
+  "scenario": {
+    "available": true,
+    "reason": null,
+    "probabilities": {
+      "home": 2.3,
+      "draw": 16.1,
+      "away": 81.6
+    },
+    "lambdas": {
+      "home": 0.19,
+      "away": 2.06
+    },
+    "overUnder": {
+      "line": 2.5,
+      "over": 38.8,
+      "under": 61.2
+    },
+    "scorelines": [
+      {
+        "home": 0,
+        "away": 2,
+        "probability": 22.4
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "probability": 21.3
+      },
+      {
+        "home": 0,
+        "away": 3,
+        "probability": 15.3
+      },
+      {
+        "home": 0,
+        "away": 0,
+        "probability": 11.0
+      },
+      {
+        "home": 0,
+        "away": 4,
+        "probability": 7.9
+      }
+    ],
+    "confidence": "media",
+    "analysis": [
+      "La mayor probabilidad es la victoria de FK Shakhtar Donetsk: 2.3% local, 16.1% empate y 81.6% visita. El modelo espera 0.19 goles de ŠK Slovan Bratislava y 2.06 de FK Shakhtar Donetsk.",
+      "ŠK Slovan Bratislava suma 0 puntos en sus últimos 6 partidos (ventana 10). FK Shakhtar Donetsk suma 7 de 6.",
+      "Rendimiento del local en casa: 0.00 goles a favor y 2.67 en contra en 3 partidos. El visitante fuera: 1.33 a favor y 0.67 en contra en 3 partidos.",
+      "La tasa combina 70% del modelo de temporada y 30% de la forma de los últimos 10 partidos.",
+      "No hay reportes médicos ni de suspensiones en la API. Sin jugadores marcados como no disponibles, la alineación no altera el pronóstico base.",
+      "En 1 enfrentamientos disponibles, ŠK Slovan Bratislava ganó 0, empató 0 y perdió 1. Ese historial se muestra como contexto y no modifica la tasa de goles.",
+      "ŠK Slovan Bratislava jugó hace 0 días, así que su tasa ofensiva se reduce un 3%.",
+      "FK Shakhtar Donetsk jugó hace 0 días, así que su tasa ofensiva se reduce un 3%.",
+      "Estas cifras son probabilidades del modelo, no un resultado seguro."
+    ],
+    "lineup": {
+      "home": {
+        "attack": 1.0,
+        "defense": 1.0,
+        "removed": [],
+        "note": null
+      },
+      "away": {
+        "attack": 1.0,
+        "defense": 1.0,
+        "removed": [],
+        "note": null
+      }
+    }
+  },
+  "delta": {
+    "home": 0.0,
+    "draw": 0.0,
+    "away": 0.0,
+    "lambdaHome": 0.0,
+    "lambdaAway": 0.0
+  },
+  "unavailable": {
+    "home": [],
+    "away": []
+  },
+  "notes": [
+    "Haz clic en un escudo para abrir las estadísticas de ese equipo dentro del explorador.",
+    "Selecciona un jugador para ver su estado físico. Los partes médicos confirmados no están en la API.",
+    "Cambia la ventana a 5, 10 o 20 partidos para recalcular la forma reciente.",
+    "Marca jugadores como no disponibles para ver un escenario de alineación; no inventa lesiones."
+  ]
+}

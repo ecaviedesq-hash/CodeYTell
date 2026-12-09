@@ -1,0 +1,286 @@
+{
+  "model": "Poisson–Dixon-Coles",
+  "methodology": [
+    "Las tasas de gol salen de un modelo de Poisson de ataque y defensa ajustado por máxima verosimilitud sobre los partidos finalizados de la competición.",
+    "Cuando hay forma reciente suficiente, el 70% de la tasa viene de ese ajuste de temporada y el 30% de los últimos partidos de cada equipo.",
+    "Los marcadores bajos se corrigen con Dixon-Coles y un parámetro fijo ρ = -0.1. No se reestima ρ porque la muestra de un solo partido no alcanza.",
+    "Si un equipo jugó hace 3 días o menos, su tasa ofensiva baja un 3%. Si pasaron 8 días o más, sube un 2%.",
+    "Lesiones, suspensiones y minutos no entran en el cálculo: football-data.org no publica esa información.",
+    "En Match Explorer la forma reciente usa la ventana elegida (5, 10 o 20 partidos).",
+    "Los cambios de alineación son un escenario: cada jugador no disponible reduce ataque o defensa según su posición, con tope del 28%."
+  ],
+  "window": 10,
+  "features": {
+    "home": {
+      "last5": {
+        "n": 5,
+        "gf": 1.8,
+        "ga": 1.4,
+        "points": 8,
+        "form": [
+          "D",
+          "W",
+          "L",
+          "W",
+          "D"
+        ]
+      },
+      "last10": {
+        "n": 10,
+        "gf": 1.5,
+        "ga": 1.0,
+        "points": 18,
+        "form": [
+          "D",
+          "W",
+          "L",
+          "W",
+          "D",
+          "W",
+          "L",
+          "W",
+          "D",
+          "W"
+        ]
+      },
+      "window": {
+        "n": 10,
+        "gf": 1.5,
+        "ga": 1.0,
+        "points": 18,
+        "form": [
+          "D",
+          "W",
+          "L",
+          "W",
+          "D",
+          "W",
+          "L",
+          "W",
+          "D",
+          "W"
+        ]
+      },
+      "atHome": {
+        "n": 4,
+        "gf": 0.75,
+        "ga": 0.5,
+        "points": 7,
+        "form": [
+          "D",
+          "L",
+          "W",
+          "W"
+        ]
+      },
+      "restDays": 0
+    },
+    "away": {
+      "last5": {
+        "n": 5,
+        "gf": 1.2,
+        "ga": 0.4,
+        "points": 10,
+        "form": [
+          "D",
+          "L",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      "last10": {
+        "n": 10,
+        "gf": 2.1,
+        "ga": 0.6,
+        "points": 22,
+        "form": [
+          "D",
+          "L",
+          "W",
+          "W",
+          "W",
+          "L",
+          "W",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      "window": {
+        "n": 10,
+        "gf": 2.1,
+        "ga": 0.6,
+        "points": 22,
+        "form": [
+          "D",
+          "L",
+          "W",
+          "W",
+          "W",
+          "L",
+          "W",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      "away": {
+        "n": 5,
+        "gf": 2.4,
+        "ga": 1.2,
+        "points": 7,
+        "form": [
+          "D",
+          "L",
+          "L",
+          "W",
+          "W"
+        ]
+      },
+      "restDays": 0
+    },
+    "h2h": {
+      "available": false,
+      "played": 0,
+      "matches": [],
+      "note": "Información no disponible"
+    },
+    "injuriesIncluded": false,
+    "lineupScenario": {
+      "home": {
+        "attack": 1.0,
+        "defense": 1.0,
+        "removed": [],
+        "note": null
+      },
+      "away": {
+        "attack": 1.0,
+        "defense": 1.0,
+        "removed": [],
+        "note": null
+      }
+    }
+  },
+  "h2h": {
+    "available": false,
+    "played": 0,
+    "matches": [],
+    "note": "Información no disponible"
+  },
+  "available": true,
+  "reason": null,
+  "confidence": "alta",
+  "weights": {
+    "season": 0.7,
+    "recent": 0.3
+  },
+  "lambdas": {
+    "home": 1.55,
+    "away": 1.92
+  },
+  "probabilities": {
+    "home": 30.5,
+    "draw": 24.0,
+    "away": 45.5
+  },
+  "overUnder": {
+    "line": 2.5,
+    "over": 67.1,
+    "under": 32.9
+  },
+  "btts": {
+    "yes": 68.0,
+    "no": 32.0
+  },
+  "scorelines": [
+    {
+      "home": 1,
+      "away": 1,
+      "probability": 10.3
+    },
+    {
+      "home": 1,
+      "away": 2,
+      "probability": 8.9
+    },
+    {
+      "home": 2,
+      "away": 1,
+      "probability": 7.2
+    },
+    {
+      "home": 2,
+      "away": 2,
+      "probability": 6.9
+    },
+    {
+      "home": 0,
+      "away": 2,
+      "probability": 5.8
+    }
+  ],
+  "expectedGoals": {
+    "home": 1.55,
+    "away": 1.92,
+    "label": "Goles esperados del modelo (λ). No es el xG oficial del partido."
+  },
+  "analysis": [
+    "La mayor probabilidad es la victoria de Como 1907: 30.5% local, 24.0% empate y 45.5% visita. El modelo espera 1.55 goles de Real Betis Balompié y 1.92 de Como 1907.",
+    "Real Betis Balompié suma 18 puntos en sus últimos 10 partidos (ventana 10). Como 1907 suma 22 de 10.",
+    "Rendimiento del local en casa: 0.75 goles a favor y 0.50 en contra en 4 partidos. El visitante fuera: 2.40 a favor y 1.20 en contra en 5 partidos.",
+    "La tasa combina 70% del modelo de temporada y 30% de la forma de los últimos 10 partidos.",
+    "No hay reportes médicos ni de suspensiones en la API. Sin jugadores marcados como no disponibles, la alineación no altera el pronóstico base.",
+    "Historial directo: información no disponible. No se usa en la tasa de goles.",
+    "Real Betis Balompié jugó hace 0 días, así que su tasa ofensiva se reduce un 3%.",
+    "Como 1907 jugó hace 0 días, así que su tasa ofensiva se reduce un 3%.",
+    "Estas cifras son probabilidades del modelo, no un resultado seguro."
+  ],
+  "sample": {
+    "homeMatches": 10,
+    "awayMatches": 10,
+    "seasonMatches": 99,
+    "seasonModel": true,
+    "window": 10
+  },
+  "lineup": {
+    "home": {
+      "attack": 1.0,
+      "defense": 1.0,
+      "removed": [],
+      "note": null
+    },
+    "away": {
+      "attack": 1.0,
+      "defense": 1.0,
+      "removed": [],
+      "note": null
+    }
+  },
+  "explanation": "estadistico",
+  "source": "football-data.org",
+  "match": {
+    "id": 575422,
+    "utcDate": "2026-12-09T17:45:00Z",
+    "home": {
+      "id": 90,
+      "name": "Real Betis Balompié",
+      "shortName": "Real Betis",
+      "tla": "BET",
+      "crest": "https://crests.football-data.org/90.png"
+    },
+    "away": {
+      "id": 7397,
+      "name": "Como 1907",
+      "shortName": "Como 1907",
+      "tla": "COM",
+      "crest": "https://crests.football-data.org/7397.png"
+    },
+    "competition": {
+      "id": 2001,
+      "name": "UEFA Champions League",
+      "code": "CL",
+      "emblem": "https://crests.football-data.org/CL.png"
+    }
+  }
+}

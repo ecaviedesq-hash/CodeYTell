@@ -1,0 +1,180 @@
+{
+  "available": true,
+  "played": 4,
+  "homeWins": 2,
+  "draws": 0,
+  "awayWins": 2,
+  "homeGoals": 4,
+  "awayGoals": 5,
+  "matches": [
+    {
+      "id": 541078,
+      "utcDate": "2026-02-07T15:01:00Z",
+      "localDate": "2026-02-07",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 31,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Adam Herczeg",
+      "competition": {
+        "id": 2016,
+        "name": "Championship",
+        "code": "ELC",
+        "emblem": "https://crests.football-data.org/ELC.png"
+      },
+      "home": {
+        "id": 1081,
+        "name": "Preston North End FC",
+        "shortName": "Preston NE",
+        "tla": "PNE",
+        "crest": "https://crests.football-data.org/1081.png"
+      },
+      "away": {
+        "id": 325,
+        "name": "Portsmouth FC",
+        "shortName": "Portsmouth",
+        "tla": "POR",
+        "crest": "https://crests.football-data.org/325.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "htHome": 1,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-05-11T05:21:10Z"
+    },
+    {
+      "id": 540755,
+      "utcDate": "2025-08-30T14:00:00Z",
+      "localDate": "2025-08-30",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 4,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Tony Harrington",
+      "competition": {
+        "id": 2016,
+        "name": "Championship",
+        "code": "ELC",
+        "emblem": "https://crests.football-data.org/ELC.png"
+      },
+      "home": {
+        "id": 325,
+        "name": "Portsmouth FC",
+        "shortName": "Portsmouth",
+        "tla": "POR",
+        "crest": "https://crests.football-data.org/325.png"
+      },
+      "away": {
+        "id": 1081,
+        "name": "Preston North End FC",
+        "shortName": "Preston NE",
+        "tla": "PNE",
+        "crest": "https://crests.football-data.org/1081.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "htHome": 1,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-05-11T05:21:09Z"
+    },
+    {
+      "id": 500896,
+      "utcDate": "2025-03-15T15:00:00Z",
+      "localDate": "2025-03-15",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 38,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Tony Harrington",
+      "competition": {
+        "id": 2016,
+        "name": "Championship",
+        "code": "ELC",
+        "emblem": "https://crests.football-data.org/ELC.png"
+      },
+      "home": {
+        "id": 1081,
+        "name": "Preston North End FC",
+        "shortName": "Preston NE",
+        "tla": "PNE",
+        "crest": "https://crests.football-data.org/1081.png"
+      },
+      "away": {
+        "id": 325,
+        "name": "Portsmouth FC",
+        "shortName": "Portsmouth",
+        "tla": "POR",
+        "crest": "https://crests.football-data.org/325.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 1,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2025-05-19T09:10:04Z"
+    },
+    {
+      "id": 500620,
+      "utcDate": "2024-11-09T15:00:00Z",
+      "localDate": "2024-11-09",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 15,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "John Busby",
+      "competition": {
+        "id": 2016,
+        "name": "Championship",
+        "code": "ELC",
+        "emblem": "https://crests.football-data.org/ELC.png"
+      },
+      "home": {
+        "id": 325,
+        "name": "Portsmouth FC",
+        "shortName": "Portsmouth",
+        "tla": "POR",
+        "crest": "https://crests.football-data.org/325.png"
+      },
+      "away": {
+        "id": 1081,
+        "name": "Preston North End FC",
+        "shortName": "Preston NE",
+        "tla": "PNE",
+        "crest": "https://crests.football-data.org/1081.png"
+      },
+      "score": {
+        "home": 3,
+        "away": 1,
+        "htHome": 2,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2025-05-19T09:10:04Z"
+    }
+  ],
+  "note": null
+}

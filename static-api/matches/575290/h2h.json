@@ -1,0 +1,54 @@
+{
+  "available": true,
+  "played": 1,
+  "homeWins": 0,
+  "draws": 0,
+  "awayWins": 1,
+  "homeGoals": 2,
+  "awayGoals": 3,
+  "matches": [
+    {
+      "id": 552008,
+      "utcDate": "2025-12-09T20:00:00Z",
+      "localDate": "2025-12-09",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "stageLabel": "Fase de liga",
+      "venue": null,
+      "referee": "Michael Oliver",
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "home": {
+        "id": 674,
+        "name": "PSV",
+        "shortName": "PSV",
+        "tla": "PSV",
+        "crest": "https://crests.football-data.org/674.png"
+      },
+      "away": {
+        "id": 78,
+        "name": "Club Atlético de Madrid",
+        "shortName": "Atleti",
+        "tla": "ATL",
+        "crest": "https://crests.football-data.org/78.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 3,
+        "htHome": 1,
+        "htAway": 1,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-06-13T20:20:17Z"
+    }
+  ],
+  "note": null
+}

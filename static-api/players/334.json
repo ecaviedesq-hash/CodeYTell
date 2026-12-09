@@ -1,0 +1,38 @@
+{
+  "id": 334,
+  "name": "Gregor Kobel",
+  "nationality": "Switzerland",
+  "position": "Goalkeeper",
+  "positionLabel": "Portero",
+  "dateOfBirth": "1997-12-06",
+  "age": 29,
+  "shirtNumber": 1,
+  "team": {
+    "id": 4,
+    "name": "Borussia Dortmund",
+    "shortName": "Dortmund",
+    "tla": "BVB",
+    "crest": "https://crests.football-data.org/4.png"
+  },
+  "photo": null,
+  "photoNote": "Información no disponible",
+  "seasonStats": {
+    "available": false,
+    "competition": "Bundesliga",
+    "goals": null,
+    "assists": null,
+    "playedMatches": null,
+    "penalties": null,
+    "minutes": null,
+    "note": "Información no disponible"
+  },
+  "availability": {
+    "medical": "Información no disponible",
+    "note": "La API no publica lesiones confirmadas, suspensiones ni tiempo de recuperación."
+  },
+  "trend": {
+    "available": false,
+    "note": "Información no disponible. La API no entrega la evolución partido a partido del jugador."
+  },
+  "source": "football-data.org"
+}

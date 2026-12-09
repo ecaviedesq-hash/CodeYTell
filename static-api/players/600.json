@@ -1,0 +1,38 @@
+{
+  "id": 600,
+  "name": "Mattéo Guendouzi",
+  "nationality": "France",
+  "position": "Midfield",
+  "positionLabel": "Centrocampista",
+  "dateOfBirth": "1999-04-14",
+  "age": 27,
+  "shirtNumber": 6,
+  "team": {
+    "id": 613,
+    "name": "Fenerbahçe SK",
+    "shortName": "Fenerbahçe",
+    "tla": "FEN",
+    "crest": "https://crests.football-data.org/613.png"
+  },
+  "photo": null,
+  "photoNote": "Información no disponible",
+  "seasonStats": {
+    "available": false,
+    "competition": "Süper Lig",
+    "goals": null,
+    "assists": null,
+    "playedMatches": null,
+    "penalties": null,
+    "minutes": null,
+    "note": "Información no disponible"
+  },
+  "availability": {
+    "medical": "Información no disponible",
+    "note": "La API no publica lesiones confirmadas, suspensiones ni tiempo de recuperación."
+  },
+  "trend": {
+    "available": false,
+    "note": "Información no disponible. La API no entrega la evolución partido a partido del jugador."
+  },
+  "source": "football-data.org"
+}

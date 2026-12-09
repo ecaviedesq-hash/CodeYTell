@@ -1,0 +1,1440 @@
+{
+  "match": {
+    "id": 575422,
+    "utcDate": "2026-12-09T17:45:00Z",
+    "localDate": "2026-12-09",
+    "status": "FINISHED",
+    "statusLabel": "Finalizado",
+    "live": false,
+    "matchday": 6,
+    "stage": "LEAGUE_STAGE",
+    "stageLabel": "Fase de liga",
+    "venue": null,
+    "referee": "François Letexier",
+    "competition": {
+      "id": 2001,
+      "name": "UEFA Champions League",
+      "code": "CL",
+      "emblem": "https://crests.football-data.org/CL.png"
+    },
+    "home": {
+      "id": 90,
+      "name": "Real Betis Balompié",
+      "shortName": "Real Betis",
+      "tla": "BET",
+      "crest": "https://crests.football-data.org/90.png"
+    },
+    "away": {
+      "id": 7397,
+      "name": "Como 1907",
+      "shortName": "Como 1907",
+      "tla": "COM",
+      "crest": "https://crests.football-data.org/7397.png"
+    },
+    "score": {
+      "home": 0,
+      "away": 0,
+      "htHome": 0,
+      "htAway": 0,
+      "winner": "DRAW"
+    },
+    "minute": null,
+    "lastUpdated": "2026-12-09T19:46:50Z"
+  },
+  "window": 5,
+  "windows": [
+    5,
+    10,
+    20
+  ],
+  "source": "football-data.org",
+  "home": {
+    "team": {
+      "id": 90,
+      "name": "Real Betis Balompié",
+      "shortName": "Real Betis",
+      "tla": "BET",
+      "crest": "https://crests.football-data.org/90.png",
+      "country": "Spain"
+    },
+    "standing": {
+      "position": 4,
+      "played": 15,
+      "won": 9,
+      "draw": 3,
+      "lost": 3,
+      "points": 30,
+      "goalsFor": 27,
+      "goalsAgainst": 22,
+      "goalDifference": 5,
+      "form": [
+        "D",
+        "W",
+        "L",
+        "W",
+        "D"
+      ],
+      "team": {
+        "id": 90,
+        "name": "Real Betis Balompié",
+        "shortName": "Real Betis",
+        "tla": "BET",
+        "crest": "https://crests.football-data.org/90.png"
+      },
+      "group": "Matchday",
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "homeRecord": {
+        "position": null,
+        "played": 16,
+        "won": 10,
+        "draw": 4,
+        "lost": 2,
+        "points": 34,
+        "goalsFor": 25,
+        "goalsAgainst": 15,
+        "goalDifference": 10,
+        "form": [
+          "D",
+          "L",
+          "W",
+          "W",
+          "L"
+        ],
+        "team": null,
+        "derived": true
+      },
+      "awayRecord": {
+        "position": null,
+        "played": 17,
+        "won": 7,
+        "draw": 5,
+        "lost": 5,
+        "points": 26,
+        "goalsFor": 29,
+        "goalsAgainst": 29,
+        "goalDifference": 0,
+        "form": [
+          "W",
+          "W",
+          "D",
+          "W",
+          "L"
+        ],
+        "team": null,
+        "derived": true
+      }
+    },
+    "form": {
+      "n": 5,
+      "gf": 1.8,
+      "ga": 1.4,
+      "points": 8,
+      "form": [
+        "D",
+        "W",
+        "L",
+        "W",
+        "D"
+      ]
+    },
+    "recentMatches": [
+      {
+        "id": 575422,
+        "utcDate": "2026-12-09T17:45:00Z",
+        "localDate": "2026-12-09",
+        "status": "FINISHED",
+        "statusLabel": "Finalizado",
+        "live": false,
+        "matchday": 6,
+        "stage": "LEAGUE_STAGE",
+        "stageLabel": "Fase de liga",
+        "venue": null,
+        "referee": "François Letexier",
+        "competition": {
+          "id": 2001,
+          "name": "UEFA Champions League",
+          "code": "CL",
+          "emblem": "https://crests.football-data.org/CL.png"
+        },
+        "home": {
+          "id": 90,
+          "name": "Real Betis Balompié",
+          "shortName": "Real Betis",
+          "tla": "BET",
+          "crest": "https://crests.football-data.org/90.png"
+        },
+        "away": {
+          "id": 7397,
+          "name": "Como 1907",
+          "shortName": "Como 1907",
+          "tla": "COM",
+          "crest": "https://crests.football-data.org/7397.png"
+        },
+        "score": {
+          "home": 0,
+          "away": 0,
+          "htHome": 0,
+          "htAway": 0,
+          "winner": "DRAW"
+        },
+        "minute": null,
+        "lastUpdated": "2026-12-09T20:41:50Z"
+      },
+      {
+        "id": 564771,
+        "utcDate": "2026-12-06T20:00:00Z",
+        "localDate": "2026-12-06",
+        "status": "FINISHED",
+        "statusLabel": "Finalizado",
+        "live": false,
+        "matchday": 15,
+        "stage": "REGULAR_SEASON",
+        "stageLabel": "Temporada regular",
+        "venue": null,
+        "referee": "Adrián Cordero Vega",
+        "competition": {
+          "id": 2014,
+          "name": "Primera Division",
+          "code": "PD",
+          "emblem": "https://crests.football-data.org/laliga.png"
+        },
+        "home": {
+          "id": 78,
+          "name": "Club Atlético de Madrid",
+          "shortName": "Atleti",
+          "tla": "ATL",
+          "crest": "https://crests.football-data.org/78.png"
+        },
+        "away": {
+          "id": 90,
+          "name": "Real Betis Balompié",
+          "shortName": "Real Betis",
+          "tla": "BET",
+          "crest": "https://crests.football-data.org/90.png"
+        },
+        "score": {
+          "home": 5,
+          "away": 6,
+          "htHome": 2,
+          "htAway": 1,
+          "winner": "AWAY_TEAM"
+        },
+        "minute": null,
+        "lastUpdated": "2026-12-09T15:20:31Z"
+      },
+      {
+        "id": 564760,
+        "utcDate": "2026-11-28T13:00:00Z",
+        "localDate": "2026-11-28",
+        "status": "FINISHED",
+        "statusLabel": "Finalizado",
+        "live": false,
+        "matchday": 14,
+        "stage": "REGULAR_SEASON",
+        "stageLabel": "Temporada regular",
+        "venue": null,
+        "referee": "Luis Bestard Servera",
+        "competition": {
+          "id": 2014,
+          "name": "Primera Division",
+          "code": "PD",
+          "emblem": "https://crests.football-data.org/laliga.png"
+        },
+        "home": {
+          "id": 90,
+          "name": "Real Betis Balompié",
+          "shortName": "Real Betis",
+          "tla": "BET",
+          "crest": "https://crests.football-data.org/90.png"
+        },
+        "away": {
+          "id": 87,
+          "name": "Rayo Vallecano de Madrid",
+          "shortName": "Rayo Vallecano",
+          "tla": "RAY",
+          "crest": "https://crests.football-data.org/87.png"
+        },
+        "score": {
+          "home": 0,
+          "away": 1,
+          "htHome": 0,
+          "htAway": 0,
+          "winner": "AWAY_TEAM"
+        },
+        "minute": null,
+        "lastUpdated": "2026-12-09T15:20:31Z"
+      },
+      {
+        "id": 575401,
+        "utcDate": "2026-11-24T20:00:00Z",
+        "localDate": "2026-11-24",
+        "status": "FINISHED",
+        "statusLabel": "Finalizado",
+        "live": false,
+        "matchday": 5,
+        "stage": "LEAGUE_STAGE",
+        "stageLabel": "Fase de liga",
+        "venue": null,
+        "referee": "Jérôme Brisard",
+        "competition": {
+          "id": 2001,
+          "name": "UEFA Champions League",
+          "code": "CL",
+          "emblem": "https://crests.football-data.org/CL.png"
+        },
+        "home": {
+          "id": 7509,
+          "name": "ŠK Slovan Bratislava",
+          "shortName": "Sl. Bratislava",
+          "tla": "SBA",
+          "crest": "https://crests.football-data.org/7509.png"
+        },
+        "away": {
+          "id": 90,
+          "name": "Real Betis Balompié",
+          "shortName": "Real Betis",
+          "tla": "BET",
+          "crest": "https://crests.football-data.org/90.png"
+        },
+        "score": {
+          "home": 0,
+          "away": 2,
+          "htHome": 0,
+          "htAway": 1,
+          "winner": "AWAY_TEAM"
+        },
+        "minute": null,
+        "lastUpdated": "2026-12-09T15:20:30Z"
+      },
+      {
+        "id": 564756,
+        "utcDate": "2026-11-21T17:30:00Z",
+        "localDate": "2026-11-21",
+        "status": "FINISHED",
+        "statusLabel": "Finalizado",
+        "live": false,
+        "matchday": 13,
+        "stage": "REGULAR_SEASON",
+        "stageLabel": "Temporada regular",
+        "venue": null,
+        "referee": "José Sánchez Martínez",
+        "competition": {
+          "id": 2014,
+          "name": "Primera Division",
+          "code": "PD",
+          "emblem": "https://crests.football-data.org/laliga.png"
+        },
+        "home": {
+          "id": 559,
+          "name": "Sevilla FC",
+          "shortName": "Sevilla FC",
+          "tla": "SEV",
+          "crest": "https://crests.football-data.org/559.png"
+        },
+        "away": {
+          "id": 90,
+          "name": "Real Betis Balompié",
+          "shortName": "Real Betis",
+          "tla": "BET",
+          "crest": "https://crests.football-data.org/90.png"
+        },
+        "score": {
+          "home": 1,
+          "away": 1,
+          "htHome": 0,
+          "htAway": 0,
+          "winner": "DRAW"
+        },
+        "minute": null,
+        "lastUpdated": "2026-12-09T15:20:31Z"
+      }
+    ],
+    "squad": [
+      {
+        "id": 100130,
+        "name": "Álvaro Vallés Rosa",
+        "nationality": "Spain",
+        "position": "Goalkeeper",
+        "positionLabel": "Portero",
+        "dateOfBirth": "1997-07-25",
+        "age": 29,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 150546,
+        "name": "Diego Conde",
+        "nationality": "Spain",
+        "position": "Goalkeeper",
+        "positionLabel": "Portero",
+        "dateOfBirth": "1998-10-28",
+        "age": 28,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 9,
+        "name": "Diego Llorente",
+        "nationality": "Spain",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "1993-08-16",
+        "age": 33,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 7783,
+        "name": "Héctor Bellerín",
+        "nationality": "Spain",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "1995-03-19",
+        "age": 31,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 33037,
+        "name": "Júnior Firpo",
+        "nationality": "Dominican Republic",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "1996-05-10",
+        "age": 30,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 33038,
+        "name": "Bartra",
+        "nationality": "Spain",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "1991-01-15",
+        "age": 35,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 99993,
+        "name": "Francisco Garcia",
+        "nationality": "Spain",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "1999-08-14",
+        "age": 27,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 138031,
+        "name": "Natan",
+        "nationality": "Brazil",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "2001-02-06",
+        "age": 25,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 179155,
+        "name": "Valentín Gómez",
+        "nationality": "Argentina",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "2003-06-26",
+        "age": 23,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 272694,
+        "name": "Ángel Ortiz",
+        "nationality": "Spain",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "2004-07-25",
+        "age": 22,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 66,
+        "name": "Isco",
+        "nationality": "Spain",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "1992-04-21",
+        "age": 34,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 68,
+        "name": "Dani Ceballos",
+        "nationality": "Spain",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "1996-08-07",
+        "age": 30,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 3216,
+        "name": "Giovani Lo Celso",
+        "nationality": "Argentina",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "1996-04-09",
+        "age": 30,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 32710,
+        "name": "Marc Roca",
+        "nationality": "Spain",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "1996-11-26",
+        "age": 30,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 33117,
+        "name": "Pablo Fornals",
+        "nationality": "Spain",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "1996-02-22",
+        "age": 30,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 99992,
+        "name": "Álvaro Fidalgo",
+        "nationality": "Spain",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "1997-04-09",
+        "age": 29,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 126913,
+        "name": "Iker Losada",
+        "nationality": "Spain",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "2001-08-01",
+        "age": 25,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 179141,
+        "name": "Nelson Deossa",
+        "nationality": "Colombia",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "2000-02-06",
+        "age": 26,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 245200,
+        "name": "Facundo Bernal",
+        "nationality": "Uruguay",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "2003-08-21",
+        "age": 23,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 32415,
+        "name": "Cucho Hernández",
+        "nationality": "Colombia",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "1999-04-20",
+        "age": 27,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 33045,
+        "name": "Aitor Ruibal",
+        "nationality": "Spain",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "1996-03-22",
+        "age": 30,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 97085,
+        "name": "Antony",
+        "nationality": "Brazil",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "2000-02-24",
+        "age": 26,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 128731,
+        "name": "Rodrigo Riquelme",
+        "nationality": "Spain",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "2000-04-02",
+        "age": 26,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 131041,
+        "name": "Troy Parrott",
+        "nationality": "Ireland",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "2002-02-04",
+        "age": 24,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 175941,
+        "name": "Abdessamad Ezzalzouli",
+        "nationality": "Morocco",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "2001-12-17",
+        "age": 24,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 304704,
+        "name": "José Antonio Morante",
+        "nationality": "Spain",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "2007-06-28",
+        "age": 19,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      }
+    ],
+    "calendar": {
+      "kind": "estimacion",
+      "matchesLast14Days": 4,
+      "matchesLast30Days": 5,
+      "daysSinceLastMatch": 0,
+      "daysUntilNext": 3,
+      "note": "Estimación estadística a partir del calendario. No indica fatiga individual ni una lesión."
+    },
+    "medical": {
+      "injured": "Información no disponible",
+      "injuryType": "Información no disponible",
+      "recovery": "Información no disponible",
+      "suspended": "Información no disponible",
+      "doubtful": "Información no disponible",
+      "minutes": "Información no disponible",
+      "note": "Reporte médico no confirmado. football-data.org no publica lesiones ni sanciones."
+    }
+  },
+  "away": {
+    "team": {
+      "id": 7397,
+      "name": "Como 1907",
+      "shortName": "Como 1907",
+      "tla": "COM",
+      "crest": "https://crests.football-data.org/7397.png",
+      "country": "Italy"
+    },
+    "standing": {
+      "position": 5,
+      "played": 14,
+      "won": 9,
+      "draw": 2,
+      "lost": 3,
+      "points": 29,
+      "goalsFor": 23,
+      "goalsAgainst": 12,
+      "goalDifference": 11,
+      "form": [
+        "D",
+        "L",
+        "W",
+        "W",
+        "W"
+      ],
+      "team": {
+        "id": 7397,
+        "name": "Como 1907",
+        "shortName": "Como 1907",
+        "tla": "COM",
+        "crest": "https://crests.football-data.org/7397.png"
+      },
+      "group": "Matchday",
+      "competition": {
+        "id": 2019,
+        "name": "Serie A",
+        "code": "SA",
+        "emblem": "https://crests.football-data.org/c111.png"
+      },
+      "homeRecord": {
+        "position": null,
+        "played": 15,
+        "won": 12,
+        "draw": 2,
+        "lost": 1,
+        "points": 38,
+        "goalsFor": 33,
+        "goalsAgainst": 9,
+        "goalDifference": 24,
+        "form": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "team": null,
+        "derived": true
+      },
+      "awayRecord": {
+        "position": null,
+        "played": 17,
+        "won": 9,
+        "draw": 3,
+        "lost": 5,
+        "points": 30,
+        "goalsFor": 34,
+        "goalsAgainst": 19,
+        "goalDifference": 15,
+        "form": [
+          "D",
+          "L",
+          "L",
+          "W",
+          "W"
+        ],
+        "team": null,
+        "derived": true
+      }
+    },
+    "form": {
+      "n": 5,
+      "gf": 1.2,
+      "ga": 0.4,
+      "points": 10,
+      "form": [
+        "D",
+        "L",
+        "W",
+        "W",
+        "W"
+      ]
+    },
+    "recentMatches": [
+      {
+        "id": 575422,
+        "utcDate": "2026-12-09T17:45:00Z",
+        "localDate": "2026-12-09",
+        "status": "FINISHED",
+        "statusLabel": "Finalizado",
+        "live": false,
+        "matchday": 6,
+        "stage": "LEAGUE_STAGE",
+        "stageLabel": "Fase de liga",
+        "venue": null,
+        "referee": "François Letexier",
+        "competition": {
+          "id": 2001,
+          "name": "UEFA Champions League",
+          "code": "CL",
+          "emblem": "https://crests.football-data.org/CL.png"
+        },
+        "home": {
+          "id": 90,
+          "name": "Real Betis Balompié",
+          "shortName": "Real Betis",
+          "tla": "BET",
+          "crest": "https://crests.football-data.org/90.png"
+        },
+        "away": {
+          "id": 7397,
+          "name": "Como 1907",
+          "shortName": "Como 1907",
+          "tla": "COM",
+          "crest": "https://crests.football-data.org/7397.png"
+        },
+        "score": {
+          "home": 0,
+          "away": 0,
+          "htHome": 0,
+          "htAway": 0,
+          "winner": "DRAW"
+        },
+        "minute": null,
+        "lastUpdated": "2026-12-09T20:41:50Z"
+      },
+      {
+        "id": 558507,
+        "utcDate": "2026-12-05T14:00:00Z",
+        "localDate": "2026-12-05",
+        "status": "FINISHED",
+        "statusLabel": "Finalizado",
+        "live": false,
+        "matchday": 14,
+        "stage": "REGULAR_SEASON",
+        "stageLabel": "Temporada regular",
+        "venue": null,
+        "referee": "Edoardo Mazzoni",
+        "competition": {
+          "id": 2019,
+          "name": "Serie A",
+          "code": "SA",
+          "emblem": "https://crests.football-data.org/c111.png"
+        },
+        "home": {
+          "id": 5911,
+          "name": "AC Monza",
+          "shortName": "Monza",
+          "tla": "MON",
+          "crest": "https://crests.football-data.org/5911.png"
+        },
+        "away": {
+          "id": 7397,
+          "name": "Como 1907",
+          "shortName": "Como 1907",
+          "tla": "COM",
+          "crest": "https://crests.football-data.org/7397.png"
+        },
+        "score": {
+          "home": 2,
+          "away": 0,
+          "htHome": 1,
+          "htAway": 0,
+          "winner": "HOME_TEAM"
+        },
+        "minute": null,
+        "lastUpdated": "2026-12-09T20:20:27Z"
+      },
+      {
+        "id": 558511,
+        "utcDate": "2026-11-29T19:45:00Z",
+        "localDate": "2026-11-29",
+        "status": "FINISHED",
+        "statusLabel": "Finalizado",
+        "live": false,
+        "matchday": 13,
+        "stage": "REGULAR_SEASON",
+        "stageLabel": "Temporada regular",
+        "venue": null,
+        "referee": "Maurizio Mariani",
+        "competition": {
+          "id": 2019,
+          "name": "Serie A",
+          "code": "SA",
+          "emblem": "https://crests.football-data.org/c111.png"
+        },
+        "home": {
+          "id": 7397,
+          "name": "Como 1907",
+          "shortName": "Como 1907",
+          "tla": "COM",
+          "crest": "https://crests.football-data.org/7397.png"
+        },
+        "away": {
+          "id": 109,
+          "name": "Juventus FC",
+          "shortName": "Juventus",
+          "tla": "JUV",
+          "crest": "https://crests.football-data.org/109.png"
+        },
+        "score": {
+          "home": 3,
+          "away": 0,
+          "htHome": 1,
+          "htAway": 0,
+          "winner": "HOME_TEAM"
+        },
+        "minute": null,
+        "lastUpdated": "2026-12-09T20:20:27Z"
+      },
+      {
+        "id": 575403,
+        "utcDate": "2026-11-24T20:00:00Z",
+        "localDate": "2026-11-24",
+        "status": "FINISHED",
+        "statusLabel": "Finalizado",
+        "live": false,
+        "matchday": 5,
+        "stage": "LEAGUE_STAGE",
+        "stageLabel": "Fase de liga",
+        "venue": null,
+        "referee": "Javier Alberola Rojas",
+        "competition": {
+          "id": 2001,
+          "name": "UEFA Champions League",
+          "code": "CL",
+          "emblem": "https://crests.football-data.org/CL.png"
+        },
+        "home": {
+          "id": 7397,
+          "name": "Como 1907",
+          "shortName": "Como 1907",
+          "tla": "COM",
+          "crest": "https://crests.football-data.org/7397.png"
+        },
+        "away": {
+          "id": 1899,
+          "name": "PAE AEK",
+          "shortName": "PAE AEK",
+          "tla": "AEK",
+          "crest": "https://crests.football-data.org/1899.png"
+        },
+        "score": {
+          "home": 1,
+          "away": 0,
+          "htHome": 0,
+          "htAway": 0,
+          "winner": "HOME_TEAM"
+        },
+        "minute": null,
+        "lastUpdated": "2026-12-09T15:20:30Z"
+      },
+      {
+        "id": 558525,
+        "utcDate": "2026-11-21T14:00:00Z",
+        "localDate": "2026-11-21",
+        "status": "FINISHED",
+        "statusLabel": "Finalizado",
+        "live": false,
+        "matchday": 12,
+        "stage": "REGULAR_SEASON",
+        "stageLabel": "Temporada regular",
+        "venue": null,
+        "referee": "Andrea Calzavara",
+        "competition": {
+          "id": 2019,
+          "name": "Serie A",
+          "code": "SA",
+          "emblem": "https://crests.football-data.org/c111.png"
+        },
+        "home": {
+          "id": 7397,
+          "name": "Como 1907",
+          "shortName": "Como 1907",
+          "tla": "COM",
+          "crest": "https://crests.football-data.org/7397.png"
+        },
+        "away": {
+          "id": 104,
+          "name": "Cagliari Calcio",
+          "shortName": "Cagliari",
+          "tla": "CAG",
+          "crest": "https://crests.football-data.org/104.png"
+        },
+        "score": {
+          "home": 2,
+          "away": 0,
+          "htHome": 1,
+          "htAway": 0,
+          "winner": "HOME_TEAM"
+        },
+        "minute": null,
+        "lastUpdated": "2026-12-09T20:20:27Z"
+      }
+    ],
+    "squad": [
+      {
+        "id": 2715,
+        "name": "Mauro Vigorito",
+        "nationality": "Italy",
+        "position": "Goalkeeper",
+        "positionLabel": "Portero",
+        "dateOfBirth": "1990-05-22",
+        "age": 36,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 9186,
+        "name": "Jean Butez",
+        "nationality": "France",
+        "position": "Goalkeeper",
+        "positionLabel": "Portero",
+        "dateOfBirth": "1995-06-08",
+        "age": 31,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 135555,
+        "name": "Robert Sánchez",
+        "nationality": "Spain",
+        "position": "Goalkeeper",
+        "positionLabel": "Portero",
+        "dateOfBirth": "1997-11-18",
+        "age": 29,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 2187,
+        "name": "Edoardo Goldaniga",
+        "nationality": "Italy",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "1993-11-02",
+        "age": 33,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 7810,
+        "name": "Trevoh Chalobah",
+        "nationality": "England",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "1999-07-05",
+        "age": 27,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 9471,
+        "name": "Marc-Oliver Kempf",
+        "nationality": "Germany",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "1995-01-28",
+        "age": 31,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 40265,
+        "name": "Alberto Dossena",
+        "nationality": "Italy",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "1998-10-13",
+        "age": 28,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 114212,
+        "name": "Ivan Smolčić",
+        "nationality": "Croatia",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "2000-08-17",
+        "age": 26,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 144283,
+        "name": "Yan Couto",
+        "nationality": "Brazil",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "2002-06-03",
+        "age": 24,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 169670,
+        "name": "Kaiki",
+        "nationality": "Brazil",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "2002-03-08",
+        "age": 24,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 189493,
+        "name": "Alex Valle",
+        "nationality": "Spain",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "2004-04-25",
+        "age": 22,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 244860,
+        "name": "Willy Kambwala",
+        "nationality": "DR Congo",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "2004-08-25",
+        "age": 22,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 247056,
+        "name": "Jacobo Ramón",
+        "nationality": "Spain",
+        "position": "Defence",
+        "positionLabel": "Defensa",
+        "dateOfBirth": "2005-06-06",
+        "age": 21,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 32449,
+        "name": "Luis Milla",
+        "nationality": "Spain",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "1994-10-07",
+        "age": 32,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 101350,
+        "name": "Maxence Caqueret",
+        "nationality": "France",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "2000-02-15",
+        "age": 26,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 115245,
+        "name": "Samuele Ricci",
+        "nationality": "Italy",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "2001-08-21",
+        "age": 25,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 124620,
+        "name": "Lucas Da Cunha",
+        "nationality": "France",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "2001-06-09",
+        "age": 25,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 156912,
+        "name": "Martin Baturina",
+        "nationality": "Croatia",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "2003-02-16",
+        "age": 23,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 179159,
+        "name": "Maximo Perrone",
+        "nationality": "Argentina",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "2003-01-07",
+        "age": 23,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 203511,
+        "name": "Nico Paz",
+        "nationality": "Argentina",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "2004-09-08",
+        "age": 22,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 250600,
+        "name": "Adrian Lahdo",
+        "nationality": "Sweden",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "2007-12-26",
+        "age": 18,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 264826,
+        "name": "Mattia Liberali",
+        "nationality": "Italy",
+        "position": "Midfield",
+        "positionLabel": "Centrocampista",
+        "dateOfBirth": "2007-04-06",
+        "age": 19,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 2171,
+        "name": "Moise Kean",
+        "nationality": "Italy",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "2000-02-28",
+        "age": 26,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 43285,
+        "name": "Anastasios Douvikas",
+        "nationality": "Greece",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "1999-08-02",
+        "age": 27,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 178165,
+        "name": "Jayden Addai",
+        "nationality": "Netherlands",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "2005-08-26",
+        "age": 21,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 218474,
+        "name": "Assane Diao",
+        "nationality": "Senegal",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "2005-09-07",
+        "age": 21,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      },
+      {
+        "id": 270254,
+        "name": "Jesús Rodríguez",
+        "nationality": "Spain",
+        "position": "Offence",
+        "positionLabel": "Delantero",
+        "dateOfBirth": "2005-11-21",
+        "age": 21,
+        "shirtNumber": null,
+        "available": true,
+        "medicalStatus": "Sin reporte médico"
+      }
+    ],
+    "calendar": {
+      "kind": "estimacion",
+      "matchesLast14Days": 4,
+      "matchesLast30Days": 5,
+      "daysSinceLastMatch": 0,
+      "daysUntilNext": 3,
+      "note": "Estimación estadística a partir del calendario. No indica fatiga individual ni una lesión."
+    },
+    "medical": {
+      "injured": "Información no disponible",
+      "injuryType": "Información no disponible",
+      "recovery": "Información no disponible",
+      "suspended": "Información no disponible",
+      "doubtful": "Información no disponible",
+      "minutes": "Información no disponible",
+      "note": "Reporte médico no confirmado. football-data.org no publica lesiones ni sanciones."
+    }
+  },
+  "baseline": {
+    "available": true,
+    "probabilities": {
+      "home": 28.3,
+      "draw": 23.4,
+      "away": 48.3
+    },
+    "lambdas": {
+      "home": 1.52,
+      "away": 2.02
+    },
+    "confidence": "media"
+  },
+  "scenario": {
+    "available": true,
+    "reason": null,
+    "probabilities": {
+      "home": 28.3,
+      "draw": 23.4,
+      "away": 48.3
+    },
+    "lambdas": {
+      "home": 1.52,
+      "away": 2.02
+    },
+    "overUnder": {
+      "line": 2.5,
+      "over": 68.5,
+      "under": 31.5
+    },
+    "scorelines": [
+      {
+        "home": 1,
+        "away": 1,
+        "probability": 9.9
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "probability": 9.0
+      },
+      {
+        "home": 2,
+        "away": 2,
+        "probability": 6.9
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "probability": 6.8
+      },
+      {
+        "home": 1,
+        "away": 3,
+        "probability": 6.1
+      }
+    ],
+    "confidence": "media",
+    "analysis": [
+      "La mayor probabilidad es la victoria de Como 1907: 28.3% local, 23.4% empate y 48.3% visita. El modelo espera 1.52 goles de Real Betis Balompié y 2.02 de Como 1907.",
+      "Real Betis Balompié suma 8 puntos en sus últimos 5 partidos (ventana 5). Como 1907 suma 10 de 5.",
+      "Rendimiento del local en casa: 0.00 goles a favor y 0.50 en contra en 2 partidos. El visitante fuera: 0.00 a favor y 1.00 en contra en 2 partidos.",
+      "La tasa combina 70% del modelo de temporada y 30% de la forma de los últimos 5 partidos.",
+      "No hay reportes médicos ni de suspensiones en la API. Sin jugadores marcados como no disponibles, la alineación no altera el pronóstico base.",
+      "Historial directo: información no disponible. No se usa en la tasa de goles.",
+      "Real Betis Balompié jugó hace 0 días, así que su tasa ofensiva se reduce un 3%.",
+      "Como 1907 jugó hace 0 días, así que su tasa ofensiva se reduce un 3%.",
+      "Estas cifras son probabilidades del modelo, no un resultado seguro."
+    ],
+    "lineup": {
+      "home": {
+        "attack": 1.0,
+        "defense": 1.0,
+        "removed": [],
+        "note": null
+      },
+      "away": {
+        "attack": 1.0,
+        "defense": 1.0,
+        "removed": [],
+        "note": null
+      }
+    }
+  },
+  "delta": {
+    "home": 0.0,
+    "draw": 0.0,
+    "away": 0.0,
+    "lambdaHome": 0.0,
+    "lambdaAway": 0.0
+  },
+  "unavailable": {
+    "home": [],
+    "away": []
+  },
+  "notes": [
+    "Haz clic en un escudo para abrir las estadísticas de ese equipo dentro del explorador.",
+    "Selecciona un jugador para ver su estado físico. Los partes médicos confirmados no están en la API.",
+    "Cambia la ventana a 5, 10 o 20 partidos para recalcular la forma reciente.",
+    "Marca jugadores como no disponibles para ver un escenario de alineación; no inventa lesiones."
+  ]
+}

@@ -1,0 +1,390 @@
+{
+  "available": true,
+  "played": 9,
+  "homeWins": 3,
+  "draws": 1,
+  "awayWins": 5,
+  "homeGoals": 13,
+  "awayGoals": 10,
+  "matches": [
+    {
+      "id": 541061,
+      "utcDate": "2026-01-30T20:00:00Z",
+      "localDate": "2026-01-30",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 30,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Tom Nield",
+      "competition": {
+        "id": 2016,
+        "name": "Championship",
+        "code": "ELC",
+        "emblem": "https://crests.football-data.org/ELC.png"
+      },
+      "home": {
+        "id": 387,
+        "name": "Bristol City FC",
+        "shortName": "Bristol City",
+        "tla": "BRI",
+        "crest": "https://crests.football-data.org/387.png"
+      },
+      "away": {
+        "id": 342,
+        "name": "Derby County FC",
+        "shortName": "Derby County",
+        "tla": "DER",
+        "crest": "https://crests.football-data.org/342.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 5,
+        "htHome": 0,
+        "htAway": 3,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-05-11T05:21:10Z"
+    },
+    {
+      "id": 540739,
+      "utcDate": "2025-08-22T19:00:00Z",
+      "localDate": "2025-08-22",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 3,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "David Webb",
+      "competition": {
+        "id": 2016,
+        "name": "Championship",
+        "code": "ELC",
+        "emblem": "https://crests.football-data.org/ELC.png"
+      },
+      "home": {
+        "id": 342,
+        "name": "Derby County FC",
+        "shortName": "Derby County",
+        "tla": "DER",
+        "crest": "https://crests.football-data.org/342.png"
+      },
+      "away": {
+        "id": 387,
+        "name": "Bristol City FC",
+        "shortName": "Bristol City",
+        "tla": "BRI",
+        "crest": "https://crests.football-data.org/387.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "htHome": 0,
+        "htAway": 1,
+        "winner": "DRAW"
+      },
+      "minute": null,
+      "lastUpdated": "2026-05-11T05:21:09Z"
+    },
+    {
+      "id": 500746,
+      "utcDate": "2025-01-04T15:00:00Z",
+      "localDate": "2025-01-04",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 26,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Will Finnie",
+      "competition": {
+        "id": 2016,
+        "name": "Championship",
+        "code": "ELC",
+        "emblem": "https://crests.football-data.org/ELC.png"
+      },
+      "home": {
+        "id": 387,
+        "name": "Bristol City FC",
+        "shortName": "Bristol City",
+        "tla": "BRI",
+        "crest": "https://crests.football-data.org/387.png"
+      },
+      "away": {
+        "id": 342,
+        "name": "Derby County FC",
+        "shortName": "Derby County",
+        "tla": "DER",
+        "crest": "https://crests.football-data.org/342.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "htHome": 1,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2025-05-19T09:10:04Z"
+    },
+    {
+      "id": 500484,
+      "utcDate": "2024-08-31T14:00:00Z",
+      "localDate": "2024-08-31",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 4,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Tom Nield",
+      "competition": {
+        "id": 2016,
+        "name": "Championship",
+        "code": "ELC",
+        "emblem": "https://crests.football-data.org/ELC.png"
+      },
+      "home": {
+        "id": 342,
+        "name": "Derby County FC",
+        "shortName": "Derby County",
+        "tla": "DER",
+        "crest": "https://crests.football-data.org/342.png"
+      },
+      "away": {
+        "id": 387,
+        "name": "Bristol City FC",
+        "shortName": "Bristol City",
+        "tla": "BRI",
+        "crest": "https://crests.football-data.org/387.png"
+      },
+      "score": {
+        "home": 3,
+        "away": 0,
+        "htHome": 1,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2025-05-19T09:10:04Z"
+    },
+    {
+      "id": 327714,
+      "utcDate": "2022-04-23T14:00:00Z",
+      "localDate": "2022-04-23",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 44,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2016,
+        "name": "Championship",
+        "code": "ELC",
+        "emblem": "https://crests.football-data.org/ELC.png"
+      },
+      "home": {
+        "id": 342,
+        "name": "Derby County FC",
+        "shortName": "Derby County",
+        "tla": "DER",
+        "crest": "https://crests.football-data.org/342.png"
+      },
+      "away": {
+        "id": 387,
+        "name": "Bristol City FC",
+        "shortName": "Bristol City",
+        "tla": "BRI",
+        "crest": "https://crests.football-data.org/387.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 3,
+        "htHome": 0,
+        "htAway": 2,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2022-07-04T08:20:17Z"
+    },
+    {
+      "id": 327989,
+      "utcDate": "2021-12-04T15:00:00Z",
+      "localDate": "2021-12-04",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 21,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2016,
+        "name": "Championship",
+        "code": "ELC",
+        "emblem": "https://crests.football-data.org/ELC.png"
+      },
+      "home": {
+        "id": 387,
+        "name": "Bristol City FC",
+        "shortName": "Bristol City",
+        "tla": "BRI",
+        "crest": "https://crests.football-data.org/387.png"
+      },
+      "away": {
+        "id": 342,
+        "name": "Derby County FC",
+        "shortName": "Derby County",
+        "tla": "DER",
+        "crest": "https://crests.football-data.org/342.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "htHome": 1,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2022-07-04T08:20:17Z"
+    },
+    {
+      "id": 306685,
+      "utcDate": "2021-01-30T15:00:00Z",
+      "localDate": "2021-01-30",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 27,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Darren England",
+      "competition": {
+        "id": 2016,
+        "name": "Championship",
+        "code": "ELC",
+        "emblem": "https://crests.football-data.org/ELC.png"
+      },
+      "home": {
+        "id": 342,
+        "name": "Derby County FC",
+        "shortName": "Derby County",
+        "tla": "DER",
+        "crest": "https://crests.football-data.org/342.png"
+      },
+      "away": {
+        "id": 387,
+        "name": "Bristol City FC",
+        "shortName": "Bristol City",
+        "tla": "BRI",
+        "crest": "https://crests.football-data.org/387.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "htHome": 1,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2021-06-15T08:20:24Z"
+    },
+    {
+      "id": 306506,
+      "utcDate": "2020-11-21T15:00:00Z",
+      "localDate": "2020-11-21",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 12,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Keith Stroud",
+      "competition": {
+        "id": 2016,
+        "name": "Championship",
+        "code": "ELC",
+        "emblem": "https://crests.football-data.org/ELC.png"
+      },
+      "home": {
+        "id": 387,
+        "name": "Bristol City FC",
+        "shortName": "Bristol City",
+        "tla": "BRI",
+        "crest": "https://crests.football-data.org/387.png"
+      },
+      "away": {
+        "id": 342,
+        "name": "Derby County FC",
+        "shortName": "Derby County",
+        "tla": "DER",
+        "crest": "https://crests.football-data.org/342.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2020-11-21T23:53:34Z"
+    },
+    {
+      "id": 269304,
+      "utcDate": "2020-02-12T19:45:00Z",
+      "localDate": "2020-02-12",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 32,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Geoff Eltringham",
+      "competition": {
+        "id": 2016,
+        "name": "Championship",
+        "code": "ELC",
+        "emblem": "https://crests.football-data.org/ELC.png"
+      },
+      "home": {
+        "id": 387,
+        "name": "Bristol City FC",
+        "shortName": "Bristol City",
+        "tla": "BRI",
+        "crest": "https://crests.football-data.org/387.png"
+      },
+      "away": {
+        "id": 342,
+        "name": "Derby County FC",
+        "shortName": "Derby County",
+        "tla": "DER",
+        "crest": "https://crests.football-data.org/342.png"
+      },
+      "score": {
+        "home": 3,
+        "away": 2,
+        "htHome": 2,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2020-02-13T03:15:00Z"
+    }
+  ],
+  "note": null
+}

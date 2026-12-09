@@ -1,0 +1,155 @@
+{
+  "id": 575422,
+  "utcDate": "2026-12-09T17:45:00Z",
+  "localDate": "2026-12-09",
+  "status": "FINISHED",
+  "statusLabel": "Finalizado",
+  "live": false,
+  "matchday": 6,
+  "stage": "LEAGUE_STAGE",
+  "stageLabel": "Fase de liga",
+  "venue": null,
+  "referee": "François Letexier",
+  "competition": {
+    "id": 2001,
+    "name": "UEFA Champions League",
+    "code": "CL",
+    "emblem": "https://crests.football-data.org/CL.png"
+  },
+  "home": {
+    "id": 90,
+    "name": "Real Betis Balompié",
+    "shortName": "Real Betis",
+    "tla": "BET",
+    "crest": "https://crests.football-data.org/90.png"
+  },
+  "away": {
+    "id": 7397,
+    "name": "Como 1907",
+    "shortName": "Como 1907",
+    "tla": "COM",
+    "crest": "https://crests.football-data.org/7397.png"
+  },
+  "score": {
+    "home": 0,
+    "away": 0,
+    "htHome": 0,
+    "htAway": 0,
+    "winner": "DRAW"
+  },
+  "minute": null,
+  "lastUpdated": "2026-12-09T19:46:50Z",
+  "source": "football-data.org",
+  "demo": false,
+  "lineupsAvailable": false,
+  "lineupNote": "Información no disponible. La API no publica la alineación inicial de este partido.",
+  "matchStats": [
+    {
+      "key": "possession",
+      "label": "Posesión",
+      "home": null,
+      "away": null
+    },
+    {
+      "key": "shots",
+      "label": "Remates totales",
+      "home": null,
+      "away": null
+    },
+    {
+      "key": "shotsOn",
+      "label": "Remates a puerta",
+      "home": null,
+      "away": null
+    },
+    {
+      "key": "xg",
+      "label": "Goles esperados (xG)",
+      "home": null,
+      "away": null
+    },
+    {
+      "key": "passes",
+      "label": "Pases completados",
+      "home": null,
+      "away": null
+    },
+    {
+      "key": "corners",
+      "label": "Córners",
+      "home": null,
+      "away": null
+    },
+    {
+      "key": "fouls",
+      "label": "Faltas",
+      "home": null,
+      "away": null
+    },
+    {
+      "key": "yellow",
+      "label": "Tarjetas amarillas",
+      "home": null,
+      "away": null
+    },
+    {
+      "key": "red",
+      "label": "Tarjetas rojas",
+      "home": null,
+      "away": null
+    }
+  ],
+  "seasonComparison": {
+    "available": true,
+    "competition": "UEFA Champions League",
+    "note": "Cifras de la tabla de la temporada, no estadísticas del partido.",
+    "rows": [
+      {
+        "key": "position",
+        "label": "Posición",
+        "home": 5,
+        "away": 4
+      },
+      {
+        "key": "points",
+        "label": "Puntos",
+        "home": 13,
+        "away": 13
+      },
+      {
+        "key": "played",
+        "label": "Partidos",
+        "home": 6,
+        "away": 6
+      },
+      {
+        "key": "won",
+        "label": "Victorias",
+        "home": 4,
+        "away": 4
+      },
+      {
+        "key": "goalsFor",
+        "label": "Goles a favor",
+        "home": 10,
+        "away": 20
+      },
+      {
+        "key": "goalsAgainst",
+        "label": "Goles en contra",
+        "home": 6,
+        "away": 6
+      },
+      {
+        "key": "goalDifference",
+        "label": "Diferencia",
+        "home": 4,
+        "away": 14
+      }
+    ],
+    "homeForm": [],
+    "awayForm": [],
+    "homePosition": 5,
+    "awayPosition": 4
+  }
+}

@@ -1,0 +1,909 @@
+{
+  "id": 57,
+  "name": "Arsenal FC",
+  "shortName": "Arsenal",
+  "tla": "ARS",
+  "crest": "https://crests.football-data.org/57.png",
+  "country": "England",
+  "countryFlag": "https://crests.football-data.org/770.svg",
+  "founded": 1886,
+  "venue": "Emirates Stadium",
+  "clubColors": "Red / White",
+  "website": "http://www.arsenal.com",
+  "coach": "Mikel Arteta",
+  "competitions": [
+    {
+      "id": 2021,
+      "name": "Premier League",
+      "code": "PL",
+      "emblem": "https://crests.football-data.org/PL.png"
+    },
+    {
+      "id": 2139,
+      "name": "Football League Cup",
+      "code": "FLC",
+      "emblem": "https://crests.football-data.org/carabao.png"
+    },
+    {
+      "id": 2001,
+      "name": "UEFA Champions League",
+      "code": "CL",
+      "emblem": "https://crests.football-data.org/CL.png"
+    }
+  ],
+  "standing": {
+    "position": 1,
+    "played": 14,
+    "won": 9,
+    "draw": 4,
+    "lost": 1,
+    "points": 31,
+    "goalsFor": 21,
+    "goalsAgainst": 11,
+    "goalDifference": 10,
+    "form": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+    ],
+    "team": {
+      "id": 57,
+      "name": "Arsenal FC",
+      "shortName": "Arsenal",
+      "tla": "ARS",
+      "crest": "https://crests.football-data.org/57.png"
+    },
+    "group": "Matchday",
+    "competition": {
+      "id": 2021,
+      "name": "Premier League",
+      "code": "PL",
+      "emblem": "https://crests.football-data.org/PL.png"
+    },
+    "homeRecord": {
+      "position": null,
+      "played": 14,
+      "won": 10,
+      "draw": 3,
+      "lost": 1,
+      "points": 33,
+      "goalsFor": 23,
+      "goalsAgainst": 7,
+      "goalDifference": 16,
+      "form": [
+        "D",
+        "D",
+        "W",
+        "W",
+        "W"
+      ],
+      "team": null,
+      "derived": true
+    },
+    "awayRecord": {
+      "position": null,
+      "played": 17,
+      "won": 9,
+      "draw": 5,
+      "lost": 3,
+      "points": 32,
+      "goalsFor": 24,
+      "goalsAgainst": 19,
+      "goalDifference": 5,
+      "form": [
+        "D",
+        "D",
+        "D",
+        "W",
+        "W"
+      ],
+      "team": null,
+      "derived": true
+    }
+  },
+  "squad": [
+    {
+      "id": 3189,
+      "name": "Kepa Arrizabalaga",
+      "nationality": "Spain",
+      "position": "Goalkeeper",
+      "positionLabel": "Portero",
+      "dateOfBirth": "1994-10-03",
+      "age": 32,
+      "shirtNumber": null
+    },
+    {
+      "id": 4832,
+      "name": "David Raya",
+      "nationality": "Spain",
+      "position": "Goalkeeper",
+      "positionLabel": "Portero",
+      "dateOfBirth": "1995-09-15",
+      "age": 31,
+      "shirtNumber": null
+    },
+    {
+      "id": 74831,
+      "name": "Illan Meslier",
+      "nationality": "France",
+      "position": "Goalkeeper",
+      "positionLabel": "Portero",
+      "dateOfBirth": "2000-03-02",
+      "age": 26,
+      "shirtNumber": null
+    },
+    {
+      "id": 6154,
+      "name": "Ben White",
+      "nationality": "England",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1997-10-08",
+      "age": 29,
+      "shirtNumber": null
+    },
+    {
+      "id": 6317,
+      "name": "Ezri Konsa",
+      "nationality": "England",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1997-10-23",
+      "age": 29,
+      "shirtNumber": null
+    },
+    {
+      "id": 23128,
+      "name": "Gabriel Magalhães",
+      "nationality": "Brazil",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "1997-12-19",
+      "age": 28,
+      "shirtNumber": null
+    },
+    {
+      "id": 80171,
+      "name": "William Saliba",
+      "nationality": "France",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2001-03-24",
+      "age": 25,
+      "shirtNumber": null
+    },
+    {
+      "id": 98816,
+      "name": "Jurrien Timber",
+      "nationality": "Netherlands",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2001-06-17",
+      "age": 25,
+      "shirtNumber": null
+    },
+    {
+      "id": 125674,
+      "name": "Piero Hincapié",
+      "nationality": "Ecuador",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2002-01-09",
+      "age": 24,
+      "shirtNumber": null
+    },
+    {
+      "id": 133512,
+      "name": "Riccardo Calafiori",
+      "nationality": "Italy",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2002-05-19",
+      "age": 24,
+      "shirtNumber": null
+    },
+    {
+      "id": 172839,
+      "name": "Cristhian Mosquera",
+      "nationality": "Spain",
+      "position": "Defence",
+      "positionLabel": "Defensa",
+      "dateOfBirth": "2004-06-27",
+      "age": 22,
+      "shirtNumber": null
+    },
+    {
+      "id": 1684,
+      "name": "Bruno Guimarães",
+      "nationality": "Brazil",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "1997-11-16",
+      "age": 29,
+      "shirtNumber": null
+    },
+    {
+      "id": 4032,
+      "name": "Eberechi Eze",
+      "nationality": "England",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "1998-06-29",
+      "age": 28,
+      "shirtNumber": null
+    },
+    {
+      "id": 7427,
+      "name": "Martin Ødegaard",
+      "nationality": "Norway",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "1998-12-17",
+      "age": 27,
+      "shirtNumber": null
+    },
+    {
+      "id": 7935,
+      "name": "Mikel Merino",
+      "nationality": "Spain",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "1996-06-22",
+      "age": 30,
+      "shirtNumber": null
+    },
+    {
+      "id": 8215,
+      "name": "Declan Rice",
+      "nationality": "England",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "1999-01-14",
+      "age": 27,
+      "shirtNumber": null
+    },
+    {
+      "id": 115035,
+      "name": "Martín Zubimendi",
+      "nationality": "Spain",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "1999-02-02",
+      "age": 27,
+      "shirtNumber": null
+    },
+    {
+      "id": 244120,
+      "name": "Myles Lewis-Skelly",
+      "nationality": "England",
+      "position": "Midfield",
+      "positionLabel": "Centrocampista",
+      "dateOfBirth": "2006-09-26",
+      "age": 20,
+      "shirtNumber": null
+    },
+    {
+      "id": 171,
+      "name": "Kai Havertz",
+      "nationality": "Germany",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "1999-06-11",
+      "age": 27,
+      "shirtNumber": null
+    },
+    {
+      "id": 8279,
+      "name": "Viktor Gyökeres",
+      "nationality": "Sweden",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "1998-06-04",
+      "age": 28,
+      "shirtNumber": null
+    },
+    {
+      "id": 99813,
+      "name": "Bukayo Saka",
+      "nationality": "England",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2001-09-05",
+      "age": 25,
+      "shirtNumber": null
+    },
+    {
+      "id": 144434,
+      "name": "Christos Tzolis",
+      "nationality": "Greece",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2002-01-30",
+      "age": 24,
+      "shirtNumber": null
+    },
+    {
+      "id": 167720,
+      "name": "Noni Madueke",
+      "nationality": "England",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2002-03-10",
+      "age": 24,
+      "shirtNumber": null
+    },
+    {
+      "id": 285128,
+      "name": "Max Dowman",
+      "nationality": "England",
+      "position": "Offence",
+      "positionLabel": "Delantero",
+      "dateOfBirth": "2009-12-31",
+      "age": 16,
+      "shirtNumber": null
+    },
+    {
+      "id": 302255,
+      "name": "Maalik Hashi",
+      "nationality": "England",
+      "position": null,
+      "positionLabel": "Información no disponible",
+      "dateOfBirth": "2008-09-03",
+      "age": 18,
+      "shirtNumber": null
+    }
+  ],
+  "results": [
+    {
+      "id": 560672,
+      "utcDate": "2026-12-06T16:30:00Z",
+      "localDate": "2026-12-06",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 14,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Michael Oliver",
+      "competition": {
+        "id": 2021,
+        "name": "Premier League",
+        "code": "PL",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "id": 73,
+        "name": "Tottenham Hotspur FC",
+        "shortName": "Tottenham",
+        "tla": "TOT",
+        "crest": "https://crests.football-data.org/73.png"
+      },
+      "away": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "htHome": 1,
+        "htAway": 0,
+        "winner": "DRAW"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:27Z"
+    },
+    {
+      "id": 560667,
+      "utcDate": "2026-12-02T20:15:00Z",
+      "localDate": "2026-12-02",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 13,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Sam Barrott",
+      "competition": {
+        "id": 2021,
+        "name": "Premier League",
+        "code": "PL",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "id": 402,
+        "name": "Brentford FC",
+        "shortName": "Brentford",
+        "tla": "BRE",
+        "crest": "https://crests.football-data.org/402.png"
+      },
+      "away": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "htHome": 0,
+        "htAway": 1,
+        "winner": "DRAW"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:27Z"
+    },
+    {
+      "id": 560654,
+      "utcDate": "2026-11-29T16:30:00Z",
+      "localDate": "2026-11-29",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 12,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "John Brooks",
+      "competition": {
+        "id": 2021,
+        "name": "Premier League",
+        "code": "PL",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "away": {
+        "id": 65,
+        "name": "Manchester City FC",
+        "shortName": "Man City",
+        "tla": "MCI",
+        "crest": "https://crests.football-data.org/65.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 2,
+        "htHome": 1,
+        "htAway": 1,
+        "winner": "DRAW"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:27Z"
+    },
+    {
+      "id": 575399,
+      "utcDate": "2026-11-24T20:00:00Z",
+      "localDate": "2026-11-24",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 5,
+      "stage": "LEAGUE_STAGE",
+      "stageLabel": "Fase de liga",
+      "venue": null,
+      "referee": "Maurizio Mariani",
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "home": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "away": {
+        "id": 4,
+        "name": "Borussia Dortmund",
+        "shortName": "Dortmund",
+        "tla": "BVB",
+        "crest": "https://crests.football-data.org/4.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 1,
+        "htHome": 1,
+        "htAway": 0,
+        "winner": "DRAW"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:30Z"
+    },
+    {
+      "id": 560651,
+      "utcDate": "2026-11-21T17:30:00Z",
+      "localDate": "2026-11-21",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 11,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Chris Kavanagh",
+      "competition": {
+        "id": 2021,
+        "name": "Premier League",
+        "code": "PL",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "id": 67,
+        "name": "Newcastle United FC",
+        "shortName": "Newcastle",
+        "tla": "NEW",
+        "crest": "https://crests.football-data.org/67.png"
+      },
+      "away": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "score": {
+        "home": 2,
+        "away": 2,
+        "htHome": 0,
+        "htAway": 1,
+        "winner": "DRAW"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:27Z"
+    },
+    {
+      "id": 560640,
+      "utcDate": "2026-11-07T15:00:00Z",
+      "localDate": "2026-11-07",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 10,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Farai Hallam",
+      "competition": {
+        "id": 2021,
+        "name": "Premier League",
+        "code": "PL",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "away": {
+        "id": 322,
+        "name": "Hull City AFC",
+        "shortName": "Hull City",
+        "tla": "HUL",
+        "crest": "https://crests.football-data.org/322.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 0,
+        "htHome": 0,
+        "htAway": 0,
+        "winner": "HOME_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:27Z"
+    },
+    {
+      "id": 575389,
+      "utcDate": "2026-11-04T20:00:00Z",
+      "localDate": "2026-11-04",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 4,
+      "stage": "LEAGUE_STAGE",
+      "stageLabel": "Fase de liga",
+      "venue": null,
+      "referee": "Tobias Stieler",
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "home": {
+        "id": 930,
+        "name": "SK Slavia Praha",
+        "shortName": "Slavia Praha",
+        "tla": "SLP",
+        "crest": "https://crests.football-data.org/930.png"
+      },
+      "away": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 2,
+        "htHome": 0,
+        "htAway": 2,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T15:20:30Z"
+    },
+    {
+      "id": 560631,
+      "utcDate": "2026-11-01T16:30:00Z",
+      "localDate": "2026-11-01",
+      "status": "FINISHED",
+      "statusLabel": "Finalizado",
+      "live": false,
+      "matchday": 9,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": "Andy Madley",
+      "competition": {
+        "id": 2021,
+        "name": "Premier League",
+        "code": "PL",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "id": 64,
+        "name": "Liverpool FC",
+        "shortName": "Liverpool",
+        "tla": "LIV",
+        "crest": "https://crests.football-data.org/64.png"
+      },
+      "away": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 1,
+        "htHome": 0,
+        "htAway": 1,
+        "winner": "AWAY_TEAM"
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:27Z"
+    }
+  ],
+  "upcoming": [
+    {
+      "id": 575280,
+      "utcDate": "2026-12-09T20:00:00Z",
+      "localDate": "2026-12-09",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "stageLabel": "Fase de liga",
+      "venue": null,
+      "referee": "Sven Jablonski",
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "home": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "away": {
+        "id": 86,
+        "name": "Real Madrid CF",
+        "shortName": "Real Madrid",
+        "tla": "RMA",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:05:34Z"
+    },
+    {
+      "id": 560688,
+      "utcDate": "2026-12-13T14:00:00Z",
+      "localDate": "2026-12-13",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 15,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2021,
+        "name": "Premier League",
+        "code": "PL",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "away": {
+        "id": 1044,
+        "name": "AFC Bournemouth",
+        "shortName": "Bournemouth",
+        "tla": "BOU",
+        "crest": "https://crests.football-data.org/bournemouth.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:27Z"
+    },
+    {
+      "id": 560699,
+      "utcDate": "2026-12-20T16:30:00Z",
+      "localDate": "2026-12-20",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2021,
+        "name": "Premier League",
+        "code": "PL",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "away": {
+        "id": 66,
+        "name": "Manchester United FC",
+        "shortName": "Man United",
+        "tla": "MUN",
+        "crest": "https://crests.football-data.org/66.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:27Z"
+    },
+    {
+      "id": 560704,
+      "utcDate": "2026-12-27T19:00:00Z",
+      "localDate": "2026-12-27",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 17,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2021,
+        "name": "Premier League",
+        "code": "PL",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "id": 354,
+        "name": "Crystal Palace FC",
+        "shortName": "Crystal Palace",
+        "tla": "CRY",
+        "crest": "https://crests.football-data.org/354.png"
+      },
+      "away": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:27Z"
+    },
+    {
+      "id": 560712,
+      "utcDate": "2026-12-30T19:30:00Z",
+      "localDate": "2026-12-30",
+      "status": "TIMED",
+      "statusLabel": "Próximo",
+      "live": false,
+      "matchday": 18,
+      "stage": "REGULAR_SEASON",
+      "stageLabel": "Temporada regular",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2021,
+        "name": "Premier League",
+        "code": "PL",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "id": 63,
+        "name": "Fulham FC",
+        "shortName": "Fulham",
+        "tla": "FUL",
+        "crest": "https://crests.football-data.org/63.png"
+      },
+      "away": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "shortName": "Arsenal",
+        "tla": "ARS",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null,
+        "winner": null
+      },
+      "minute": null,
+      "lastUpdated": "2026-12-09T20:20:27Z"
+    }
+  ],
+  "source": "football-data.org"
+}

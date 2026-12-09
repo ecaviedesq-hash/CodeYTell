@@ -1,0 +1,38 @@
+{
+  "id": 193,
+  "name": "Yann Aurel Bisseck",
+  "nationality": "Germany",
+  "position": "Defence",
+  "positionLabel": "Defensa",
+  "dateOfBirth": "2000-11-29",
+  "age": 26,
+  "shirtNumber": null,
+  "team": {
+    "id": 108,
+    "name": "FC Internazionale Milano",
+    "shortName": "Inter",
+    "tla": "INT",
+    "crest": "https://crests.football-data.org/108.png"
+  },
+  "photo": null,
+  "photoNote": "Información no disponible",
+  "seasonStats": {
+    "available": true,
+    "competition": "Serie A",
+    "goals": 1,
+    "assists": 1,
+    "playedMatches": 14,
+    "penalties": null,
+    "minutes": null,
+    "note": "Minutos: información no disponible."
+  },
+  "availability": {
+    "medical": "Información no disponible",
+    "note": "La API no publica lesiones confirmadas, suspensiones ni tiempo de recuperación."
+  },
+  "trend": {
+    "available": false,
+    "note": "Información no disponible. La API no entrega la evolución partido a partido del jugador."
+  },
+  "source": "football-data.org"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 66,
+  "name": "Isco",
+  "nationality": "Spain",
+  "position": "Midfield",
+  "positionLabel": "Centrocampista",
+  "dateOfBirth": "1992-04-21",
+  "age": 34,
+  "shirtNumber": 22,
+  "team": {
+    "id": 90,
+    "name": "Real Betis Balompié",
+    "shortName": "Real Betis",
+    "tla": "BET",
+    "crest": "https://crests.football-data.org/90.png"
+  },
+  "photo": null,
+  "photoNote": "Información no disponible",
+  "seasonStats": {
+    "available": true,
+    "competition": "Primera Division",
+    "goals": 3,
+    "assists": 2,
+    "playedMatches": 15,
+    "penalties": 1,
+    "minutes": null,
+    "note": "Minutos: información no disponible."
+  },
+  "availability": {
+    "medical": "Información no disponible",
+    "note": "La API no publica lesiones confirmadas, suspensiones ni tiempo de recuperación."
+  },
+  "trend": {
+    "available": false,
+    "note": "Información no disponible. La API no entrega la evolución partido a partido del jugador."
+  },
+  "source": "football-data.org"
+}
