@@ -1,0 +1,31 @@
+# Secretos
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env.local
+
+# Python
+backend/.venv/
+**/__pycache__/
+**/*.py[cod]
+.pytest_cache/
+
+# Datos de caché y favoritos locales
+backend/data/
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Muestras locales
+_matches.json
+_match.json
+_team.json
+_headers.txt
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log

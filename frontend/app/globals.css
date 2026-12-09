@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-ink text-white antialiased;
+  background-image:
+    radial-gradient(900px 420px at 0% -10%, rgba(198, 241, 53, 0.09), transparent 55%),
+    radial-gradient(700px 380px at 100% 0%, rgba(126, 231, 255, 0.06), transparent 45%);
+  min-height: 100vh;
+}
+
+::selection {
+  background: #c6f135;
+  color: #11150a;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #31401a transparent;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.rise {
+  animation: rise 0.45s ease;
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(0.65);
+    opacity: 0.4;
+  }
+}
+
+.live-dot {
+  animation: pulse-dot 1.3s ease-in-out infinite;
+}
+
+.match-card {
+  @apply cursor-pointer rounded-3xl border border-white/10 bg-card/90 p-4 transition duration-200;
+}
+
+.match-card:hover,
+.match-card:focus-visible {
+  @apply -translate-y-0.5 border-lime/40 shadow-card outline-none;
+}
+
+.panel {
+  @apply rounded-3xl border border-white/10 bg-panel/80 p-5;
+}
+
+.chip {
+  @apply shrink-0 rounded-full border border-white/10 px-3 py-1.5 text-sm text-mist transition hover:border-lime/40 hover:text-white;
+}
+
+.chip-active {
+  @apply border-lime/50 bg-lime text-ink hover:text-ink;
+}
